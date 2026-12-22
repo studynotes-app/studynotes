@@ -1,78 +1,76 @@
 <p align="center">
-  <img src="assets/icon-256.png" width="96" alt="StudyNotes logo">
+  <a href="https://studynotes-app.github.io/studynotes/home/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/hero-light.webp">
+      <img src="docs/screenshots/hero-dark.webp" width="960" alt="StudyNotes: lecture notes in your own hand. A graph drawn on squared paper, next to it a PDF on a phone.">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">StudyNotes</h1>
 
 <p align="center">
-  <b>Handwritten study notes and PDF annotation for Windows – in the style of GoodNotes.</b><br>
-  Write on lecture scripts with a pen, keep everything in notebooks, sync with your own Google Drive.
+  <b>Handwritten notes and PDF annotation in one notebook.</b><br>
+  Write on your slides, sketch a graph, keep every PDF beside your notes and sync with your own Google Drive.
 </p>
 
 <p align="center">
-  <a href="https://github.com/vlmelnik/studynotes/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-2f5f9e?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://studynotes-app.github.io/studynotes/home/"><img src="https://img.shields.io/badge/Website-Take%20the%20tour-2863eb?style=for-the-badge" alt="Website: take the tour"></a>
+  <a href="https://studynotes-app.github.io/studynotes/"><img src="https://img.shields.io/badge/Web%20app-Open%20in%20the%20browser-0d9488?style=for-the-badge" alt="Web app: open in the browser"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/vlmelnik/studynotes?label=version&color=2f5f9e" alt="Version">
-  <img src="https://img.shields.io/badge/price-free%20%2B%20Pro-green" alt="Free, with Pro features">
-  <img src="https://img.shields.io/badge/language-English%20%7C%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-lightgrey" alt="English, Russian">
+  <a href="docs/USER-GUIDE.md">User guide</a> ·
+  <a href="https://t.me/StudyNotesFeedbackBot">Feedback on Telegram</a> ·
+  <a href="https://github.com/studynotes-app/studynotes/issues">Report a bug</a>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/hero.png" width="900" alt="Writing on a lecture PDF">
-</p>
+## What it does
 
-## Why StudyNotes
-
-- **Made for lecture scripts.** PDFs with hundreds or thousands of pages open in about a second and scroll smoothly.
-- **Writes like paper.** Pressure-sensitive pens (ballpoint, fountain, pencil, marker, brush, neon), highlighter, shapes that snap clean when you hold the pen still.
-- **Your files stay yours.** Notes are plain folders on your PC. Sync goes to *your* Google Drive, and StudyNotes only sees the files it created.
-- **Nothing gets lost.** Saved within ~2 seconds, hourly local backups, repair after a crash or power cut.
-
-## Features
-
-<p align="center"><img src="docs/screenshots/library.png" width="900" alt="Library with notebook covers"></p>
-
-<p align="center"><img src="docs/screenshots/templates.png" width="900" alt="Covers and paper templates"></p>
-
-<p align="center"><img src="docs/screenshots/fill-sign.png" width="900" alt="Fill and sign a PDF form"></p>
-
-<p align="center"><img src="docs/screenshots/whats-new.png" width="900" alt="What's new window"></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: light)" srcset="docs/screenshots/shapes-light.webp"><img src="docs/screenshots/shapes-dark.webp" alt="Hand-drawn circle, arrow and rectangle turned into clean shapes"></picture>
+      <br><b>Draw it roughly, get it clean.</b> Hold the pen still and a rough circle, arrow or box becomes a clean shape. Scribble over a word to erase it.
+    </td>
+    <td width="50%" valign="top">
+      <picture><source media="(prefers-color-scheme: light)" srcset="docs/screenshots/formula-light.webp"><img src="docs/screenshots/formula-dark.webp" alt="The quadratic formula set in a notebook page"></picture>
+      <br><b>Paste formulas.</b> Markdown and LaTeX from a chat or a web page arrive as real headings, lists and formulas.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/scans-dark.webp" alt="A photographed handout with its text being edited">
+      <br><b>Edit a photo of a handout.</b> The text becomes editable and keeps the font, size, colour and tilt of the picture. <i>Pro on Windows</i>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/summary-dark.webp" alt="AI assistant beside a summary page it wrote">
+      <br><b>Bring your own AI.</b> Use your own assistant, an API key or a local model. It reads your notes and adds pages you can undo. <i>Pro</i>
+    </td>
+  </tr>
+</table>
 
 **Also inside**
 
-- ✏️ **Tools:** pen, highlighter, eraser (partial, exact circle, whole stroke, also text & pictures), lasso, shapes with fill, text boxes with fonts and styles, tables, pictures with AI background removal, laser pointer.
-- 🖊️ **Pen button:** hold the side button of your pen to erase, let go to write again. Works with Wacom, XP-Pen, Huion (Windows Ink).
-- 🔎 **Search:** the PDF text and your typed notes, in one notebook or all of them.
-- 📄 **Open any PDF with StudyNotes:** right-click → *Open with* → StudyNotes. Your notes are written into that PDF, so every PDF reader shows them – and they stay editable in StudyNotes.
-- 📤 **Export & share:** whole notebook, one page or a page range as PDF; send by e-mail or Telegram.
-- ☁️ **Google Drive sync:** one-click sign-in, PDFs + backups in a *StudyNotes* folder in your Drive.
-- 🌍 **English or Russian** interface – switch any time in Settings.
-- ↩️ **Undo / redo** for everything, tabs for several notebooks, dark mode.
+- **Pens like on paper:** ballpoint, fountain pen, pencil, brush and highlighter, with pen pressure.
+- **Large PDFs:** scripts with hundreds of pages, search in the PDF and in your notes, export as an annotated PDF.
+- **Your files stay yours:** Windows keeps notebooks in ordinary folders. Sync goes to *your* Google Drive, and StudyNotes sees only the files it created there.
+- **Nothing gets lost:** saved as you write, with backups on Windows.
+- **Lectures:** collect text and pictures from other windows during a study session; dictate notes on the device. *Dictation is part of Pro.*
 
-See the [user guide](docs/USER-GUIDE.md) for details and keyboard shortcuts. What changed in each version is in the [release notes](https://github.com/vlmelnik/studynotes/releases).
+## Where it runs
 
-## Try it
+| Platform | Now |
+|---|---|
+| **Browser** (computer, tablet, phone) | [Open the web app](https://studynotes-app.github.io/studynotes/), nothing to install |
+| **Windows 10 and 11** | Installer and portable ZIP come with the next release |
+| **Android 10 and newer** | Comes with a later release |
+| **iPhone and iPad** | Beta in preparation |
 
-- **In the browser:** [vlmelnik.github.io/studynotes](https://vlmelnik.github.io/studynotes/), no installation.
-- **Project page:** [vlmelnik.github.io/studynotes/home](https://vlmelnik.github.io/studynotes/home/)
-
-## Install on Windows
-
-1. Download **`StudyNotes-Setup-x.y.z.exe`** from the [latest release](https://github.com/vlmelnik/studynotes/releases/latest) and run it.
-   Updating: install over the old version – your notes stay where they are.
-2. Windows SmartScreen may say *"Windows protected your PC"* because the app is not code-signed: click **More info → Run anyway**.
-3. Prefer no installer? Download the `.zip`, unzip it anywhere and start `StudyNotes.exe`.
-
-**Graphics tablet:** pen pressure needs *Windows Ink* in the tablet driver (Wacom: Wacom Tablet Properties → Mapping → *Use Windows Ink*).
-
-## Feedback
-
-Found a bug or missing something? [Open an issue](https://github.com/vlmelnik/studynotes/issues).
+Releases will appear on the [releases page](https://github.com/studynotes-app/studynotes/releases). StudyNotes is free; some features need StudyNotes Pro.
 
 ## Licence
 
-StudyNotes is free to download and use; some features need StudyNotes Pro. The source code is not public. © 2026 vlmelnik, all rights reserved – see [LICENSE](LICENSE). The app bundles open-source software and fonts under their own licences (in the app: Settings → About StudyNotes → Licences).
+© 2026 vlmelnik, all rights reserved, see [LICENSE](LICENSE). StudyNotes is free to use, but it is not open source and its source code is not public. The app includes open-source software and fonts under their own licences (in the app: Settings → About StudyNotes → Licences).
 
-This repository holds the releases, the user guide and the project website.
+This repository holds the releases, the user guide and the website.
