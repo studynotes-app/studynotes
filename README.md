@@ -1,9 +1,6 @@
 <p align="center">
   <a href="https://studynotes-app.github.io/studynotes/home/">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/hero-light.webp">
-      <img src="docs/screenshots/hero-dark.webp" width="960" alt="StudyNotes: lecture notes in your own hand. A graph drawn on squared paper, next to it a PDF on a phone.">
-    </picture>
+    <img src="docs/screenshots/hero.webp" width="960" alt="StudyNotes: lecture notes in your own hand. A handwritten page about photosynthesis with a drawn leaf.">
   </a>
 </p>
 
@@ -30,21 +27,31 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <picture><source media="(prefers-color-scheme: light)" srcset="docs/screenshots/shapes-light.webp"><img src="docs/screenshots/shapes-dark.webp" alt="Hand-drawn circle, arrow and rectangle turned into clean shapes"></picture>
+      <img src="docs/screenshots/pens.webp" alt="Close-up of a leaf drawn by hand, with the pen tool bar">
+      <br><b>Pens like on paper.</b> Ballpoint, fountain pen, pencil, marker, brush and neon, with pen pressure, and a highlighter.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/pdf.webp" alt="A lecture slide with a circled formula and a handwritten remark">
+      <br><b>Write right on the slides.</b> Highlight, circle and comment in any PDF, also in scripts with hundreds of pages.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/shapes.webp" alt="Hand-drawn circle, arrow and rectangle turned into clean shapes">
       <br><b>Draw it roughly, get it clean.</b> Hold the pen still and a rough circle, arrow or box becomes a clean shape. Scribble over a word to erase it.
     </td>
     <td width="50%" valign="top">
-      <picture><source media="(prefers-color-scheme: light)" srcset="docs/screenshots/formula-light.webp"><img src="docs/screenshots/formula-dark.webp" alt="The quadratic formula set in a notebook page"></picture>
+      <img src="docs/screenshots/formula.webp" alt="The quadratic formula set in a notebook page">
       <br><b>Paste formulas.</b> Markdown and LaTeX from a chat or a web page arrive as real headings, lists and formulas.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/scans-dark.webp" alt="A photographed handout with its text being edited">
+      <img src="docs/screenshots/scans.webp" alt="A photographed handout with its text being edited">
       <br><b>Edit a photo of a handout.</b> The text becomes editable and keeps the font, size, colour and tilt of the picture. <i>Pro on Windows</i>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/summary-dark.webp" alt="AI assistant beside a summary page it wrote">
+      <img src="docs/screenshots/summary.webp" alt="AI assistant beside a summary page it wrote">
       <br><b>Bring your own AI.</b> Use your own assistant, an API key or a local model. It reads your notes and adds pages you can undo. <i>Pro</i>
     </td>
   </tr>
@@ -52,13 +59,17 @@
 
 **Also inside**
 
-- **Pens like on paper:** ballpoint, fountain pen, pencil, brush and highlighter, with pen pressure.
-- **Large PDFs:** scripts with hundreds of pages, search in the PDF and in your notes, export as an annotated PDF.
+- **Find and share:** search in the PDF and in your notes, export as an annotated PDF.
+- **Forms:** fill in a PDF form and sign it.
 - **Your files stay yours:** Windows keeps notebooks in ordinary folders. Sync goes to *your* Google Drive, and StudyNotes sees only the files it created there.
 - **Nothing gets lost:** saved as you write, with backups on Windows.
 - **Lectures:** collect text and pictures from other windows during a study session; dictate notes on the device. *Dictation is part of Pro.*
 
 ## Where it runs
+
+<p align="center">
+  <img src="docs/screenshots/devices.webp" width="860" alt="The same notebook on a computer, a tablet and a phone">
+</p>
 
 | Platform | Now |
 |---|---|
