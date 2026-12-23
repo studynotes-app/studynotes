@@ -33,6 +33,24 @@ Folder layout, one folder per notebook:
                                cover.png
 ```
 
+## Settings, stickers and AI keys on all your devices
+
+Signed in to Google Drive, StudyNotes brings along the language, theme and design, Pro icon, pens and favourites, colours,
+paper and notes style, PDF size, reading and writing options, the AI provider and model with your own instructions, and your
+Telegram sticker packs. Changes apply without a restart, also while a notebook is open. What belongs to one device stays
+there: window, folders, paired devices, microphone, tablet buttons, shortcuts, finger or mouse drawing, licence and sign-in.
+
+- A device that had its own settings takes over those of the account and shows **Undo** once.
+- **Settings → Cloud sync → Sync settings and stickers** switches it off for this device.
+- **Sync AI keys (encrypted)** is asked once. The keys are stored encrypted in your Google Drive (this needs Google Drive;
+  with Nextcloud or WebDAV only settings and stickers travel). Switching it off keeps the keys on the device.
+
+## StudyNotes Pro on several devices
+
+Link your key to your Google account (Settings → StudyNotes Pro) and you never type it again: signing in to Google Drive
+in StudyNotes with that account switches Pro on. A linked key works on 10 devices, a key without Google on 3; a browser
+counts as a device.
+
 ## Features
 
 - **Library:**
