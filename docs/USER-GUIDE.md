@@ -64,6 +64,7 @@ Folder layout, one folder per notebook:
 - **Export:**
   - Whole notebook, current page or a page range, to PDF
   - Ink stays vector, so it's sharp at any zoom, and the original PDF pages are kept intact
+  - **File size** in the export and send menus: *Balanced* (default) gives photos the sharpness their size on the page needs, *Small file* goes further, *Original quality* puts them in as stored. The notebook itself is never changed.
 - **Undo / redo** for everything, including page changes.
 - **Tabs** for several open notebooks.
 
