@@ -2,9 +2,9 @@
 
 ## Install
 
-1. Run `StudyNotes-Setup-1.5.0.exe`. Updating from an older version: just install over it, your notes stay where they are.
+1. Run `StudyNotes-Setup-<version>.exe`. Updating from an older version: just install over it, your notes stay where they are.
 2. Windows SmartScreen may say "Windows protected your PC", because the app isn't code-signed. Click **More info → Run anyway**.
-3. No installer wanted? Unzip `StudyNotes-1.5.0-win-x64.zip` anywhere and start `StudyNotes.exe`.
+3. No installer wanted? Unzip `StudyNotes-<version>-win-x64.zip` anywhere and start `StudyNotes.exe`.
 
 ### Graphics tablet (Wacom, XP-Pen, Huion)
 
@@ -15,13 +15,20 @@ Pen pressure only works when the driver sends Windows Ink:
 
 Pen buttons: the eraser end of the pen and the side (barrel) button both erase while you hold them; let go and you write again.
 
+## First start
+
+A **Welcome to StudyNotes** window says in short what happens to your data. It links to the terms of use and the privacy
+policy, which open inside the app. Click **Continue** to accept them. To read them again, open **Settings → About →
+Terms and privacy**.
+
 ## Your notes and sync
 
 - Notes are saved automatically, as you write.
 - They are stored as plain folders. The default location is `Documents\StudyNotes`.
-- To sync between PCs: use the built-in **Google Drive sync** (see "New in 1.2"), or open **Settings (gear icon) → Change…** and pick a folder inside OneDrive or Dropbox.
+- To sync between PCs: use the built-in **Google Drive sync**, or open **Settings (gear icon) → Change…** and pick a folder inside OneDrive or Dropbox.
 - Don't edit the same notebook on two PCs at the same time. If the sync client creates conflict copies, StudyNotes leaves them alone.
-- Deleted notebooks go to the Recycle Bin.
+- On Windows, deleted notebooks and folders go to the Recycle Bin. In the web app and on Android, iPhone and iPad they go
+  to **Trash** in the library (on a phone under **More**). After 30 days there an item is deleted for good.
 
 Folder layout, one folder per notebook:
 
@@ -56,6 +63,7 @@ counts as a device.
 - **Library:**
   - Folders and notebooks with covers
   - Rename, duplicate, move (also by drag & drop onto a folder), delete
+  - Text notes (**New → Text note**): Markdown with formulas, tables, checklists and images
   - Drag PDFs from Explorer into the window to import them
 - **PDF:**
   - Only visible pages are rendered; the rest load on demand, so huge PDFs stay fast
@@ -78,13 +86,68 @@ counts as a device.
 - **Search:**
   - Ctrl+F searches the PDF text and your typed notes, then highlights the hit on the page
   - The library search box searches across all notebooks
-  - Scanned PDFs without a text layer are not searchable (no OCR)
+  - On the computer, scanned PDFs get a text layer when you open them, so you can search them too
 - **Export:**
   - Whole notebook, current page or a page range, to PDF
   - Ink stays vector, so it's sharp at any zoom, and the original PDF pages are kept intact
   - **File size** in the export and send menus: *Balanced* (default) gives photos the sharpness their size on the page needs, *Small file* goes further, *Original quality* puts them in as stored. The notebook itself is never changed.
 - **Undo / redo** for everything, including page changes.
 - **Tabs** for several open notebooks.
+- **Assistant updates** (desktop, Pro): once a day StudyNotes checks whether Claude Code, Codex or Antigravity has a newer
+  version, only for the assistants you use in StudyNotes. A small notice next to the library title
+  leads to Settings › AI assistant with **Update** on each assistant and **Update all**; its cross hides that version. For
+  installs StudyNotes cannot update itself (Homebrew, winget, Chocolatey) the settings show the command to copy. The check asks
+  `registry.npmjs.org` (Claude Code, Codex) or Google's Antigravity update server for the newest version number and sends
+  nothing about you or your notes. Switch it off with **Check for assistant updates** in Settings › AI assistant.
+
+## One folder per subject
+
+- Keep the notebooks, PDFs and text notes of a subject in one folder.
+- A finished lecture transcript of that subject shows in the folder as a card. Select it to open the transcript.
+- To move a lecture that has a study note to another subject, choose **Move to…** in the menu of its card.
+
+## Source links in text notes
+
+A phrase in a text note can lead to the place where it comes from: a note, a notebook page or a moment in a lecture.
+
+- Select some words and choose **Link to source**, or type `/` and choose **Link to source**.
+- Select the linked phrase to open the source. **Back to note** returns you to the same place.
+- **Source links** in **Note options** switches the links of one note off and on. Off, the phrases are plain text; nothing
+  is deleted.
+- Exported files keep the phrases without the source links.
+
+## To note and To page
+
+- **Lasso** selection → **To note**, then **As text** or **As picture**. Text selected on a PDF page, or in a lecture
+  transcript, has **To note** too.
+- Pick a text note or **New note**. A link in the note leads back to the source.
+- **To a text note…** in the menu of a notebook or PDF makes a new note from the pages you choose. **Fast, on this
+  computer** or, with the AI assistant (Pro), **More exact, with AI**. The source is not changed.
+- The other way round: select text in a text note and choose **To page** to put it on a notebook page.
+
+## Assistant in text notes
+
+On the computer, with StudyNotes Pro. Open the assistant in a text note that is in a subject folder.
+
+- **Read from the folder** lists the notebooks, PDFs and lectures it may read. Untick one and the assistant cannot read it.
+- Ask about the subject, or tell the assistant what to write into the note.
+- It links phrases to their source only when the app finds the quoted words there.
+
+## PDF tools
+
+Open **PDF tools** in the library (on a phone under **More**).
+
+| Tool | What it does |
+|---|---|
+| **Merge** | Several PDFs into one |
+| **Split** | By pages, ranges or bookmarks |
+| **Compress** | Makes the file smaller: **Gentle**, **Moderate** or **Strong** |
+| **Pictures to PDF** | Photos and scans in one document |
+| **PDF to pictures** | Every page as its own file (PNG or JPEG) |
+| **Fill & sign** | Fill in a form and sign it (computer only) |
+
+The original files are never changed. Choose **Save to this device**, or **Add to library** for a new PDF. A signed PDF
+loses its signature in the new file.
 
 ## Shortcuts
 
