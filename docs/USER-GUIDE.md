@@ -94,8 +94,8 @@ counts as a device.
 - **Undo / redo** for everything, including page changes.
 - **Tabs** for several open notebooks.
 - **Assistant updates** (desktop, Pro): once a day StudyNotes checks whether Claude Code, Codex or Antigravity has a newer
-  version, only for the assistants you use in StudyNotes. A small notice next to the library title
-  leads to Settings › AI assistant with **Update** on each assistant and **Update all**; its cross hides that version. For
+  version, only for the assistants you use in StudyNotes. A click on the small notice next to the library title
+  installs it; its cross hides that version. Settings › AI assistant has **Update** on each assistant and **Update all**. For
   installs StudyNotes cannot update itself (Homebrew, winget, Chocolatey) the settings show the command to copy. The check asks
   `registry.npmjs.org` (Claude Code, Codex) or Google's Antigravity update server for the newest version number and sends
   nothing about you or your notes. Switch it off with **Check for assistant updates** in Settings › AI assistant.
