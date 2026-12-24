@@ -52,6 +52,21 @@ there: window, folders, paired devices, microphone, tablet buttons, shortcuts, f
 - **Sync AI keys (encrypted)** is asked once. The keys are stored encrypted in your Google Drive (this needs Google Drive;
   with Nextcloud or WebDAV only settings and stickers travel). Switching it off keeps the keys on the device.
 
+## Recordings from the phone to the PC
+
+Lectures recorded on the phone go to your PC, which turns them into text. Phone and PC find each other by themselves:
+
+1. Sign in to Google Drive with the same account in StudyNotes on the phone and on the PC.
+2. Leave StudyNotes open on the PC, with **Receive lectures from my phone** on (it is on by default).
+3. Record a lecture, or open the PC connection on the phone. Connecting can take 15 minutes.
+
+- Without Google Drive, or to connect at once, scan the code the PC shows.
+- A phone connected this way cannot use the AI of the PC until you select **Allow** in the list of phones.
+- A phone or PC you remove does not come back by itself. Scan the code to connect it again.
+- **Connect through my Google account** switches this off, on the phone and on the PC.
+- When the PC cannot be reached, recordings go through your Google Drive over Wi-Fi: after 30 minutes, or after 5 when the
+  PC has not answered in the last 12 hours.
+
 ## StudyNotes Pro on several devices
 
 Link your key to your Google account (Settings → StudyNotes Pro) and you never type it again: signing in to Google Drive
@@ -75,6 +90,7 @@ counts as a device.
   - You can insert paper pages anywhere in a PDF too
 - **Tools:**
   - Pen (ballpoint or fountain, with pressure) and highlighter (straight-line mode)
+  - Pencil: hold it flat to shade with a wide line (Apple Pencil, S Pen and other pens that report their tilt)
   - Eraser: partial or whole stroke, optionally highlighter only
   - Lasso: select, then move, resize, recolor, cut, copy, paste, duplicate or delete
   - Shapes: line, arrow, rectangle, ellipse, triangle
@@ -161,6 +177,7 @@ In **Settings → Keyboard shortcuts**, click a key and press the new combinatio
 | K | Laser pointer |
 | Space + drag, middle mouse | Pan |
 | Ctrl + wheel, Ctrl + / − | Zoom |
+| Ctrl + wheel, Ctrl + / − / 0 in Settings | Size of the whole interface (also Settings → General → Interface size) |
 | Ctrl + 0 | Fit width |
 | Ctrl + Z / Ctrl + Y | Undo / Redo |
 | Ctrl + C / X / V, Ctrl + Shift + D, Del | Copy / Cut / Paste / Duplicate / Delete selection |
