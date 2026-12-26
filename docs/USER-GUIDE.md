@@ -183,7 +183,7 @@ In **Settings → Keyboard shortcuts**, click a key and press the new combinatio
 | Ctrl + C / X / V, Ctrl + Shift + D, Del | Copy / Cut / Paste / Duplicate / Delete selection |
 | Ctrl + Space | Toggle live handwriting to text |
 | Ctrl + D | Open a PDF in the reference reader |
-| Ctrl + E | Start, pause, or resume a study session, even in another app |
+| Ctrl + E | Start or finish a study session, even in another app |
 | Ctrl + J | Toggle the AI assistant |
 | Ctrl + F | Search in notebook |
 | Ctrl + Shift + B | Show / hide page thumbnails |
