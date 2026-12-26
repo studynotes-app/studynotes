@@ -1,0 +1,631 @@
+﻿<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyNotes — Handgeschreven notities en PDF-aantekeningen</title>
+<meta name="description" content="Maak je collegenotities met de hand, markeer PDF’s en orden je vakken. Download StudyNotes voor Windows of probeer de webapp.">
+<link rel="canonical" href="https://studynotes-app.github.io/studynotes/home/nl/">
+<link rel="alternate" hreflang="en" href="https://studynotes-app.github.io/studynotes/home/">
+<link rel="alternate" hreflang="de" href="https://studynotes-app.github.io/studynotes/home/de/">
+<link rel="alternate" hreflang="ru" href="https://studynotes-app.github.io/studynotes/home/ru/">
+<link rel="alternate" hreflang="es" href="https://studynotes-app.github.io/studynotes/home/es/">
+<link rel="alternate" hreflang="fr" href="https://studynotes-app.github.io/studynotes/home/fr/">
+<link rel="alternate" hreflang="pt" href="https://studynotes-app.github.io/studynotes/home/pt/">
+<link rel="alternate" hreflang="it" href="https://studynotes-app.github.io/studynotes/home/it/">
+<link rel="alternate" hreflang="nl" href="https://studynotes-app.github.io/studynotes/home/nl/">
+<link rel="alternate" hreflang="pl" href="https://studynotes-app.github.io/studynotes/home/pl/">
+<link rel="alternate" hreflang="tr" href="https://studynotes-app.github.io/studynotes/home/tr/">
+<link rel="alternate" hreflang="ja" href="https://studynotes-app.github.io/studynotes/home/ja/">
+<link rel="alternate" hreflang="ko" href="https://studynotes-app.github.io/studynotes/home/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://studynotes-app.github.io/studynotes/home/zh-Hans/">
+<link rel="alternate" hreflang="x-default" href="https://studynotes-app.github.io/studynotes/home/">
+<script>document.documentElement.classList.add('js')</script>
+<!-- (Safari puts a white plate behind a dark icon in a dark tab bar) -->
+<link rel="icon" type="image/png" href="../../icon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../../icon-tab-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../home.css">
+<link rel="stylesheet" href="../download.css">
+<script defer src="../scenes.js"></script>
+<script defer src="../home.js"></script>
+<script defer src="../download.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4l9-1.3v8.4H1zm11-1.6L23 1v10.1H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.5z"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l3-10 9-7 5 5-7 9-10 3 6-6m3-8 5 5"/><circle cx="11" cy="13" r="1.5"/></symbol>
+<symbol id="books" viewBox="0 0 24 24"><path d="M3 4h5v16H3zM8 4h5v16H8zm6 1 4-1 4 15-4 1zM4 8h3m2 8h3"/></symbol>
+<symbol id="web" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.2M9 6.5h.2"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="M4 18v-2a8 8 0 0 1 16 0v2zM7 9 5 6m12 3 2-3M9 14h.1M15 14h.1"/></symbol>
+<symbol id="ios" viewBox="0 0 24 24"><rect x="3" y="3" width="13" height="18" rx="2.5"/><rect x="13" y="9" width="8" height="12" rx="2" fill="var(--bg)"/><path d="M8 18h2"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
+<symbol id="guide" viewBox="0 0 24 24"><path d="M5 5h.1M10 5h10M5 12h.1M10 12h10M5 19h.1M10 19h7"/></symbol>
+<symbol id="store" viewBox="0 0 24 24"><path d="M4 8h16l-1.2 12H5.2zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></symbol>
+</defs></svg>
+
+<header>
+  <nav>
+    <a class="brand" href="#top"><img src="../../icon.png" alt="">StudyNotes</a>
+    <a href="#demo">Rondleiding</a>
+    <a href="#tools">Functies</a>
+    <a href="#pro">Pro</a>
+    <a class="github" href="https://github.com/studynotes-app/studynotes">GitHub ↗</a>
+    <a class="navapp" href="../../">Webapp openen ↗</a>
+    <details class="lang">
+      <summary aria-label="Language: Nederlands"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18"/></svg><span class="lang-name">Nederlands</span><span class="lang-code" aria-hidden="true">NL</span></summary>
+      <ul><li><a href="../" data-lang="en" hreflang="en" lang="en">English</a></li><li><a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" data-lang="pt" hreflang="pt" lang="pt">Português</a></li><li><a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="./" data-lang="nl" hreflang="nl" lang="nl" aria-current="page">Nederlands</a></li><li><a href="../pl/" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="../tr/" data-lang="tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="../zh-Hans/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul>
+    </details>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="sketch left" aria-hidden="true"><svg viewBox="0 0 150 120"><path d="M12 92Q81 85 119 23M21 109L28 12l-7 11 7-11 5 11M6 77l131 4-12-6 12 6-12 5"/><path class="ink" d="M12 53C62 156 78-14 135 49"/></svg><i>f(x)</i></div>
+  <div class="sketch right" aria-hidden="true"><svg viewBox="0 0 140 140"><g transform="rotate(-30 70 70)"><ellipse cx="70" cy="70" rx="58" ry="20"/><ellipse cx="70" cy="70" rx="58" ry="20" transform="rotate(60 70 70)"/><ellipse cx="70" cy="70" rx="58" ry="20" transform="rotate(120 70 70)"/><circle cx="70" cy="70" r="5" fill="currentColor"/><circle cx="114" cy="57" r="4" fill="currentColor"/></g></svg></div>
+  <h1>Collegenotities in<br>je <em>eigen handschrift.<svg viewBox="0 0 420 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18Q174 -4 412 10Q279 7 211 19"/></svg></em></h1>
+  <p class="intro">Schrijf op je slides, schets een grafiek en bewaar elke PDF<br class="wide"> naast je notities in één schrift.</p>
+  <div class="dl-a">
+    <div class="dl-bar-wrap">
+      <div class="tour-tabs dl-tabs" role="tablist" aria-label="Kies je platform">
+        <span class="tour-pill" aria-hidden="true"></span>
+        <button type="button" role="tab" id="dl-tab-win" aria-controls="dl-panel-win" data-os="win" aria-selected="true"><svg aria-hidden="true"><use href="#win"/></svg><span class="dl-tab-long">Windows</span><span class="dl-tab-short">Windows</span></button>
+        <button type="button" role="tab" id="dl-tab-android" aria-controls="dl-panel-android" data-os="android" aria-selected="false"><svg aria-hidden="true"><use href="#android"/></svg><span class="dl-tab-long">Android</span><span class="dl-tab-short">Android</span></button>
+        <button type="button" role="tab" id="dl-tab-ios" aria-controls="dl-panel-ios" data-os="ios" aria-selected="false"><svg aria-hidden="true"><use href="#ios"/></svg><span class="dl-tab-long">iPhone en iPad</span><span class="dl-tab-short">iPhone</span><b class="dl-beta">Bèta</b></button>
+        <button type="button" role="tab" id="dl-tab-web" aria-controls="dl-panel-web" data-os="web" aria-selected="false"><svg aria-hidden="true"><use href="#web"/></svg><span class="dl-tab-long">Browser</span><span class="dl-tab-short">Browser</span></button>
+        <div class="dl-line" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+    <div class="dl-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="tour-bezel dl-bezel">
+        <div class="dl-screen">
+          <div class="dl-panel dl-panel-win is-active" role="tabpanel" id="dl-panel-win" aria-labelledby="dl-tab-win">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes voor Windows</h2>
+              <p class="dl-lead">Je schriften staan in gewone mappen op je computer, met pen, PDF-gereedschap en Pro.</p>
+              <div class="dl-actions">
+                <a class="button primary" data-file="exe" hidden><svg aria-hidden="true"><use href="#win"/></svg>Downloaden voor Windows</a>
+                <a class="button primary" data-instead="exe" href="../../"><svg aria-hidden="true"><use href="#web"/></svg>Openen in de browser</a>
+                <span class="button dl-soon" data-instead="exe" role="link" aria-disabled="true"><svg aria-hidden="true"><use href="#win"/></svg>Windows-app <small>Binnenkort</small></span>
+              </div>
+              <p class="dl-facts"><span>Windows 10 en 11</span><span data-with="exe" hidden>.exe-installatieprogramma</span><a data-file="zip" hidden>Portable ZIP</a><a data-notes hidden>Versienotities ↗</a></p>
+              <p class="vt-line" data-vt hidden><a class="vt-link" data-vt-link target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#shield"/></svg>Gescand op VirusTotal ↗</a><code class="vt-hash" data-vt-hash></code></p>
+              <p class="dl-store" aria-disabled="true"><svg aria-hidden="true"><use href="#store"/></svg><span class="dl-store-name">Microsoft Store</span><b class="dl-beta">Bèta</b><span class="dl-store-state">In ontwikkeling</span></p>
+            </div>
+            <div class="dl-art">
+            <div class="dl-frame" aria-hidden="true">
+              <div class="dl-frame-bar"><span class="drive-dots"><i></i><i></i><i></i></span><span class="dl-url">StudyNotes</span></div>
+              <img data-dl-themed="pdf-desktop" src="../shots/pdf-desktop-dark.webp" width="1280" height="760" loading="lazy" alt="">
+            </div>
+            </div>
+          </div>
+          <div class="dl-panel dl-panel-android" role="tabpanel" id="dl-panel-android" aria-labelledby="dl-tab-android">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes voor Android</h2>
+              <p class="dl-lead">Installeer de app rechtstreeks vanuit het .apk-bestand op een telefoon of tablet.</p>
+              <div class="dl-actions">
+                <a class="button primary" data-file="apk" hidden><svg aria-hidden="true"><use href="#download"/></svg>.apk downloaden</a>
+                <a class="button primary" data-instead="apk" href="../../"><svg aria-hidden="true"><use href="#web"/></svg>Openen in de browser</a>
+                <span class="button dl-soon" data-instead="apk" role="link" aria-disabled="true"><svg aria-hidden="true"><use href="#android"/></svg>Android-app (.apk) <small>Binnenkort</small></span>
+              </div>
+              <p class="dl-facts"><span>Android 10 of nieuwer</span><span data-with="apk" hidden>.apk</span></p>
+            </div>
+            <div class="dl-art">
+            <ol class="dl-steps">
+              <li><i aria-hidden="true">1</i><span><b>Open het bestand</b><small>Tik op het gedownloade .apk-bestand.</small></span></li>
+              <li><i aria-hidden="true">2</i><span><b>Eén keer toestaan</b><small>Android vraagt om installeren uit deze bron toe te staan.</small></span></li>
+              <li><i aria-hidden="true">3</i><span><b>Eroverheen bijwerken</b><small>Installeer nieuwe versies over de oude.</small></span></li>
+            </ol>
+            </div>
+          </div>
+          <div class="dl-panel dl-panel-ios" role="tabpanel" id="dl-panel-ios" aria-labelledby="dl-tab-ios">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes op iPhone en iPad&nbsp;<b class="dl-beta">Bèta</b></h2>
+              <p class="dl-lead">Niet in de App Store. Je kunt de app toch zonder jailbreak installeren, via SideStore.</p>
+              <div class="dl-actions">
+                <a class="button primary" data-guide href="../iphone/nl/"><svg aria-hidden="true"><use href="#guide"/></svg><span>Stapsgewijze uitleg</span></a>
+                <a class="button" data-file="ipa" hidden><svg aria-hidden="true"><use href="#download"/></svg>.ipa</a>
+                <span class="button dl-soon" data-instead="ipa" role="link" aria-disabled="true"><svg aria-hidden="true"><use href="#download"/></svg>.ipa <small>Binnenkort</small></span>
+              </div>
+            </div>
+            <div class="dl-art">
+              <p class="dl-note">instellen duurt ongeveer een uur<svg aria-hidden="true" viewBox="0 0 90 46"><path d="M4 8C22 40 52 44 82 24M82 24l-15 0M82 24l-6 14"/></svg></p>
+            <div class="dl-phone" aria-hidden="true"><div class="dl-screen-phone"><div class="dl-statusbar"><i></i></div><img data-dl-themed="pdf-phone-shelf" src="../shots/pdf-phone-shelf-dark.webp" width="780" height="1620" loading="lazy" alt=""></div></div>
+            </div>
+          </div>
+          <div class="dl-panel dl-panel-web" role="tabpanel" id="dl-panel-web" aria-labelledby="dl-tab-web">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes in de browser</h2>
+              <p class="dl-lead">Niets te installeren. Je notities blijven in deze browser, dus exporteer je werk voordat je sitegegevens wist.</p>
+              <div class="dl-actions">
+                <a class="button primary" href="../../"><svg aria-hidden="true"><use href="#web"/></svg>Openen in de browser</a>
+              </div>
+              <p class="dl-facts"><span>Werkt ook op Mac en Linux</span></p>
+            </div>
+            <div class="dl-art">
+            <div class="dl-frame" aria-hidden="true">
+              <div class="dl-frame-bar"><span class="drive-dots"><i></i><i></i><i></i></span><span class="dl-url">studynotes-app.github.io/studynotes</span></div>
+              <img data-dl-themed="drive-web-shelf" src="../shots/drive-web-shelf-dark.webp" width="1280" height="760" loading="lazy" alt="">
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="dl-terms">Door te downloaden accepteer je de <a href="terms.html">voorwaarden</a> en het <a href="privacy.html">privacybeleid</a>.</p>
+</section>
+
+<section id="demo" class="tour-section" aria-label="Interactieve rondleiding door het product">
+  <div class="tour" id="main-tour" data-tour="main">
+    <div class="tour-bar-wrap">
+      <div class="tour-tabs" role="tablist" aria-label="Scènes van de rondleiding">
+        <span class="tour-pill" aria-hidden="true"></span>
+        <button type="button" role="tab" data-scene="paper" aria-selected="true">Papiersoorten</button>
+        <button type="button" role="tab" data-scene="ink" aria-selected="false">Tekenen</button>
+        <button type="button" role="tab" data-scene="erase" aria-selected="false">Krassen om te wissen</button>
+        <button type="button" role="tab" data-scene="shapes" aria-selected="false">Vormen</button>
+        <button type="button" role="tab" data-scene="formula" aria-selected="false">Formules plakken</button>
+        <button type="button" role="tab" data-scene="drive" aria-selected="false">Synchroniseren met Google Drive</button>
+        <div class="tour-progress" aria-hidden="true"><span class="tour-progress-fill"></span></div>
+      </div>
+    </div>
+    <p class="sr-only tour-status" aria-live="polite" data-paused="Rondleiding gepauzeerd." data-playing="Rondleiding speelt af."></p>
+    <div class="tour-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="tour-desktop-wrap">
+        <div class="tour-bezel">
+          <div class="tour-viewport">
+
+            <!-- Scene 1: Paper styles (Create a new notebook from Library -> real dialog -> try styles -> Create -> opens) -->
+            <div class="tour-scene is-active" data-scene-panel="paper">
+              <img class="layer-img" data-themed="paper-lib" src="../shots/paper-lib-dark.webp" alt="Schriftenbibliotheek van StudyNotes">
+              <div class="ui-ring paper-new-ring" aria-hidden="true"></div>
+              <img class="layer-img paper-dlg-lined" data-themed="paper-dlg-lined" src="../shots/paper-dlg-lined-dark.webp" alt="Venster voor een nieuw schrift met gelinieerd papier gekozen">
+              <img class="layer-img paper-dlg-dotted" data-themed="paper-dlg-dotted" src="../shots/paper-dlg-dotted-dark.webp" alt="Venster voor een nieuw schrift met stippenpapier gekozen">
+              <img class="layer-img paper-dlg-darkpaper" data-themed="paper-dlg-darkpaper" src="../shots/paper-dlg-darkpaper-dark.webp" alt="Venster voor een nieuw schrift met voorbeeld van donker papier">
+              <img class="layer-img paper-dlg-grid" data-themed="paper-dlg-grid" src="../shots/paper-dlg-grid-dark.webp" alt="Venster voor een nieuw schrift met ruitjes van 5 mm gekozen">
+              <div class="ui-ring paper-create-ring" aria-hidden="true"></div>
+              <img class="layer-img paper-created" data-themed="paper-created" src="../shots/paper-created-dark.webp" alt="Nieuw schrift voor analyse met ruitjes van 5 mm">
+            </div>
+
+            <!-- Scene 2: Draw (on the grid paper just created) -->
+            <div class="tour-scene" data-scene-panel="ink">
+              <img class="layer-img" data-themed="paper-created" src="../shots/paper-created-dark.webp" alt="Sinus- en cosinuskrommen tekenen op ruitjes van 5 mm">
+              <div class="tool-pulse" aria-hidden="true"></div>
+              <svg class="scene-svg" viewBox="0 0 1280 760" preserveAspectRatio="none" aria-hidden="true">
+                <g class="ink-axes">
+                  <path class="axis-y" d="M396 558 L396 226 M390 238 L396 226 L402 238" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path class="axis-x" d="M368 394 L896 394 M884 388 L896 394 L884 400" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="410" y="242" fill="#475569" font-size="17" font-family="Inter,sans-serif" font-style="italic">y</text>
+                  <text x="886" y="418" fill="#475569" font-size="17" font-family="Inter,sans-serif" font-style="italic">x</text>
+                  <text x="546" y="268" class="curve-label sin-lbl" fill="#2458db" font-size="17" font-weight="600" font-family="Inter,sans-serif">sin(x)</text>
+                  <text x="412" y="268" class="curve-label cos-lbl" fill="#cb4e54" font-size="17" font-weight="600" font-family="Inter,sans-serif">cos(x)</text>
+                </g>
+                <path class="curve-sin" fill="none" stroke="#2458db" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path class="curve-cos" fill="none" stroke="#cb4e54" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <!-- Scene 3: Scribble to erase (mistake word -> natural flowing scribble -> dissolves -> right word written) -->
+            <div class="tour-scene" data-scene-panel="erase">
+              <img class="layer-img" data-themed="erase-base" src="../shots/erase-base-dark.webp" alt="Door een handgeschreven fout krassen om die te wissen en het juiste woord schrijven">
+              <svg class="scene-svg" viewBox="0 0 1280 760" preserveAspectRatio="none" aria-hidden="true">
+                <g class="erase-wrong-g"></g>
+                <path class="erase-scribble-ribbon" fill="#1e293b" opacity="0"/>
+                <g class="erase-puff-g" opacity="0">
+                  <circle class="erase-puff-ring" cx="630" cy="258" r="24" fill="none" stroke="#3b82f6" stroke-width="2"/>
+                </g>
+                <g class="erase-right-g"></g>
+              </svg>
+            </div>
+
+            <!-- Scene 4: Shapes (rough circle -> hold -> snap, arrow -> snap, rectangle -> snap, labelled sketch) -->
+            <div class="tour-scene" data-scene-panel="shapes">
+              <img class="layer-img" data-themed="shapes-base" src="../shots/shapes-base-dark.webp" alt="Ruwe vormen tekenen en vasthouden tot ze een nette schets met labels worden">
+              <svg class="scene-svg" viewBox="0 0 1280 760" preserveAspectRatio="none" aria-hidden="true">
+                <g class="sh-circle-rough"></g>
+                <circle class="sh-circle-clean" cx="468" cy="396" r="72" fill="rgba(59,130,246,0.08)" stroke="#1d4ed8" stroke-width="3.2" opacity="0"/>
+                <circle class="sh-hold-ring" cx="468" cy="324" r="14" fill="none" stroke="#2563eb" stroke-width="2.4" opacity="0"/>
+
+                <path class="sh-arrow-rough" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+                <g class="sh-arrow-clean" opacity="0">
+                  <line x1="560" y1="396" x2="688" y2="396" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round"/>
+                  <polyline points="674,385 691,396 674,407" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+
+                <path class="sh-rect-rough" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+                <rect class="sh-rect-clean" x="708" y="334" width="168" height="124" rx="12" fill="rgba(124,58,237,0.07)" stroke="#7c3aed" stroke-width="3.2" opacity="0"/>
+
+                <g class="sh-labels" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">
+                  <text class="sh-lbl-1" x="468" y="402" font-size="20" fill="#1e3a8a" opacity="0">Water</text>
+                  <text class="sh-lbl-2" x="626" y="376" font-size="16" fill="#0f766e" opacity="0">Heat</text>
+                  <text class="sh-lbl-3" x="792" y="402" font-size="20" fill="#5b21b6" opacity="0">Steam</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Scene 5: Paste formulas (floating LaTeX card -> pick up -> Ctrl+V -> lands as real KaTeX render) -->
+            <div class="tour-scene" data-scene-panel="formula">
+              <img class="layer-img" data-themed="formula-empty" src="../shots/formula-empty-dark.webp" alt="Lege gelinieerde pagina, klaar om een formule te plakken">
+              <img class="layer-img formula-pasted" data-themed="formula-pasted" src="../shots/formula-pasted-dark.webp" alt="Gezette wortelformule, geplakt in StudyNotes">
+              <div class="latex-card" aria-hidden="true">
+                <div class="latex-head">
+                  <span class="latex-badge">LaTeX</span>
+                  <span class="latex-meta">Markdown + Math</span>
+                </div>
+                <pre class="latex-code"><span class="lx-b">**Quadratic formula**</span>
+<span class="lx-p">-</span> <span class="lx-b">**Equation**:</span> <span class="lx-m">$ax^2 + bx + c = 0$</span>
+<span class="lx-p">-</span> <span class="lx-b">**Discriminant**:</span> <span class="lx-m">$\Delta = b^2 - 4ac$</span>
+
+<span class="lx-d">$$</span><span class="lx-m">x = </span><span class="lx-k">\frac</span><span class="lx-p">{</span><span class="lx-m">-b </span><span class="lx-k">\pm \sqrt</span><span class="lx-p">{</span><span class="lx-m">b^2 - 4ac</span><span class="lx-p">}}{</span><span class="lx-m">2a</span><span class="lx-p">}</span><span class="lx-d">$$</span></pre>
+              </div>
+              <div class="keycap-pill formula-keys" aria-hidden="true">
+                <kbd>Ctrl</kbd><span>+</span><kbd>V</kbd>
+              </div>
+            </div>
+
+            <!-- Scene 6: Google Drive sync (Desktop synced -> neutral Drive folder -> Web app & Phone sign-in -> same notebooks open) -->
+            <div class="tour-scene" data-scene-panel="drive">
+              <img class="layer-img drive-pdf" data-themed="pdf-desktop" src="../shots/pdf-desktop-dark.webp" alt="PDF ‘Waves and sound’ in StudyNotes op de computer">
+              <img class="layer-img drive-shelf" data-themed="pdf-desktop-shelf" src="../shots/pdf-desktop-shelf-dark.webp" alt="StudyNotes-bibliotheek op de computer, gesynchroniseerd met Google Drive">
+              <div class="sync-badge" aria-hidden="true">
+                <svg class="sync-cloud-ico" viewBox="0 0 24 24"><path d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A6 6 0 0 0 6.7 8.4 4.2 4.2 0 0 0 6.5 19Z"/></svg>
+                <span class="sync-dot"></span>
+                <span class="sync-text">Gesynchroniseerd met Google Drive</span>
+              </div>
+
+              <!-- Neutral cloud Drive folder view (no Google logos) -->
+              <div class="drive-browser" aria-hidden="true">
+                <div class="drive-chrome">
+                  <span class="drive-dots"><i></i><i></i><i></i></span>
+                  <span class="drive-crumb">My Drive / <b>StudyNotes</b></span>
+                  <span class="drive-tag">Cloud folder</span>
+                </div>
+                <div class="drive-body">
+                  <div class="drive-side">
+                    <div class="drive-nav-item is-on">StudyNotes</div>
+                    <div class="drive-nav-item">PDFs</div>
+                    <div class="drive-nav-item drive-nav-bk">Backups</div>
+                  </div>
+                  <div class="drive-main">
+                    <div class="drive-sec-title">Folders</div>
+                    <div class="drive-folders">
+                      <div class="drive-folder-card drive-bk-card">
+                        <span class="df-ico df-folder"></span>
+                        <div class="df-meta"><b>Backups</b><span>3 dated backups</span></div>
+                      </div>
+                      <div class="drive-folder-card">
+                        <span class="df-ico df-folder"></span>
+                        <div class="df-meta"><b>PDFs</b><span>Readable exports</span></div>
+                      </div>
+                      <div class="drive-folder-card">
+                        <span class="df-ico df-folder"></span>
+                        <div class="df-meta"><b>Biology</b><span>Course folder</span></div>
+                      </div>
+                    </div>
+                    <div class="drive-sec-title">Notebooks &amp; PDFs</div>
+                    <div class="drive-list drive-files-list">
+                      <div class="drive-row"><span class="df-badge pdf">PDF</span><span class="df-name">Waves and sound.pdf</span><span class="df-info">1 page · Synced</span></div>
+                      <div class="drive-row"><span class="df-badge nb">NB</span><span class="df-name">Calculus</span><span class="df-info">2 pages · Synced</span></div>
+                      <div class="drive-row"><span class="df-badge nb">NB</span><span class="df-name">Algebra</span><span class="df-info">1 page · Synced</span></div>
+                      <div class="drive-row"><span class="df-badge nb">NB</span><span class="df-name">Geography notes</span><span class="df-info">1 page · Synced</span></div>
+                    </div>
+                    <div class="drive-backups-drawer">
+                      <div class="drive-sec-title">StudyNotes / Backups</div>
+                      <div class="drive-list">
+                        <div class="drive-row"><span class="df-badge bk">ZIP</span><span class="df-name">2026-10-14 · Waves and sound.studynotes</span><span class="df-info">1.8 MB</span></div>
+                        <div class="drive-row"><span class="df-badge bk">ZIP</span><span class="df-name">2026-10-12 · Calculus.studynotes</span><span class="df-info">2.4 MB</span></div>
+                        <div class="drive-row"><span class="df-badge bk">ZIP</span><span class="df-name">2026-10-10 · Algebra.studynotes</span><span class="df-info">0.9 MB</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Neutral browser window running the real StudyNotes Web app -->
+              <div class="web-win" aria-hidden="true">
+                <div class="web-chrome">
+                  <span class="drive-dots"><i></i><i></i><i></i></span>
+                  <span class="web-tab">StudyNotes — Web</span>
+                  <span class="web-url">studynotes.example/app</span>
+                  <span class="signin-email web-acct">student@example.com</span>
+                </div>
+                <div class="web-vp">
+                  <img class="layer-img web-empty" data-themed="drive-web-empty" src="../shots/drive-web-empty-dark.webp" alt="StudyNotes-webapp, klaar om Google Drive te koppelen">
+                  <img class="layer-img web-shelf" data-themed="drive-web-shelf" src="../shots/drive-web-shelf-dark.webp" alt="Gesynchroniseerde schriften verschijnen in de StudyNotes-webapp">
+                  <img class="layer-img web-open" data-themed="drive-web-open" src="../shots/drive-web-open-dark.webp" alt="PDF ‘Waves and sound’ geopend in de StudyNotes-webapp">
+                  <div class="hl-mark web-hl" aria-hidden="true"></div>
+                  <div class="signin-card">
+                    <div class="signin-title">Sync your notebooks</div>
+                    <div class="signin-sub">Open your StudyNotes library from any browser</div>
+                    <div class="signin-btn">Continue with Google</div>
+                    <div class="signin-pick">
+                      <span class="signin-avatar">S</span>
+                      <div class="signin-pick-info">
+                        <b>Student account</b>
+                        <span class="signin-email">student@example.com</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone device for Drive / Run anywhere -->
+      <button type="button" class="tour-phone" aria-label="Voorbeeld op de telefoon naar voren halen" aria-pressed="false">
+        <span class="phone-bezel">
+          <span class="phone-speaker" aria-hidden="true"></span>
+          <span class="phone-screen">
+            <img class="layer-img phone-empty" data-themed="pdf-phone-empty" src="../shots/pdf-phone-empty-dark.webp" alt="Bibliotheek op de telefoon wacht op synchronisatie met Google Drive">
+            <span class="phone-signin" aria-hidden="true">
+              <span class="phone-signin-title">Google Drive sync</span>
+              <span class="phone-signin-btn">Continue with Google</span>
+              <span class="phone-signin-acct">student@example.com</span>
+            </span>
+            <img class="layer-img phone-shelf" data-themed="pdf-phone-shelf" src="../shots/pdf-phone-shelf-dark.webp" alt="‘Waves and sound’ gesynchroniseerd in de bibliotheek op de telefoon">
+            <img class="layer-img phone-pdf" data-themed="pdf-phone" src="../shots/pdf-phone-dark.webp" alt="PDF ‘Waves and sound’ geopend op de telefoon">
+            <span class="hl-mark phone-hl" aria-hidden="true"></span>
+          </span>
+        </span>
+      </button>
+
+      <!-- Single continuous cursor traveling across scenes and devices -->
+      <div class="tour-cursor" aria-hidden="true">
+        <span class="cursor-ripple"></span>
+        <span class="cursor-dot"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tools" class="benefits">
+  <article><svg><use href="#pen"/></svg><h3>Schrijf op de slide</h3><p>Markeer een definitie, zet een notitie in de marge en exporteer de PDF met aantekeningen.</p></article>
+  <article><svg><use href="#books"/></svg><h3>Je bestanden blijven van jou</h3><p>Onder Windows staan je schriften in lokale mappen. Koppel je eigen Google Drive als je wilt synchroniseren.</p></article>
+  <article><svg><use href="#web"/></svg><h3>Probeer het op het web</h3><p>De webversie bewaart je notities in deze browser. Exporteer je werk voordat je sitegegevens wist.</p></article>
+</section>
+
+<section id="pro" class="theme-black">
+  <div class="pro-head">
+    <small><svg class="pro-mark" viewBox="0 0 24 24" aria-hidden="true"><g class="pro-nib" fill="#fff" stroke="none" transform="translate(12 12) scale(.02906 .02578) translate(-512 -512)"><path d="M361 174C362 152 376 145 394 156L473 208C480 213 483 220 483.500 230L496 457.910A68 68 0 0 0 497 590.320L497 860C497 875 478 877 471 863C428 766 366 650 286 548C272 530 272 514 282 492C326 392 353 284 361 174Z"/><g transform="matrix(-1 0 0 1 1024 0)"><path d="M361 174C362 152 376 145 394 156L473 208C480 213 483 220 483.500 230L496 457.910A68 68 0 0 0 497 590.320L497 860C497 875 478 877 471 863C428 766 366 650 286 548C272 530 272 514 282 492C326 392 353 284 361 174Z"/></g></g></svg> STUDYNOTES PRO</small>
+    <h2>Van college naar studienotities.</h2>
+    <p>Bekijk de Windows-app in het zwarte thema.</p>
+  </div>
+
+  <div class="tour" id="pro-tour" data-tour="pro">
+    <div class="tour-bar-wrap">
+      <div class="tour-tabs" role="tablist" aria-label="Scènes van de Pro-functies">
+        <span class="tour-pill" aria-hidden="true"></span>
+        <button type="button" role="tab" data-scene="voice" aria-selected="true">Spraak naar tekst</button>
+        <button type="button" role="tab" data-scene="scans" aria-selected="false">Tekst uit scans</button>
+        <button type="button" role="tab" data-scene="ai" aria-selected="false">Jouw AI</button>
+        <button type="button" role="tab" data-scene="chat" aria-selected="false">AI-chat</button>
+        <button type="button" role="tab" data-scene="study" aria-selected="false">Studiesessie</button>
+        <div class="tour-progress" aria-hidden="true"><span class="tour-progress-fill"></span></div>
+      </div>
+    </div>
+    <p class="sr-only tour-status" aria-live="polite" data-paused="Rondleiding gepauzeerd." data-playing="Rondleiding speelt af."></p>
+    <div class="tour-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="tour-desktop-wrap">
+        <div class="tour-bezel">
+          <div class="tour-viewport">
+
+            <!-- Pro Scene 1: Voice to text -->
+            <div class="tour-scene is-active" data-scene-panel="voice">
+              <img class="layer-img" src="../shots/pro-voice-idle.webp" alt="Schrift ‘Waves and sound’ in het zwarte thema">
+              <img class="layer-img voice-rec" src="../shots/pro-voice-rec.webp" alt="Dicteeropname: brandende microfoon en opnamebalk met tijd en niveau">
+              <img class="layer-img voice-line" src="../shots/pro-voice-done.webp" alt="" aria-hidden="true">
+              <img class="layer-img voice-line" src="../shots/pro-voice-done.webp" alt="" aria-hidden="true">
+              <img class="layer-img voice-line" src="../shots/pro-voice-done.webp" alt="" aria-hidden="true">
+              <img class="layer-img voice-done" src="../shots/pro-voice-done.webp" alt="De gedicteerde zinnen op de pagina na het stoppen">
+            </div>
+
+            <!-- Pro Scene 2: Text from scans (photo of a printed handout -> frame a region -> recognised -> edit a word -> same look as the scan) -->
+            <div class="tour-scene" data-scene-panel="scans">
+              <div class="scan-zoom">
+                <img class="layer-img" src="../shots/pro-scan-raw.webp" alt="Gefotografeerde practicumhandleiding in StudyNotes, gereedschap voor tekstvlakken gekozen">
+                <img class="layer-img scan-area-img" src="../shots/pro-scan-area.webp" alt="De omkaderde regels herkend als tekstvakken op de foto">
+                <img class="layer-img scan-select-img" src="../shots/pro-scan-select.webp" alt="Lokaalnummer geselecteerd in het herkende tekstvak">
+                <img class="layer-img scan-edited-img" src="../shots/pro-scan-edited.webp" alt="Lokaalnummer aangepast tijdens het bewerken">
+                <img class="layer-img scan-done-img" src="../shots/pro-scan-done.webp" alt="Bewerkte regel in lettertype, formaat, kleur en helling van de scan">
+                <div class="scan-lasso-rect" aria-hidden="true"></div>
+                <div class="scan-boxes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="scan-reading keycap-pill" aria-hidden="true"><span class="scan-spin"></span><span>Tekst herkennen…</span></div>
+              <div class="scene-note scan-note" aria-hidden="true">Hetzelfde lettertype, formaat, kleur en helling als de foto</div>
+            </div>
+
+            <!-- Pro Scene 3: Your AI (Settings -> AI assistant: assistants and a local model, a model is picked) -->
+            <div class="tour-scene" data-scene-panel="ai">
+              <img class="layer-img" src="../shots/pro-ai-settings.webp" alt="Instellingen van de AI-assistent in het zwarte thema, met assistenten en een lokaal model">
+              <img class="layer-img ai-details-img" src="../shots/pro-ai-details.webp" alt="Gegevens van het lokale model met server en model">
+              <img class="layer-img ai-pick-img" src="../shots/pro-ai-pick.webp" alt="Modellenlijst van de lokale server">
+              <img class="layer-img ai-picked-img" src="../shots/pro-ai-picked.webp" alt="Lokaal model qwen2.5:7b gekozen">
+              <div class="ai-slogan" aria-hidden="true"><b>Draai je eigen lokale modellen.</b><span>Geen account op andermans server.</span></div>
+            </div>
+
+            <!-- Pro Scene 4: AI chat (ask the AI panel -> answer with proposed changes -> Apply puts the summary on a page) -->
+            <div class="tour-scene" data-scene-panel="chat">
+              <img class="layer-img" src="../shots/pro-chat-open.webp" alt="Collegenotities met het paneel van de AI-assistent open">
+              <img class="layer-img chat-typed-img" src="../shots/pro-chat-typed.webp" alt="Vraag getypt in het AI-paneel">
+              <img class="layer-img chat-working-img" src="../shots/pro-chat-working.webp" alt="Het lokale model is bezig">
+              <img class="layer-img chat-answer-img" src="../shots/pro-chat-answer.webp" alt="Antwoord met voorgestelde wijzigingen voor een samenvattingspagina">
+              <img class="layer-img chat-applied-img" src="../shots/pro-chat-applied.webp" alt="Samenvattingspagina toegevoegd aan het schrift">
+            </div>
+
+            <!-- Pro Scene 5: Study session (start -> two sites and a PDF reader, captures counted -> review -> Claude writes notes) -->
+            <div class="tour-scene" data-scene-panel="study">
+              <!-- Base StudyNotes Biology notebook & More menu -->
+              <img class="layer-img" src="../shots/pro-study-start.webp" alt="Biologieschrift in StudyNotes in het zwarte thema">
+              <img class="layer-img study-menu-img" src="../shots/pro-study-menu.webp" alt="Menu ‘Meer’ met de studiesessie gemarkeerd">
+
+              <!-- Neutral example browser window with AI tutor in learning mode -->
+              <div class="tutor-win" aria-hidden="true">
+                <div class="tutor-chrome">
+                  <span class="tutor-dots"><i></i><i></i><i></i></span>
+                  <span class="tutor-tab">TutorDesk — Biology</span>
+                  <span class="tutor-url">tutor.example/biology-osmosis</span>
+                  <span class="tutor-badge">Learning mode · Example content</span>
+                </div>
+                <div class="tutor-body">
+                  <div class="tutor-scroll">
+                    <div class="tutor-msg user">Explain osmosis and what speeds it up for my exam notes.</div>
+                    <div class="tutor-msg ai">
+                      <div class="tutor-ai-tag">TutorDesk AI</div>
+                      <div class="tutor-block tutor-def">
+                        <strong>Osmosis</strong>
+                        <p>The movement of water across a partially permeable membrane, from a dilute solution to a more concentrated one.</p>
+                      </div>
+                      <div class="tutor-block tutor-diag">
+                        <svg viewBox="0 0 300 170" class="tutor-diag-svg" aria-hidden="true">
+                          <rect width="300" height="170" rx="8" fill="#ffffff"/>
+                          <rect x="24" y="46" width="118" height="92" rx="10" fill="#dcecf8"/>
+                          <rect x="158" y="46" width="118" height="92" rx="10" fill="#b9d4ee"/>
+                          <g fill="#2f6fb3">
+                            <circle cx="46" cy="70" r="4"/><circle cx="78" cy="88" r="4"/><circle cx="112" cy="108" r="4"/>
+                            <circle cx="58" cy="116" r="4"/><circle cx="98" cy="68" r="4"/>
+                            <circle cx="176" cy="64" r="4"/><circle cx="196" cy="76" r="4"/><circle cx="218" cy="66" r="4"/>
+                            <circle cx="240" cy="74" r="4"/><circle cx="258" cy="64" r="4"/><circle cx="180" cy="92" r="4"/>
+                            <circle cx="204" cy="98" r="4"/><circle cx="228" cy="90" r="4"/><circle cx="252" cy="94" r="4"/>
+                            <circle cx="174" cy="116" r="4"/><circle cx="196" cy="122" r="4"/><circle cx="220" cy="114" r="4"/>
+                            <circle cx="242" cy="122" r="4"/><circle cx="260" cy="112" r="4"/>
+                          </g>
+                          <line x1="150" y1="38" x2="150" y2="146" stroke="#4b5563" stroke-width="3" stroke-dasharray="7 6"/>
+                          <line x1="96" y1="26" x2="196" y2="26" stroke="#d9480f" stroke-width="3"/>
+                          <polygon points="206,26 192,18 192,34" fill="#d9480f"/>
+                          <text x="150" y="18" text-anchor="middle" font-size="13" font-weight="600" fill="#d9480f" font-family="Inter,sans-serif">water</text>
+                          <text x="83" y="158" text-anchor="middle" font-size="13" font-weight="600" fill="#23272f" font-family="Inter,sans-serif">dilute</text>
+                          <text x="217" y="158" text-anchor="middle" font-size="13" font-weight="600" fill="#23272f" font-family="Inter,sans-serif">concentrated</text>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tutor-sel-box" aria-hidden="true"></div>
+                  <div class="tutor-rclick-ring" aria-hidden="true"></div>
+                </div>
+              </div>
+
+              <!-- A second neutral site: an encyclopedia-style article -->
+              <div class="site-win wiki-win" aria-hidden="true">
+                <div class="tutor-chrome">
+                  <span class="tutor-dots"><i></i><i></i><i></i></span>
+                  <span class="tutor-tab">Cell Biology Wiki</span>
+                  <span class="tutor-url">wiki.example/osmosis</span>
+                </div>
+                <div class="wiki-body">
+                  <div class="wiki-scroll">
+                    <h4>Osmosis in living cells</h4>
+                    <p>Cells are surrounded by a membrane that lets water through but holds back most dissolved substances.</p>
+                    <p>Water therefore moves towards the side with more dissolved particles, until both sides are balanced.</p>
+                    <p>Osmosis is a special case of diffusion: only the water moves, the dissolved particles stay where they are.</p>
+                    <p>It explains why fresh fruit swells in water and why salted vegetables lose water and go soft.</p>
+                    <div class="wiki-list">
+                      <strong>The rate of osmosis rises with:</strong>
+                      <ul>
+                        <li>a higher temperature</li>
+                        <li>a steeper concentration gradient</li>
+                        <li>a larger surface area</li>
+                      </ul>
+                    </div>
+                    <p>In animal cells too much water can make the cell burst; plant cells are protected by their cell wall.</p>
+                  </div>
+                  <div class="site-sel wiki-sel"></div>
+                </div>
+              </div>
+
+              <!-- Another app: a PDF reader with the lecture slides -->
+              <div class="site-win reader-win" aria-hidden="true">
+                <div class="reader-chrome"><span class="reader-ic"></span><span>Lecture 5 – Water transport.pdf</span><span class="reader-app">PDF Reader</span></div>
+                <div class="reader-body">
+                  <div class="reader-page">
+                    <h4>5.2 Water uptake in plants</h4>
+                    <p>Root hair cells have a large surface area for absorbing water from the soil.</p>
+                    <p class="reader-hit">Plant cells take in water by osmosis until the cell wall stops them.</p>
+                    <p>The pressure that builds up keeps the plant upright (turgor).</p>
+                  </div>
+                  <div class="site-sel reader-sel"></div>
+                </div>
+              </div>
+
+              <!-- Small floating Study session capture counter bar -->
+              <div class="study-hud" aria-hidden="true">
+                <span class="study-hud-dot"></span>
+                <span class="study-hud-label">Study session</span>
+                <span class="study-hud-count">0</span>
+                <span class="study-hud-end">Finish</span>
+              </div>
+
+              <!-- Ctrl key cap + Right-click mouse symbol + Flying capture card -->
+              <div class="keycap-pill study-ctrl" aria-hidden="true"><kbd>Ctrl</kbd><span>+ slepen</span></div>
+              <div class="mouse-hint study-rmouse" aria-hidden="true">
+                <svg viewBox="0 0 28 38" aria-hidden="true">
+                  <rect x="2" y="2" width="24" height="34" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+                  <path d="M14 2 h0 a12 12 0 0 1 12 12 v3 h-12 z" fill="#38bdf8" stroke="none"/>
+                  <line x1="2" y1="17" x2="26" y2="17" stroke="#94a3b8" stroke-width="1.6"/>
+                  <line x1="14" y1="2" x2="14" y2="17" stroke="#94a3b8" stroke-width="1.6"/>
+                </svg>
+                <span>Rechtsklik</span>
+              </div>
+              <div class="study-fly-cap" aria-hidden="true"></div>
+
+              <!-- Real Study session review dialog states -->
+              <img class="layer-img study-rev-0" src="../shots/pro-study-review-0.webp" alt="Controlevenster van de studiesessie met de vastgelegde onderdelen">
+              <img class="layer-img study-rev-1" src="../shots/pro-study-review-1.webp" alt="Eerste vastlegging omgezet van afbeelding naar tekst">
+              <img class="layer-img study-rev-2" src="../shots/pro-study-review-2.webp" alt="Tekstfragmenten gemarkeerd als tekst, diagram blijft een afbeelding">
+              <div class="ui-ring study-claude-ring" aria-hidden="true"></div>
+
+              <!-- Real Biology page building up notes (like docs/guide/media/study-roles.webm) -->
+              <img class="layer-img study-page-blank" src="../shots/pro-study-page-blank.webp" alt="Biologieschrift met het paneel van assistent Claude">
+              <img class="layer-img study-reveal-pic" src="../shots/pro-study-page-final.webp" alt="">
+              <img class="layer-img study-reveal-def" src="../shots/pro-study-page-final.webp" alt="">
+              <img class="layer-img study-reveal-list" src="../shots/pro-study-page-final.webp" alt="">
+              <img class="layer-img study-page-final" src="../shots/pro-study-page-final.webp" alt="Door Claude opgemaakte biologienotities in het zwarte thema">
+
+              <!-- Flying tiles from review dialog onto page / through AI chat -->
+              <div class="study-tile-fly fly-pic" aria-hidden="true"><img src="../shots/pro-study-review-2.webp" alt=""></div>
+              <div class="study-tile-fly fly-def" aria-hidden="true"><img src="../shots/pro-study-review-2.webp" alt=""><span class="fly-read">Reading…</span></div>
+              <div class="study-tile-fly fly-list" aria-hidden="true"><img src="../shots/pro-study-review-2.webp" alt=""><span class="fly-read">Reading…</span></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="tour-cursor" aria-hidden="true">
+        <span class="cursor-ripple"></span>
+        <span class="cursor-dot"></span>
+      </div>
+    </div>
+    <p class="ai-slogan-narrow"><b>Draai je eigen lokale modellen.</b> Geen account op andermans server.</p>
+  </div>
+
+  <div class="pro-details">
+    <h3>Inbegrepen bij Pro op Windows</h3>
+    <ul>
+      <li>AI-assistent en chat</li>
+      <li>Dicteren op je eigen apparaat</li>
+      <li>Handschrift direct naar tekst</li>
+      <li>Bewerkbare scans</li>
+      <li>Achtergrond verwijderen</li>
+      <li>Koppeling met de Claude-app</li>
+    </ul>
+    <p class="fine">Studiesessies zijn gratis. Voor gesproken notities is Pro nodig. Sommige AI-tools vragen een account bij de aanbieder.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#top"><img src="../../icon.png" alt="">StudyNotes</a>
+  <a href="https://github.com/studynotes-app/studynotes/blob/main/docs/USER-GUIDE.md">Handleiding ↗</a>
+  <a href="https://github.com/studynotes-app/studynotes">GitHub ↗</a>
+  <a href="../../">Webapp ↗</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="terms.html">Voorwaarden</a>
+</footer>
+</body>
+</html>

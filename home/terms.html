@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyNotes – Terms of use</title>
+<link rel="canonical" href="https://studynotes-app.github.io/studynotes/home/terms.html">
+<link rel="alternate" hreflang="en" href="https://studynotes-app.github.io/studynotes/home/terms.html">
+<link rel="alternate" hreflang="de" href="https://studynotes-app.github.io/studynotes/home/de/terms.html">
+<link rel="alternate" hreflang="ru" href="https://studynotes-app.github.io/studynotes/home/ru/terms.html">
+<link rel="alternate" hreflang="es" href="https://studynotes-app.github.io/studynotes/home/es/terms.html">
+<link rel="alternate" hreflang="fr" href="https://studynotes-app.github.io/studynotes/home/fr/terms.html">
+<link rel="alternate" hreflang="pt" href="https://studynotes-app.github.io/studynotes/home/pt/terms.html">
+<link rel="alternate" hreflang="it" href="https://studynotes-app.github.io/studynotes/home/it/terms.html">
+<link rel="alternate" hreflang="nl" href="https://studynotes-app.github.io/studynotes/home/nl/terms.html">
+<link rel="alternate" hreflang="pl" href="https://studynotes-app.github.io/studynotes/home/pl/terms.html">
+<link rel="alternate" hreflang="tr" href="https://studynotes-app.github.io/studynotes/home/tr/terms.html">
+<link rel="alternate" hreflang="ja" href="https://studynotes-app.github.io/studynotes/home/ja/terms.html">
+<link rel="alternate" hreflang="ko" href="https://studynotes-app.github.io/studynotes/home/ko/terms.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://studynotes-app.github.io/studynotes/home/zh-Hans/terms.html">
+<link rel="alternate" hreflang="x-default" href="https://studynotes-app.github.io/studynotes/home/terms.html">
+<script>
+(function () {
+  function pickLanguage(languages, saved, codes) {
+  if (codes.indexOf(saved) >= 0) return saved;
+  for (const tag of languages || []) {
+    const parts = String(tag).toLowerCase().split('-');
+    let code = parts[0];
+    // Simplified Chinese only: Traditional Chinese readers get their next language.
+    if (code === 'zh') {
+      if (parts.length > 1 && parts[1] !== 'hans' && parts[1] !== 'cn' && parts[1] !== 'sg') continue;
+      code = 'zh-Hans';
+    }
+    if (codes.indexOf(code) >= 0) return code;
+  }
+  return 'en';
+}
+  if (location.protocol === 'file:') return;
+  var query = new URLSearchParams(location.search);
+  if (query.has('record') || query.has('theme')) return;
+  var codes = ["en","de","ru","es","fr","pt","it","nl","pl","tr","ja","ko","zh-Hans"];
+  // Coming from one of our language pages is a choice too (storage may be blocked).
+  var base = new URL('.', location.href).href;
+  if (document.referrer.indexOf(base) === 0 && codes.indexOf(document.referrer.slice(base.length).split('/')[0]) > 0) return;
+  var saved = null;
+  try { saved = localStorage.getItem('studynotes-site-lang'); } catch (e) {}
+  var code = pickLanguage(navigator.languages || [navigator.language], saved, codes);
+  if (code !== 'en') location.replace(code + '/terms.html' + location.search + location.hash);
+})();
+</script>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="./"><img src="../icon.png" alt="">StudyNotes</a>
+    <a class="github" href="privacy.html">Privacy policy</a>
+    <details class="lang">
+      <summary aria-label="Language: English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18"/></svg><span class="lang-name">English</span><span class="lang-code" aria-hidden="true">EN</span></summary>
+      <ul><li><a href="./terms.html" data-lang="en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="de/terms.html" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="ru/terms.html" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="es/terms.html" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="fr/terms.html" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="pt/terms.html" data-lang="pt" hreflang="pt" lang="pt">Português</a></li><li><a href="it/terms.html" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="nl/terms.html" data-lang="nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="pl/terms.html" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="tr/terms.html" data-lang="tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="ja/terms.html" data-lang="ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="ko/terms.html" data-lang="ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="zh-Hans/terms.html" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul>
+    </details>
+  </nav>
+</header>
+<main class="legal">
+<h1>Terms of use</h1>
+<p class="legal-date">Last updated: 24 December 2026</p><section><h3>What StudyNotes is</h3><p>StudyNotes is an app for handwritten notes and PDF annotation for Windows, the web browser, Android, iPhone and iPad. By using it you accept these terms.</p></section><section><h3>Licence</h3><p>StudyNotes is proprietary software. All rights are reserved by its developer. You may download, install and use the released versions free of charge. StudyNotes Pro features need a licence key.</p><p>You may not copy, modify, distribute, sell, decompile or reverse engineer StudyNotes, except where the law expressly allows it. The open-source software and fonts included keep their own licences (Settings → About StudyNotes → Licences).</p></section><section><h3>StudyNotes Pro</h3><p>A licence key switches on the Pro features. A key linked to a Google account works on up to 10 devices, another key on up to 3; a browser counts as a device. When a new device goes over the limit, the one unused longest is removed. A key bound to a single computer can be moved to another one 30 days after its activation or last move. Some keys have an end date. A key can be withdrawn if the payment is returned or the key is misused.</p><p>Some Pro functions need an account with another provider, such as an AI service, with its own prices and terms.</p></section><section><h3>Your content</h3><p>Your notes and files stay yours. We claim no rights to them. You are responsible for what you put into them and for having the right to use material you import.</p></section><section><h3>Backups</h3><p>You are responsible for your own backups. Export or back up important notes, and do so before you clear browser data, remove the app or change devices. Sync is not a backup.</p></section><section><h3>Provided as is</h3><p>StudyNotes is provided &quot;as is&quot;, without warranty of any kind. As far as the law allows, the developer is not liable for claims, damages or loss of data arising from the software or its use. Rights that the law gives you and that cannot be excluded stay as they are.</p><p>Recognised text, transcripts and answers of an AI assistant can be wrong. Check them before you rely on them.</p><p>Online features depend on services that may change or stop.</p></section><section><h3>Changes to these terms</h3><p>The terms may change with new versions. The current text and its date are in the app and on the website. The <a href="privacy.html">privacy policy</a> explains what happens with data.</p></section><section><h3>Contact</h3><p>The developer of StudyNotes: <a href="mailto:mmapylip@gmail.com">mmapylip@gmail.com</a></p></section>
+</main>
+<footer>
+  <a class="brand" href="./"><img src="../icon.png" alt="">StudyNotes</a>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="terms.html">Terms of use</a>
+</footer>
+<script>
+// a chosen language is remembered, as on the start page
+for (const link of document.querySelectorAll('a[data-lang]')) {
+  if (location.protocol === 'file:' && link.pathname.endsWith('/')) link.href += 'index.html';
+  link.addEventListener('click', () => { try { localStorage.setItem('studynotes-site-lang', link.dataset.lang); } catch (e) {} });
+}
+const menu = document.querySelector('.lang');
+addEventListener('click', (e) => { if (!menu.contains(e.target)) menu.open = false; });
+addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.open = false; });
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{a as t}from"./chunk-chunk-ZMM43CX5.js";import{f as o}from"./chunk-chunk-AQUW2WE7.js";var r=o(t());self.onmessage=({data:{id:s,bytes:a}})=>{try{self.postMessage({id:s,md5:r.default.md5Hex(a)})}catch(e){self.postMessage({id:s,error:String(e&&e.message||e)})}};

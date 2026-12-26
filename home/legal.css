@@ -1,0 +1,13 @@
+/* The privacy policy and the terms (scripts/site-legal.js), on top of home.css. */
+main.legal{width:min(760px,92%);margin:0 auto;padding:32px 0 56px;color:var(--sub);overflow-wrap:anywhere}
+.legal h1,html:not(:lang(en)) .legal h1{font-size:clamp(28px,6vw,40px);line-height:1.15;letter-spacing:-.03em;color:var(--ink);margin:0 0 6px}
+.legal h3{font-size:17px;color:var(--ink);margin:26px 0 8px}
+.legal strong{color:var(--ink)}
+.legal a{color:var(--blue);text-decoration:underline}
+.legal code{font-size:.92em}
+.legal p{margin:0 0 12px}
+.legal li{margin-bottom:6px}
+.legal-date,.legal-note{font-size:13px;margin:0 0 10px}
+.legal-summary{background:rgba(101,154,255,.12);border-radius:14px;padding:16px 20px;margin:18px 0}
+.legal-summary h3{margin:0 0 6px}
+.legal-summary ul{margin:0;padding-left:20px}
