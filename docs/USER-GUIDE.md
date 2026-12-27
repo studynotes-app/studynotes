@@ -21,11 +21,18 @@ A **Welcome to StudyNotes** window says in short what happens to your data. It l
 policy, which open inside the app. Click **Continue** to accept them. To read them again, open **Settings → About →
 Terms and privacy**.
 
+## The guide inside the app
+
+**Settings → Guide** shows a short clip and a few lines for each function, only for the functions your device has. On a
+phone the clips are filmed on a phone. If your computer or phone asks for less motion, a clip waits until you tap it.
+
+![The library with folders and notebooks](guide/library.webp)
+
 ## Your notes and sync
 
 - Notes are saved automatically, as you write.
 - They are stored as plain folders. The default location is `Documents\StudyNotes`.
-- To sync between PCs: use the built-in **Google Drive sync**, or open **Settings (gear icon) → Change…** and pick a folder inside OneDrive or Dropbox.
+- To sync between PCs: use the built-in **Google Drive sync**, or open **Settings → Library & backups → Change…** and pick a folder inside OneDrive or Dropbox.
 - Don't edit the same notebook on two PCs at the same time. If the sync client creates conflict copies, StudyNotes leaves them alone.
 - On Windows, deleted notebooks and folders go to the Recycle Bin. In the web app and on Android, iPhone and iPad they go
   to **Trash** in the library (on a phone under **More**). After 30 days there an item is deleted for good.
@@ -76,7 +83,8 @@ counts as a device.
 ## Features
 
 - **Library:**
-  - Folders and notebooks with covers
+  - Folders and notebooks with covers: **New → Notebook** lets you try covers and papers before you create it
+  - Choose several items (Ctrl + click; on a phone hold one, then tap the others) and move them with **To folder**
   - Rename, duplicate, move (also by drag & drop onto a folder), delete
   - Text notes (**New → Text note**): Markdown with formulas, tables, checklists and images
   - Drag PDFs from Explorer into the window to import them
@@ -84,6 +92,10 @@ counts as a device.
   - Only visible pages are rendered; the rest load on demand, so huge PDFs stay fast
   - Pages get a quick preview while you scroll fast, then turn sharp
   - Zoom up to 600% with Ctrl + mouse wheel or a touchpad pinch
+- **Writing:**
+  - Scribble back and forth over handwriting to erase it
+  - **Formula…** in the insert menu builds a formula from signs, or from LaTeX
+  - Paste formatted text, Markdown or LaTeX
 - **Paper notebooks:**
   - Blank, lined, narrow ruled, grid or dotted paper
   - A4, A5, Letter or A4 landscape
@@ -116,6 +128,52 @@ counts as a device.
   installs StudyNotes cannot update itself (Homebrew, winget, Chocolatey) the settings show the command to copy. The check asks
   `registry.npmjs.org` (Claude Code, Codex) or Google's Antigravity update server for the newest version number and sends
   nothing about you or your notes. Switch it off with **Check for assistant updates** in Settings › AI assistant.
+
+![Handwriting and a drawing on a lined page](guide/write.webp)
+
+![Highlighter, ink and a margin note on a PDF page](guide/pdf.webp)
+
+![Building a formula](guide/formula.webp)
+
+## Study cards
+
+Switch on **Study cards** under **Settings → Add-ons**. Make decks for a notebook or a text note, or import Anki decks.
+Click or tap a card to see the answer, then grade it with **Again**, **Hard**, **Good** or **Easy**: it comes back when it
+is due.
+
+![A study card with its answer](guide/cards.webp)
+
+## Lectures and recordings
+
+- Record lectures in the phone app. On the computer they appear under **Lectures** in the library with their transcript.
+- Select words in a transcript and choose **To note** to put them into a note with a link back.
+- On the phone, open a recording to play it; a transcript made on your computer appears there too.
+
+![Lecture transcripts on the computer](guide/lectures.webp)
+
+## Study session and screen recording
+
+Both are free add-ons for the computer (Screen recording: Windows only).
+
+- **Study session:** **More → Study session** in a notebook. It collects text and pictures from other programs while you
+  study: copy, hold Alt and drag an area, or speak a remark with the microphone in the bar. **Finish** opens the review:
+  **Lay out without AI** puts everything on the page, or Claude writes the notes (Pro).
+- **Screen recording:** **Record the screen** in the library. Choose **Only StudyNotes** or the whole screen, then
+  **Start recording**; **Stop and save** keeps the video on this computer.
+
+## Light and dark
+
+The moon button in the library turns the window dark. Settings offers Light, Dark and Black themes; more designs come with
+StudyNotes Pro. On a phone, **Appearance** also has **Glass** and the items of the **Bottom bar**.
+
+![The library in the dark theme](guide/library-dark.webp)
+
+## On a phone
+
+- The bar at the bottom leads to the library, the Guide, Settings and, when switched on, Recordings and Cards.
+- **+** creates something new in the library; in a notebook it adds a photo, a sticker or a page.
+- Tap a favourite pen to switch to it.
+- Hold an item in the library to select it.
 
 ## One folder per subject
 
