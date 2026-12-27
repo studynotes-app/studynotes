@@ -56,7 +56,8 @@ there: window, folders, paired devices, microphone, tablet buttons, shortcuts, f
 
 - A device that had its own settings takes over those of the account and shows **Undo** once.
 - **Settings → Cloud sync → Sync settings and stickers** switches it off for this device.
-- **Sync AI keys (encrypted)** is asked once. The keys are stored encrypted in your Google Drive (this needs Google Drive;
+- **Sync AI keys (encrypted)** is asked once for your account; your other devices then take the keys by themselves (a phone may
+  want one tap on **Sign in** first). The keys are stored encrypted in your Google Drive (this needs Google Drive;
   with Nextcloud or WebDAV only settings and stickers travel). Switching it off keeps the keys on the device.
 
 ## Recordings from the phone to the PC
