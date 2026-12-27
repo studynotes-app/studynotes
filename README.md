@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://studynotes-app.github.io/studynotes/home/">
-    <img src="docs/screenshots/hero.webp" width="960" alt="StudyNotes: lecture notes in your own hand. A handwritten page about photosynthesis with a drawn leaf.">
+    <img src="docs/screenshots/2.0/site-ink.webp" width="800" alt="A heading and a drawing of a pendulum written with two colours">
   </a>
 </p>
 
@@ -27,32 +27,42 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/pens.webp" alt="Close-up of a leaf drawn by hand, with the pen tool bar">
-      <br><b>Pens like on paper.</b> Ballpoint, fountain pen, pencil, marker, brush and neon, with pen pressure, and a highlighter.
+      <img src="docs/screenshots/2.0/lasso.webp" alt="Handwriting is circled with the lasso, moved and gets another colour">
+      <br><b>Pens like on paper.</b> Ballpoint, fountain pen, pencil, marker, brush and neon, with pen pressure, and a highlighter. Circle ink with the lasso to move it or change its colour.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/pdf.webp" alt="A lecture slide with a circled formula and a handwritten remark">
-      <br><b>Write right on the slides.</b> Highlight, circle and comment in any PDF, also in scripts with hundreds of pages.
+      <img src="docs/screenshots/2.0/reader.webp" alt="A PDF is open beside the page and a note is written next to it">
+      <br><b>PDF and notes side by side.</b> Read on one side and write on the other, or highlight and comment right in the PDF.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/shapes.webp" alt="Hand-drawn circle, arrow and rectangle turned into clean shapes">
+      <img src="docs/screenshots/2.0/shapes.webp" alt="A rough circle, rectangle and arrow become clean shapes">
       <br><b>Draw it roughly, get it clean.</b> Hold the pen still and a rough circle, arrow or box becomes a clean shape. Scribble over a word to erase it.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/formula.webp" alt="The quadratic formula set in a notebook page">
+      <img src="docs/screenshots/2.0/rich-paste.webp" alt="Markdown with a formula is copied and becomes a formatted text on the page">
       <br><b>Paste formulas.</b> Markdown and LaTeX from a chat or a web page arrive as real headings, lists and formulas.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/scans.webp" alt="A photographed handout with its text being edited">
+      <img src="docs/screenshots/2.0/editableScans.webp" alt="Printed text of a scan is framed and becomes editable">
       <br><b>Edit a photo of a handout.</b> The text becomes editable and keeps the font, size, colour and tilt of the picture. <i>Pro on Windows</i>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/screenshots/summary.webp" alt="AI assistant beside a summary page it wrote">
+      <img src="docs/screenshots/2.0/ai.webp" alt="The assistant answers a question and adds it to the page">
       <br><b>Bring your own AI.</b> Use your own assistant, an API key or a local model. It reads your notes and adds pages you can undo. <i>Pro</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/2.0/cards.webp" alt="A study card is turned over and graded">
+      <br><b>Study cards.</b> Flashcards with spaced repetition, with Anki import. A free add-on.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/2.0/recordings.webp" alt="A sentence of a lecture transcript goes into a note">
+      <br><b>Lectures as text.</b> Record on the phone, read the transcript on the computer and take sentences into your notes.
     </td>
   </tr>
 </table>
@@ -68,7 +78,7 @@
 ## Where it runs
 
 <p align="center">
-  <img src="docs/screenshots/devices.webp" width="860" alt="The same notebook on a computer, a tablet and a phone">
+  <img src="docs/screenshots/2.0/folders.webp" width="800" alt="A new folder is made and a notebook dragged into it">
 </p>
 
 | Platform | Now |
