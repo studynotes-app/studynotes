@@ -107,6 +107,7 @@ counts as a device.
   - Whole notebook, current page or a page range, to PDF
   - Ink stays vector, so it's sharp at any zoom, and the original PDF pages are kept intact
   - **File size** in the export and send menus: *Balanced* (default) gives photos the sharpness their size on the page needs, *Small file* goes further, *Original quality* puts them in as stored. The notebook itself is never changed.
+  - **Export as StudyNotes file…** (menu of a notebook or folder, export menu of the open notebook) writes a `.studynotes` file for somebody else in which everything stays editable; open it with a double click, by dropping it on the library or with *Import notes…*. Chats with the assistant, links to lecture recordings and your progress with the study cards are not in it. Pages you deleted from a PDF and the cropped-away part of a picture can still be inside the file; to share only what is visible, export a PDF.
 - **Undo / redo** for everything, including page changes.
 - **Tabs** for several open notebooks.
 - **Assistant updates** (desktop, Pro): once a day StudyNotes checks whether Claude Code, Codex or Antigravity has a newer
