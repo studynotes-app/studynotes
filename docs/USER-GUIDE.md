@@ -182,6 +182,12 @@ StudyNotes Pro. On a phone, **Appearance** also has **Glass** and the items of t
 - A finished lecture transcript of that subject shows in the folder as a card. Select it to open the transcript.
 - To move a lecture that has a study note to another subject, choose **Move to…** in the menu of its card.
 
+## Search inside a text note
+
+**Ctrl+F** opens a small search bar over the note; on a phone choose **Search** in the note's ⋯ menu. All matches are marked,
+without regard to case and accents, also in tables, code and the LaTeX of formulas. **Enter** or **F3** goes to the next one,
+**Shift** goes back, **Esc** closes and leaves the cursor at the match.
+
 ## Source links in text notes
 
 A phrase in a text note can lead to the place where it comes from: a note, a notebook page or a moment in a lecture.
@@ -202,6 +208,9 @@ A phrase in a text note can lead to the place where it comes from: a note, a not
 - The other way round: select text in a text note and choose **To page** to put it on a notebook page.
 
 ## Assistant in text notes
+
+Answers in the chat (here and everywhere else) show formulas, tables, code, lists, quotes and links as text notes do.
+Links open in your browser; **Copy** still gives the Markdown text.
 
 On the computer, with StudyNotes Pro. Open the assistant in a text note that is in a subject folder.
 
