@@ -54,7 +54,7 @@ paper and notes style, PDF size, reading and writing options, the AI provider an
 Telegram sticker packs. Changes apply without a restart, also while a notebook is open. What belongs to one device stays
 there: window, folders, paired devices, microphone, tablet buttons, shortcuts, finger or mouse drawing, licence and sign-in.
 
-- A device that had its own settings takes over those of the account and shows **Undo** once.
+- A device that had its own settings takes over those of the account.
 - **Settings → Cloud sync → Sync settings and stickers** switches it off for this device.
 - **Sync AI keys (encrypted)** is asked once for your account; your other devices then take the keys by themselves (a phone may
   want one tap on **Sign in** first). The keys are stored encrypted in your Google Drive (this needs Google Drive;
