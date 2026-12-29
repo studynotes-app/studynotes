@@ -34,7 +34,8 @@ phone the clips are filmed on a phone. If your computer or phone asks for less m
 - They are stored as plain folders. The default location is `Documents\StudyNotes`.
 - To sync between PCs: use the built-in **Google Drive sync**, or open **Settings → Library & backups → Change…** and pick a folder inside OneDrive or Dropbox.
 - Don't edit the same notebook on two PCs at the same time. If the sync client creates conflict copies, StudyNotes leaves them alone.
-- On Windows, deleted notebooks and folders go to the Recycle Bin. In the web app and on Android, iPhone and iPad they go
+- On Windows, deleted notebooks and folders go to the Recycle Bin. In a library on a drive without one
+  (a USB stick, a network drive), in the web app and on Android, iPhone and iPad they go
   to **Trash** in the library (on a phone under **More**). After 30 days there an item is deleted for good.
 
 Folder layout, one folder per notebook:
@@ -141,6 +142,9 @@ counts as a device.
 Switch on **Study cards** under **Settings → Add-ons**. Make decks for a notebook or a text note, or import Anki decks.
 Click or tap a card to see the answer, then grade it with **Again**, **Hard**, **Good** or **Easy**: it comes back when it
 is due.
+
+The automatic backups keep every deck too. **Restore from backup…** in the menu of a deck or of the cards of a folder adds
+an earlier copy as a new deck; the cards of a notebook come back with the notebook.
 
 ![A study card with its answer](guide/cards.webp)
 
