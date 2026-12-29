@@ -66,10 +66,14 @@ there: window, folders, paired devices, microphone, tablet buttons, shortcuts, f
 Lectures recorded on the phone go to your PC, which turns them into text. Phone and PC find each other by themselves:
 
 1. Sign in to Google Drive with the same account in StudyNotes on the phone and on the PC.
-2. Leave StudyNotes open on the PC, with **Receive lectures from my phone** on (it is on by default).
+2. Leave StudyNotes open on the PC, with **Lecture recordings** on in Settings › Phone and computer (it is on by default).
 3. Record a lecture, or open the PC connection on the phone. Connecting can take 15 minutes.
 
-- Without Google Drive, or to connect at once, scan the code the PC shows.
+- Without Google Drive, or to connect at once: on the PC open Settings › Phone and computer, press **Pair a phone** and scan
+  the code with the phone, in the same section of its settings.
+- The same section says what goes through the computer: lecture recordings, dictation and the AI assistant (the last two with
+  Pro). Each has its own switch. With **Lecture recordings** off, nothing is lost: recordings wait on the phone, or
+  in your Google Drive if the phone is signed in there, and come to the computer when it is on again. Switches do not disconnect anything; only **Remove** (PC) and **Disconnect** (phone) do.
 - A phone connected this way cannot use the AI of the PC until you select **Allow** in the list of phones.
 - A phone or PC you remove does not come back by itself. Scan the code to connect it again.
 - **Connect through my Google account** switches this off, on the phone and on the PC.
@@ -124,10 +128,18 @@ counts as a device.
   - **Export as StudyNotes file…** (menu of a notebook or folder, export menu of the open notebook) writes a `.studynotes` file for somebody else in which everything stays editable; open it with a double click, by dropping it on the library or with *Import notes…*. Chats with the assistant, links to lecture recordings and your progress with the study cards are not in it. Pages you deleted from a PDF and the cropped-away part of a picture can still be inside the file; to share only what is visible, export a PDF.
 - **Undo / redo** for everything, including page changes.
 - **Tabs** for several open notebooks.
+- **Setting up the AI assistant** (Pro): StudyNotes has no AI of its own. **Settings › AI assistant** shows a short tour the
+  first time; **How it works** opens it again. There are two ways:
+  - **API key** of Google, OpenAI or Anthropic: works everywhere, the service bills the requests.
+  - **Your subscription on the computer** (Claude, ChatGPT or a Google account): press **Connect**. If the helper program of the
+    maker is missing, StudyNotes for Windows asks and then installs it with the maker's own installer, from `claude.ai`,
+    `chatgpt.com` or `antigravity.google`. You can close the settings meanwhile; opened again, they show how far it is, or
+    **Sign in** when it is done. The sign-in opens in your browser. A phone can use it through the computer:
+    **Settings › Phone and computer**.
 - **Assistant updates** (desktop, Pro): once a day StudyNotes checks whether Claude Code, Codex or Antigravity has a newer
   version, only for the assistants you use in StudyNotes. A click on the small notice next to the library title
   installs it; its cross hides that version. Settings › AI assistant has **Update** on each assistant and **Update all**. For
-  installs StudyNotes cannot update itself (Homebrew, winget, Chocolatey) the settings show the command to copy. The check asks
+  installs StudyNotes cannot update itself (Homebrew, winget, Chocolatey) use the program they were installed with. The check asks
   `registry.npmjs.org` (Claude Code, Codex) or Google's Antigravity update server for the newest version number and sends
   nothing about you or your notes. Switch it off with **Check for assistant updates** in Settings › AI assistant.
 
