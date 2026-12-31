@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在 iPhone 和 iPad 上使用 StudyNotes — 安装指南</title>
+<meta name="description" content="图文步骤：无需越狱，用 SideStore 在 iPhone 或 iPad 上安装 StudyNotes。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://studynotes-app.github.io/studynotes/home/iphone/zh-Hans/">
+<link rel="alternate" hreflang="en" href="https://studynotes-app.github.io/studynotes/home/iphone/">
+<link rel="alternate" hreflang="de" href="https://studynotes-app.github.io/studynotes/home/iphone/de/">
+<link rel="alternate" hreflang="ru" href="https://studynotes-app.github.io/studynotes/home/iphone/ru/">
+<link rel="alternate" hreflang="es" href="https://studynotes-app.github.io/studynotes/home/iphone/es/">
+<link rel="alternate" hreflang="fr" href="https://studynotes-app.github.io/studynotes/home/iphone/fr/">
+<link rel="alternate" hreflang="pt" href="https://studynotes-app.github.io/studynotes/home/iphone/pt/">
+<link rel="alternate" hreflang="it" href="https://studynotes-app.github.io/studynotes/home/iphone/it/">
+<link rel="alternate" hreflang="nl" href="https://studynotes-app.github.io/studynotes/home/iphone/nl/">
+<link rel="alternate" hreflang="pl" href="https://studynotes-app.github.io/studynotes/home/iphone/pl/">
+<link rel="alternate" hreflang="tr" href="https://studynotes-app.github.io/studynotes/home/iphone/tr/">
+<link rel="alternate" hreflang="ja" href="https://studynotes-app.github.io/studynotes/home/iphone/ja/">
+<link rel="alternate" hreflang="ko" href="https://studynotes-app.github.io/studynotes/home/iphone/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://studynotes-app.github.io/studynotes/home/iphone/zh-Hans/">
+<link rel="alternate" hreflang="x-default" href="https://studynotes-app.github.io/studynotes/home/iphone/">
+<link rel="icon" type="image/png" href="../../../icon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../../../icon-tab-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../../home.css">
+<link rel="stylesheet" href="../guide.css">
+<script defer src="../guide.js"></script>
+</head>
+<body id="top" class="guide">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a14 14 0 0 1 18 0M6.5 13a9 9 0 0 1 11 0M10 17a4 4 0 0 1 4 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.500-3 8.400-7 10-4-1.600-7-5.500-7-10V6z"/></symbol><symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V6a1.500 1.500 0 0 1 3 0v5V4.500a1.500 1.500 0 0 1 3 0V11 6a1.500 1.500 0 0 1 3 0v8c0 4-2 7-6 7s-5-2-7-7c-.6-1.500 1.200-2.500 2.200-1z"/></symbol><symbol id="i-vpn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.500"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.500"/></symbol><symbol id="i-hammer" viewBox="0 0 24 24"><path d="M4 20l9-9M11 5l8 8 2-2-6-6c-2-1-4-1-6 1z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.500l5 5L20 6.500"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M3.500 7l8.500 6.500L20.500 7"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.500"/><path d="M2 19h20"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol><symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.500 20c1-4.500 4-6 7.500-6s6.500 1.500 7.500 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.500 11l4.500 4.500L16.500 11M5 20h14"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.300 6.300M20 5v6h-6"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></symbol><symbol id="i-cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-apps" viewBox="0 0 24 24"><path d="M12 3l8.500 4.500L12 12 3.500 7.500zM3.500 12L12 16.500 20.500 12M3.500 16.500L12 21l8.500-4.500"/></symbol></defs></svg>
+
+<header>
+  <nav>
+    <a class="brand" href="../../"><img src="../../../icon.png" alt="">StudyNotes</a>
+    <a class="github" href="https://github.com/studynotes-app/studynotes">GitHub ↗</a>
+    <a class="navapp" href="../../../">打开网页版 ↗</a>
+    <details class="lang">
+      <summary aria-label="Language: 简体中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18"/></svg><span class="lang-name">简体中文</span><span class="lang-code" aria-hidden="true">ZH</span></summary>
+      <ul><li><a href="../" data-lang="en" hreflang="en" lang="en">English</a></li><li><a href="../de/" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="../es/" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="../fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" data-lang="pt" hreflang="pt" lang="pt">Português</a></li><li><a href="../it/" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="../nl/" data-lang="nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="../pl/" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="../tr/" data-lang="tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="./" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a></li></ul>
+    </details>
+  </nav>
+</header>
+
+<div class="layout">
+<aside class="rail"><nav aria-label="章节"><div class="rail-total"><span>已完成步骤</span> <b class="rail-count"></b><i class="rail-bar"><i></i></i></div><ol><li><a href="#overview"><span class="rail-n">0</span><span class="rail-t">概览</span><small data-count="overview"></small></a></li><li><a href="#computer"><span class="rail-n">1</span><span class="rail-t">电脑</span><small data-count="computer"></small></a></li><li><a href="#account"><span class="rail-n">2</span><span class="rail-t">新账户</span><small data-count="account"></small></a></li><li><a href="#prepare"><span class="rail-n">3</span><span class="rail-t">准备 iPhone</span><small data-count="prepare"></small></a></li><li><a href="#connect"><span class="rail-n">4</span><span class="rail-t">安装 SideStore</span><small data-count="connect"></small></a></li><li><a href="#settings"><span class="rail-n">5</span><span class="rail-t">iPhone 设置</span><small data-count="settings"></small></a></li><li><a href="#signin"><span class="rail-n">6</span><span class="rail-t">无法登录</span><small data-count="signin"></small></a></li><li><a href="#install"><span class="rail-n">7</span><span class="rail-t">StudyNotes</span><small data-count="install"></small></a></li><li><a href="#later"><span class="rail-n">8</span><span class="rail-t">之后</span><small data-count="later"></small></a></li></ol><button type="button" class="rail-reset">清除勾选</button></nav></aside>
+<main>
+<section class="chapter overview" id="overview" aria-labelledby="h-overview">
+<div class="ov-top">
+<div>
+<h1 id="h-overview">在 <em>iPhone 和 iPad</em> 上使用 StudyNotes</h1>
+<p class="intro">App Store 里没有 StudyNotes。<br>SideStore 无需越狱即可安装它，并用你自己的免费账户签名。<br>电脑只需要用一次，之后手机自己续期。</p>
+<ul class="chips">
+<li><svg class="i " aria-hidden="true"><use href="#i-clock"/></svg>约 1 小时</li>
+<li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>无需越狱</li>
+<li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>免费</li>
+</ul>
+</div>
+<figure class="pic pic-hero" id="pic-overview" role="img" aria-label="用数据线连接 iPhone 的电脑"><div class="cable"><div class="cb-laptop"><div class="cb-screen"><span class="cb-app"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b></div><i class="cb-base"></i></div><div class="cb-wire"><svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C50 40 55 14 100 14S150 40 200 40"/></svg><span>USB</span></div><div class="cb-phone"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></div></div></figure>
+</div>
+<div class="note key"><svg class="i " aria-hidden="true"><use href="#i-person"/></svg><p><b>请专门为此新建一个 Apple 账户。</b>不要用你的个人账户。</p></div>
+<h2 class="sub-h">需要准备什么</h2>
+<ul class="needs"><li><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg><span>装有 <b>iOS 18</b> 或更高版本的 iPhone 或 iPad</span></li><li><svg class="i " aria-hidden="true"><use href="#i-laptop"/></svg><span>Windows 电脑或 Mac 加一根数据线，<b>只在设置时需要</b></span></li><li><svg class="i " aria-hidden="true"><use href="#i-mail"/></svg><span>一个<b>新的</b>邮箱地址和一个电话号码</span></li><li><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg><span><b>Wi-Fi</b>。只有蜂窝数据不够</span></li></ul>
+<h2 class="sub-h">实话实说的限制</h2>
+<ul class="cards"><li class="card"><div class="art slots" aria-hidden="true"><span class="slot"><i class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></i><small>SideStore</small></span><span class="slot"><i class="appicon sn-ico"><img src="../../../icon.png" alt=""></i><small>StudyNotes</small></span><span class="slot free"><i class="appicon"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></i><small>剩 1 个</small></span></div><h3>同时 3 个 App</h3><p>免费的 Apple 账户最多运行 3 个侧载 App，SideStore 也算在内。</p></li><li class="card"><div class="art week" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><span><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg></span></div><h3>签名有效期 7 天</h3><p>当 Wi-Fi 和 WireGuard 打开时，SideStore 会在手机上续期。每周检查一次。</p></li><li class="card"><div class="art keep" aria-hidden="true"><span class="ver"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>v1</small></span><svg class="i arrow" aria-hidden="true"><use href="#i-chev"/></svg><span class="ver new"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>v2</small></span><b><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>笔记保留</b></div><h3>更新不会丢笔记</h3><p>新版本直接覆盖旧版本安装。不要先删除 App。</p></li></ul>
+<div class="note warn"><svg class="i " aria-hidden="true"><use href="#i-hammer"/></svg><p>SideStore 是<b>预发布软件</b>（当前版本 0.7.0-alpha）。Apple 一有改动，某个步骤就可能失效。</p></div>
+</section>
+
+<section class="chapter" id="computer" aria-labelledby="h-computer">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">1</span><div><h2 id="h-computer">在电脑上</h2><p>两个程序。iloader 负责把 SideStore 装到手机上。</p></div></header>
+<div class="os-tabs" role="tablist" aria-label="你的电脑"><button type="button" role="tab" id="tab-win" data-os="win" aria-controls="os-win" aria-selected="true">Windows</button><button type="button" role="tab" id="tab-mac" data-os="mac" aria-controls="os-mac" aria-selected="false">Mac</button></div>
+<div class="os-panel" id="os-win" role="tabpanel" aria-labelledby="tab-win">
+<ol class="steps">
+<li class="step" id="win-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p><a href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener noreferrer">从 Apple</a> 安装 iTunes。</p></div>
+<figure class="pic pic-desk" id="pic-itunes" role="img" aria-label="带“安装”按钮的 iTunes 安装程序"><div class="win "><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iTunes</span></div><div class="win-body"><div class="setup"><span class="appicon t-pink"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iTunes</b><small>Apple</small><span class="btn hit" data-n="1">安装</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>iTunes 自带 iPhone 驱动。如果电脑认不出手机，请改用 Microsoft Store 里的“Apple 设备”App。</p></div></details>
+<label class="done"><input type="checkbox" data-done="win-1"><span>完成</span></label>
+</li>
+<li class="step" id="win-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>从 <a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a> 下载 Windows 版 iloader。</p></div>
+<figure class="pic pic-desk" id="pic-win-download" role="img" aria-label="提供 Windows 版下载的 iloader 网站"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>iloader.app</span></div><div class="win-body web"><div class="setup"><span class="il-logo big"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b><span class="btn hit" data-n="2"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg>Windows (.msi)</span><span class="btn ghost">Windows (.exe)</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>官方来源只有两个：<a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a> 和 <a href="https://github.com/nab138/iloader" target="_blank" rel="noopener noreferrer">github.com/nab138/iloader</a>。不要从其他地方下载。</p></div></details>
+<label class="done"><input type="checkbox" data-done="win-2"><span>完成</span></label>
+</li>
+<li class="step" id="win-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>运行安装程序，然后打开 iloader。</p></div>
+<figure class="pic pic-desk" id="pic-win-iloader" role="img" aria-label="刚启动的 iloader 窗口"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name hit" data-n="3"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-field dim">Apple ID Email...</span><span class="il-field dim">Apple ID Password...</span><span class="il-btn primary">登录</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>不支持 32 位处理器的 Windows，也不支持 ARM 版 Windows 10。</p></div></details>
+<label class="done"><input type="checkbox" data-done="win-3"><span>完成</span></label>
+</li>
+</ol>
+</div>
+<div class="os-panel" id="os-mac" role="tabpanel" aria-labelledby="tab-mac">
+<ol class="steps">
+<li class="step" id="mac-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>从 <a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a> 下载 Mac 版 iloader。</p></div>
+<figure class="pic pic-desk" id="pic-mac-download" role="img" aria-label="提供 Mac 版下载的 iloader 网站"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>iloader.app</span></div><div class="win-body web"><div class="setup"><span class="il-logo big"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b><span class="btn hit" data-n="1"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg>macOS (.dmg)</span><span class="btn ghost">Linux</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>官方来源只有两个：<a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a> 和 <a href="https://github.com/nab138/iloader" target="_blank" rel="noopener noreferrer">github.com/nab138/iloader</a>。不要从其他地方下载。</p></div></details>
+<label class="done"><input type="checkbox" data-done="mac-1"><span>完成</span></label>
+</li>
+<li class="step" id="mac-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>打开文件，把 iloader 拖到“应用程序”里。</p></div>
+<figure class="pic pic-desk" id="pic-mac-drag" role="img" aria-label="把 iloader 图标拖到“应用程序”文件夹"><div class="win "><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="win-body"><div class="drag"><span class="dg hit" data-n="2"><i class="il-logo big"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></i><small>iloader</small></span><svg viewBox="0 0 80 20" class="dg-arrow" aria-hidden="true"><path d="M2 10h70M62 3l12 7-12 7"/></svg><span class="dg"><i class="il-logo big folder"><svg class="i " aria-hidden="true"><use href="#i-folder"/></svg></i><small>应用程序</small></span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="mac-2"><span>完成</span></label>
+</li>
+<li class="step" id="mac-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>打开 iloader。Mac 不需要 iTunes。</p></div>
+<figure class="pic pic-desk" id="pic-mac-iloader" role="img" aria-label="刚启动的 iloader 窗口"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name hit" data-n="3"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-field dim">Apple ID Email...</span><span class="il-field dim">Apple ID Password...</span><span class="il-btn primary">登录</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="mac-3"><span>完成</span></label>
+</li>
+</ol>
+</div>
+<p class="aside">Linux 也可以：见 <a href="https://docs.sidestore.io/docs/installation/prerequisites" target="_blank" rel="noopener noreferrer">SideStore 的前提条件</a>。</p>
+</section>
+
+<section class="chapter" id="account" aria-labelledby="h-account">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">2</span><div><h2 id="h-account">一个新的 Apple 账户</h2><p>与你的账户分开。免费。在网页上注册不需要银行卡。</p></div></header>
+<ol class="steps">
+<li class="step" id="acc-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>打开 <a href="https://account.apple.com" target="_blank" rel="noopener noreferrer">account.apple.com</a>，选择<b>创建你的 Apple 账户</b>。</p></div>
+<figure class="pic pic-desk" id="pic-account-open" role="img" aria-label="带创建账户链接的 account.apple.com"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>account.apple.com</span></div><div class="win-body web"><div class="setup"><b>Apple Account</b><span class="field"></span><span class="link hit" data-n="1">创建你的 Apple 账户</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="acc-1"><span>完成</span></label>
+</li>
+<li class="step" id="acc-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>输入一个<b>新的</b>邮箱地址和一个能收到信息的电话号码。</p></div>
+<figure class="pic pic-desk" id="pic-account-form" role="img" aria-label="填了新邮箱地址的注册表单"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>account.apple.com</span></div><div class="win-body web"><div class="form"><span class="field"><small>名</small>Student</span><span class="field"><small>姓</small>Example</span><span class="field"><small>出生日期</small>01.01.2000</span><span class="field hit" data-n="2"><small>邮箱：它将成为你的新账户</small>student@example.com</span><span class="field"><small>密码</small>••••••••••••</span><span class="field"><small>电话号码</small>+86 ••• •••• ••••</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>为什么要单独的账户：这个密码要输入到两个社区工具里。你的照片、购买记录和 iCloud 不会受影响。</p><p>如果 Apple 提示无法创建账户，请查看 <a href="https://support.apple.com/108647" target="_blank" rel="noopener noreferrer">Apple 帮助页面</a>。</p></div></details>
+<label class="done"><input type="checkbox" data-done="acc-2"><span>完成</span></label>
+</li>
+<li class="step" id="acc-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>输入 Apple 发到邮箱和手机的验证码。</p></div>
+<figure class="pic pic-desk" id="pic-account-code" role="img" aria-label="验证码输入框"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>account.apple.com</span></div><div class="win-body web"><div class="setup"><svg class="i " aria-hidden="true"><use href="#i-mail"/></svg><b>验证码</b><span class="codes hit" data-n="3"><i>4</i><i>1</i><i></i><i></i><i></i><i></i></span><span class="btn">继续</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="acc-3"><span>完成</span></label>
+</li>
+</ol>
+<div class="note key"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg><p><b>不要用新账户登录 iPhone 的“设置”。</b>它只给 iloader 和 SideStore 用。</p></div>
+</section>
+
+<section class="chapter" id="prepare" aria-labelledby="h-prepare">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">3</span><div><h2 id="h-prepare">准备 iPhone</h2><p>iPad 上的步骤相同。</p></div></header>
+<ol class="steps">
+<li class="step" id="pre-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>在<b>“设置”›“通用”›“关于本机”</b>里查看版本：需为 18 或更高。</p></div>
+<figure class="pic pic-phone" id="pic-about" role="img" aria-label="“设置”“通用”“关于本机”里的 iOS版本"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>通用</span><span class="nav-right"></span></div><div class="ios-title">关于本机</div></div><div class="grp"><div class="row"><span class="rl">名称</span><span class="rv">学生的 iPhone</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row hit" data-n="1"><span class="rl">iOS版本</span><span class="rv">27.2</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">型号名称</span><span class="rv">iPhone</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="pre-1"><span>完成</span></label>
+</li>
+<li class="step" id="pre-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>还没设密码？请先打开。</p></div>
+<figure class="pic pic-phone" id="pic-passcode" role="img" aria-label="“面容ID与密码”里的“打开密码”"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>设置</span><span class="nav-right"></span></div><div class="ios-title">面容ID与密码</div></div><div class="grp"><div class="row hit" data-n="2"><span class="rl"><span class="blue">打开密码</span></span></div><div class="row"><span class="rl"><span class="off">更改密码</span></span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="pre-2"><span>完成</span></label>
+</li>
+<li class="step" id="pre-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>连接无线局域网（Wi-Fi）。</p></div>
+<figure class="pic pic-phone" id="pic-wifi" role="img" aria-label="已连接网络的无线局域网设置"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>设置</span><span class="nav-right"></span></div><div class="ios-title">Wi-Fi</div></div><div class="grp"><div class="row"><span class="rl">Wi-Fi</span><span class="sw on"><i></i></span></div><div class="row hit" data-n="3"><span class="rl">Home Wi-Fi</span><svg class="i blue" aria-hidden="true"><use href="#i-check"/></svg></div></div><div class="grp-h">网络</div><div class="grp"><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="rl">Library</span></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="rl">Cafe</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="pre-3"><span>完成</span></label>
+</li>
+<li class="step" id="pre-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>从 App Store 获取 <a href="https://apps.apple.com/app/wireguard/id1441195209" target="_blank" rel="noopener noreferrer">WireGuard</a>。先不要打开。</p></div>
+<figure class="pic pic-phone" id="pic-store" role="img" aria-label="App Store 中带“获取”按钮的 WireGuard"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-right"></span></div><div class="ios-title">App Store</div></div><div class="store"><span class="appicon big t-red"><svg class="i " aria-hidden="true"><use href="#i-vpn"/></svg></span><span class="rl"><b>WireGuard</b><small>工具</small><span class="get hit" data-n="4">获取</span></span></div><div class="store-shots"><i></i><i></i></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>这里它只是手机内部的 VPN，让 SideStore 能和手机通信。没有任何流量发往服务器。</p><p>旧教程会提到 <b>LocalDevVPN</b>。Apple 已在 2026 年 12 月将它从 App Store 下架。如果它在你的已购项目里，仍可下载使用：在其中轻点 <b>Connect</b>，并跳过第 5 节的第 8 至 13 步。</p></div></details>
+<label class="done"><input type="checkbox" data-done="pre-4"><span>完成</span></label>
+</li>
+</ol>
+</section>
+
+<section class="chapter" id="connect" aria-labelledby="h-connect">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">4</span><div><h2 id="h-connect">连接并安装 SideStore</h2><p>在 iloader 完成之前不要拔掉数据线。</p></div></header>
+<ol class="steps">
+<li class="step wide" id="con-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>用数据线把 iPhone 连到电脑。</p></div>
+<figure class="pic pic-desk" id="pic-cable" role="img" aria-label="电脑和 iPhone 之间的数据线"><div class="cable"><div class="cb-laptop"><div class="cb-screen"><span class="cb-app"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b></div><i class="cb-base"></i></div><div class="cb-wire hit" data-n="1"><svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C50 40 55 14 100 14S150 40 200 40"/></svg><span>USB</span></div><div class="cb-phone"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-1"><span>完成</span></label>
+</li>
+<li class="step" id="con-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>解锁手机并轻点<b>信任</b>。</p></div>
+<figure class="pic pic-phone" id="pic-trust" role="img" aria-label="“要信任此电脑吗”，“信任”按钮"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>要信任此电脑吗？</b><p>此电脑将可以访问你的设置和数据。</p></div><div class="al-btns"><span class="al-btn  hit" data-n="2">信任</span><span class="al-btn ">不信任</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-2"><span>完成</span></label>
+</li>
+<li class="step" id="con-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>输入密码。</p></div>
+<figure class="pic pic-phone" id="pic-trust-code" role="img" aria-label="在 iPhone 上输入密码"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="pass"><b>输入密码</b><div class="dots hit" data-n="3"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></div><div class="keys"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i class="blank"></i><i>0</i><i class="blank"></i></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-3"><span>完成</span></label>
+</li>
+<li class="step" id="con-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>在 iloader 中用<b>新</b>账户登录。</p></div>
+<figure class="pic pic-desk" id="pic-il-login" role="img" aria-label="用新账户登录 iloader"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-field">student@example.com</span><span class="il-field">••••••••••••</span><span class="il-check"><i></i>保存凭据</span><span class="il-btn primary hit" data-n="4">登录</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>地址区分大小写。只在自己的电脑上勾选“Save Credentials”。</p></div></details>
+<label class="done"><input type="checkbox" data-done="con-4"><span>完成</span></label>
+</li>
+<li class="step" id="con-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>输入 Apple 发到你手机号的 6 位验证码。</p></div>
+<figure class="pic pic-desk" id="pic-il-code" role="img" aria-label="iloader 要求输入六位验证码"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-body dimmed"><div class="il-modal"><h5>双重认证</h5><p>请输入发送到您设备的验证码。</p><span class="il-field big hit" data-n="5">4 1 0 7 2 5</span><span class="il-btn primary">提交</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-5"><span>完成</span></label>
+</li>
+<li class="step" id="con-6">
+<div class="step-head"><span class="step-n" aria-hidden="true">6</span><p>在 <b>Devices</b> 下点按你的 iPhone。</p></div>
+<figure class="pic pic-desk" id="pic-il-device" role="img" aria-label="iloader 设备列表中的 iPhone"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-logged"><small>当前登录账户</small><b>student@example.com</b></span></div><div class="il-card"><h5>iDevice</h5><span class="il-dev sel hit" data-n="6"><b>学生的 iPhone</b><small>USB</small><em>已选择</em></span><span class="il-btn">刷新</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>没有列出？解锁手机，用 USB 数据线而不是 Wi-Fi，换一个接口，按 Refresh。</p></div></details>
+<label class="done"><input type="checkbox" data-done="con-6"><span>完成</span></label>
+</li>
+<li class="step" id="con-7">
+<div class="step-head"><span class="step-n" aria-hidden="true">7</span><p>点按 <b>SideStore（稳定版）</b>。</p></div>
+<figure class="pic pic-desk" id="pic-il-install" role="img" aria-label="iloader 中的 SideStore（稳定版）按钮"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>iDevice</h5><span class="il-dev sel"><b>学生的 iPhone</b><small>USB</small><em>已选择</em></span><span class="il-btn">刷新</span></div><div class="il-card"><h5>快捷安装</h5><div class="il-grid"><span class="il-btn hit" data-n="7">SideStore（稳定版）</span><span class="il-btn">SideStore（Nightly版）</span><span class="il-btn">LiveContainer + SideStore</span><span class="il-btn">导入 IPA</span></div></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-7"><span>完成</span></label>
+</li>
+<li class="step" id="con-8">
+<div class="step-head"><span class="step-n" aria-hidden="true">8</span><p>等到出现 <b>SideStore 安装成功！</b></p></div>
+<figure class="pic pic-desk" id="pic-il-done" role="img" aria-label="iloader 显示 SideStore 安装成功"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-body dimmed"><div class="il-modal"><h5>正在安装 SideStore</h5><ul class="il-steps"><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>下载 SideStore</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>签名并安装 SideStore</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>导入配对文件</li></ul><span class="il-ok hit" data-n="8">SideStore 安装成功！</span><span class="il-btn">忽略</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-8"><span>完成</span></label>
+</li>
+</ol>
+</section>
+
+<section class="chapter" id="settings" aria-labelledby="h-settings">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">5</span><div><h2 id="h-settings">在 iPhone 上设置</h2><p>顺序很重要：信任、开发者模式、VPN，然后登录。</p></div></header>
+<ol class="steps">
+<li class="step" id="set-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>打开<b>“设置”›“通用”›“VPN与设备管理”</b>。</p></div>
+<figure class="pic pic-phone" id="pic-vpn-mgmt" role="img" aria-label="“设置”“通用”“VPN与设备管理”"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>设置</span><span class="nav-right"></span></div><div class="ios-title">通用</div></div><div class="grp"><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></span><span class="rl">关于本机</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></span><span class="rl">软件更新</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><div class="grp"><div class="row hit" data-n="1"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></span><span class="rl">VPN与设备管理</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-clock"/></svg></span><span class="rl">日期与时间</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-1"><span>完成</span></label>
+</li>
+<li class="step" id="set-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>在<b>开发者App</b> 下轻点你的新账户。</p></div>
+<figure class="pic pic-phone" id="pic-dev-app" role="img" aria-label="“开发者App”下列出的新账户"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>通用</span><span class="nav-right"></span></div><div class="ios-title">VPN与设备管理</div></div><div class="grp"><div class="row"><span class="rl">VPN</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><div class="grp-h">开发者App</div><div class="grp"><div class="row hit" data-n="2"><span class="tile t-blue"><svg class="i " aria-hidden="true"><use href="#i-person"/></svg></span><span class="rl">student@example.com</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-2"><span>完成</span></label>
+</li>
+<li class="step" id="set-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>轻点<b>信任</b>。</p></div>
+<figure class="pic pic-phone" id="pic-dev-trust" role="img" aria-label="信任开发者的按钮"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>返回</span><span class="nav-right"></span></div><div class="ios-title long">student@example.com</div></div><div class="grp"><div class="row hit" data-n="3"><span class="rl"><span class="blue">信任“student@example.com”</span></span></div></div><div class="grp-h">来自此开发者的 App</div><div class="grp"><div class="row"><span class="tile t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore</span><span class="rv">未受信任</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-3"><span>完成</span></label>
+</li>
+<li class="step" id="set-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>轻点<b>允许并重新启动</b>并输入密码。</p></div>
+<figure class="pic pic-phone" id="pic-allow-restart" role="img" aria-label="允许并重新启动"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>允许来自此开发者的App？</b><p>设备将重新启动以完成操作。</p></div><div class="al-btns"><span class="al-btn  hit" data-n="4">允许并重新启动</span><span class="al-btn bold">取消</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-4"><span>完成</span></label>
+</li>
+<li class="step" id="set-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>打开<b>“设置”›“隐私与安全性”</b>，向下滚动，轻点<b>开发者模式</b>。</p></div>
+<figure class="pic pic-phone" id="pic-privacy" role="img" aria-label="底部有“开发者模式”的“隐私与安全性”"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>设置</span><span class="nav-right"></span></div><div class="ios-title long">隐私与安全性</div></div><div class="grp"><div class="row"><span class="tile t-blue"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg></span><span class="rl">定位服务</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-orange"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg></span><span class="rl">跟踪</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><div class="gap">⋮</div><div class="grp"><div class="row hit" data-n="5"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-hammer"/></svg></span><span class="rl">开发者模式</span><span class="rv">关闭</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>手机上装好 SideStore 后，才会出现这一项。</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-5"><span>完成</span></label>
+</li>
+<li class="step" id="set-6">
+<div class="step-head"><span class="step-n" aria-hidden="true">6</span><p>打开开关，轻点<b>重新启动</b>。</p></div>
+<figure class="pic pic-phone" id="pic-dev-mode" role="img" aria-label="开发者模式开关和重新启动提示"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>返回</span><span class="nav-right"></span></div><div class="ios-title">开发者模式</div></div><div class="grp"><div class="row"><span class="rl">开发者模式</span><span class="sw on"><i></i></span></div></div></div><div class="alert"><div class="al-body"><b>要打开开发者模式吗？</b><p>开发者模式会降低 iPhone 的安全性。需要重新启动。</p></div><div class="al-btns side"><span class="al-btn ">取消</span><span class="al-btn bold hit" data-n="6">重新启动</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-6"><span>完成</span></label>
+</li>
+<li class="step" id="set-7">
+<div class="step-head"><span class="step-n" aria-hidden="true">7</span><p>重新启动后轻点<b>打开</b>并输入密码。</p></div>
+<figure class="pic pic-phone" id="pic-dev-confirm" role="img" aria-label="重新启动后的“打开”"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>要打开开发者模式吗？</b><p>输入密码以确认。</p></div><div class="al-btns side"><span class="al-btn ">取消</span><span class="al-btn bold hit" data-n="7">打开</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-7"><span>完成</span></label>
+</li>
+<li class="step" id="set-8">
+<div class="step-head"><span class="step-n" aria-hidden="true">8</span><p>打开 SideStore，进入 <b>Settings › User Customizations</b>。如果出现 VPN 警告，关掉即可。</p></div>
+<figure class="pic pic-phone" id="pic-ss-settings" role="img" aria-label="带 User Customizations 一行的 SideStore 设置"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-right"></span></div><div class="ios-title">Settings</div></div><div class="grp-h">ADVANCED SETTINGS</div><div class="grp"><div class="row hit" data-n="8"><span class="rl">User Customizations</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Anisette Servers</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Pairing File Management</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-8"><span>完成</span></label>
+</li>
+<li class="step" id="set-9">
+<div class="step-head"><span class="step-n" aria-hidden="true">9</span><p>轻点 <b>Export WireGuard Config</b> 旁的共享按钮，选择<b>保存到“文件”</b>。</p></div>
+<figure class="pic pic-phone" id="pic-ss-export" role="img" aria-label="带共享按钮的 Export WireGuard Config"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">User Customizations</div></div><div class="grp-h">EMPROXY &amp; WIREGUARD</div><div class="grp"><div class="row hit" data-n="9"><span class="rl">Export WireGuard Config<small>Exports SideStore.conf</small></span><svg class="i " aria-hidden="true"><use href="#i-share"/></svg></div><div class="row"><span class="rl">EMProxy (WireGuard) Server<small>Restart required</small></span><span class="sw"><i></i></span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-9"><span>完成</span></label>
+</li>
+<li class="step" id="set-10">
+<div class="step-head"><span class="step-n" aria-hidden="true">10</span><p>打开 WireGuard，轻点 <b>+</b>，再轻点<b>导入配置或压缩包</b>。选择 <b>SideStore.conf</b>。</p></div>
+<figure class="pic pic-phone" id="pic-wg-add" role="img" aria-label="带“导入配置或压缩包”菜单项的 WireGuard"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div></div><div class="ctx sheet"><span class="hit" data-n="10">导入配置或压缩包</span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-10"><span>完成</span></label>
+</li>
+<li class="step" id="set-11">
+<div class="step-head"><span class="step-n" aria-hidden="true">11</span><p>轻点<b>允许</b>并输入密码。</p></div>
+<figure class="pic pic-phone" id="pic-vpn-allow" role="img" aria-label="添加 VPN 配置的询问框，“允许”按钮"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div></div><div class="alert"><div class="al-body"><b>“WireGuard”想添加 VPN 配置</b></div><div class="al-btns"><span class="al-btn  hit" data-n="11">允许</span><span class="al-btn bold">不允许</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-11"><span>完成</span></label>
+</li>
+<li class="step" id="set-12">
+<div class="step-head"><span class="step-n" aria-hidden="true">12</span><p>打开 <b>SideStore</b> 隧道。</p></div>
+<figure class="pic pic-phone" id="pic-wg-on" role="img" aria-label="WireGuard 中已打开的 SideStore 隧道"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div><div class="grp"><div class="row hit" data-n="12"><span class="rl">SideStore</span><span class="sw on"><i></i></span></div></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>状态栏或控制中心里的 VPN 标志表示它已打开。其他 VPN 要关掉：iPhone 一次只能运行一个。</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-12"><span>完成</span></label>
+</li>
+<li class="step" id="set-13">
+<div class="step-head"><span class="step-n" aria-hidden="true">13</span><p>回到 SideStore，打开 <b>EMProxy (WireGuard) Server</b>，轻点 <b>Restart Now</b>。SideStore 会关闭：请重新打开。</p></div>
+<figure class="pic pic-phone" id="pic-ss-emproxy" role="img" aria-label="开关 EMProxy (WireGuard) Server"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">User Customizations</div></div><div class="grp-h">EMPROXY &amp; WIREGUARD</div><div class="grp"><div class="row"><span class="rl">Export WireGuard Config<small>Exports SideStore.conf</small></span><svg class="i " aria-hidden="true"><use href="#i-share"/></svg></div><div class="row hit" data-n="13"><span class="rl">EMProxy (WireGuard) Server<small>Restart required</small></span><span class="sw on"><i></i></span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-13"><span>完成</span></label>
+</li>
+<li class="step" id="set-14">
+<div class="step-head"><span class="step-n" aria-hidden="true">14</span><p>打开<b>“设置”›“App”›“SideStore”</b>，打开<b>本地网络</b>。</p></div>
+<figure class="pic pic-phone" id="pic-local-network" role="img" aria-label="“设置”“App”“SideStore”中已打开的“本地网络”"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>App</span><span class="nav-right"></span></div><div class="ios-title">SideStore</div></div><div class="grp-h">允许 SideStore 访问</div><div class="grp"><div class="row hit" data-n="14"><span class="tile t-blue"><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="rl">本地网络</span><span class="sw on"><i></i></span></div><div class="row"><span class="tile t-red"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">通知</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg></span><span class="rl">后台App刷新</span><span class="sw on"><i></i></span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-14"><span>完成</span></label>
+</li>
+<li class="step" id="set-15">
+<div class="step-head"><span class="step-n" aria-hidden="true">15</span><p>打开 SideStore，用新账户登录。</p></div>
+<figure class="pic pic-phone" id="pic-ss-signin" role="img" aria-label="用新账户登录 SideStore"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ss-sign"><b>Sign in with your Apple ID</b><span class="ss-field">student@example.com</span><span class="ss-field">••••••••••••</span><span class="ss-btn hit" data-n="15">Sign In</span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>会再次要求验证码。SideStore 可以通过短信发送。</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-15"><span>完成</span></label>
+</li>
+<li class="step" id="set-16">
+<div class="step-head"><span class="step-n" aria-hidden="true">16</span><p>在 <b>My Apps</b> 中，轻点 SideStore 旁边的 <b>7 DAYS</b>。</p></div>
+<figure class="pic pic-phone" id="pic-ss-days" role="img" aria-label="SideStore 旁边有 7 DAYS 按钮的 My Apps"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="ss-plus"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span><span class="nav-right"></span></div><div class="ios-title">My Apps</div></div><div class="ss-sec"><b>Installed</b><span class="ss-all">Refresh All</span></div><div class="ss-app"><span class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore<small>SideStore Team</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days hit" data-n="16">7 DAYS</span></span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>第一次刷新会完成设置。SideStore 可能关闭几秒并发来通知，属正常现象。</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-16"><span>完成</span></label>
+</li>
+<li class="step" id="set-17">
+<div class="step-head"><span class="step-n" aria-hidden="true">17</span><p>如果询问证书，轻点 <b>Refresh Now</b> 或 <b>Yes</b>。</p></div>
+<figure class="pic pic-phone" id="pic-ss-cert" role="img" aria-label="证书提示框，Refresh Now 按钮"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Signing certificate</b><p>SideStore needs a new signing certificate.</p></div><div class="al-btns side"><span class="al-btn ">Cancel</span><span class="al-btn bold hit" data-n="17">Refresh Now</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-17"><span>完成</span></label>
+</li>
+</ol>
+<div class="note ok"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><p><b>SideStore 准备好了。</b>可以收起电脑了。</p></div>
+</section>
+
+<section class="chapter" id="signin" aria-labelledby="h-signin">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">6</span><div><h2 id="h-signin">如果无法登录</h2><p>2026 年秋季起常见：Apple 改了服务器。如果已经登录成功，请跳过本节。</p></div></header>
+<ul class="codes-row" aria-label="适用的错误代码"><li><code>503</code></li><li><code>401</code></li><li><code>-45063</code></li><li><code>-22410</code></li><li><code>-22441</code></li></ul>
+<ol class="steps">
+<li class="step" id="fix-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>在 SideStore 中打开 <b>Settings › User Customizations</b>，关闭 <b>On-Device Anisette</b>。</p></div>
+<figure class="pic pic-phone" id="pic-fix-ondevice" role="img" aria-label="已关闭的 On-Device Anisette"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">User Customizations</div></div><div class="grp-h">ANISETTE</div><div class="grp"><div class="row hit" data-n="1"><span class="rl">On-Device Anisette<small>Run ADI directly on device</small></span><span class="sw"><i></i></span></div><div class="row"><span class="rl">Anisette Client Configuration</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Reset adi.pb</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>“Anisette”是 Apple 在登录时需要的电脑相关数据。SideStore 从辅助服务器获取，或在手机上生成。你的密码不会发给该服务器。</p></div></details>
+<label class="done"><input type="checkbox" data-done="fix-1"><span>完成</span></label>
+</li>
+<li class="step" id="fix-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>在 <b>Settings › Anisette Servers</b> 中选择 <b>SideStore (new)</b>。</p></div>
+<figure class="pic pic-phone" id="pic-fix-server" role="img" aria-label="已选中服务器 SideStore (new)"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">Anisette Servers</div></div><div class="grp"><div class="row"><span class="rl">SideStore</span></div><div class="row hit" data-n="2"><span class="rl">SideStore (new)</span><svg class="i blue" aria-hidden="true"><use href="#i-check"/></svg></div><div class="row"><span class="rl">SideStore (Windows ADI)</span></div><div class="row"><span class="rl">jkcoxson</span></div><div class="row"><span class="rl">Lill q</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-2"><span>完成</span></label>
+</li>
+<li class="step" id="fix-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>在同一页面关闭 <b>Enable Auto Rotation</b>。</p></div>
+<figure class="pic pic-phone" id="pic-fix-rotation" role="img" aria-label="已关闭的 Enable Auto Rotation"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">Anisette Servers</div></div><div class="grp"><div class="row"><span class="rl">SideStore (new)</span><svg class="i blue" aria-hidden="true"><use href="#i-check"/></svg></div></div><div class="gap">⋮</div><div class="grp"><div class="row hit" data-n="3"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg></span><span class="rl">Enable Auto Rotation</span><span class="sw"><i></i></span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-3"><span>完成</span></label>
+</li>
+<li class="step" id="fix-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p><b>User Customizations › Anisette Client Configuration</b>：<b>Fetch</b>，然后 <b>Save as Overrides</b>。</p></div>
+<figure class="pic pic-phone" id="pic-fix-sync" role="img" aria-label="Remote Server Sync 中的 Fetch 和 Save as Overrides"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Back</span><span class="nav-right"></span></div><div class="ios-title">Client Configuration</div></div><div class="grp"><div class="row"><span class="rl">Remote Server Sync</span><span class="ss-mini hit" data-n="4">Fetch</span></div></div><span class="ss-btn ghost hit" data-n="4">Save as Overrides</span></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-4"><span>完成</span></label>
+</li>
+<li class="step" id="fix-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p><b>User Customizations › Reset adi.pb</b>，保留请求头自定义。</p></div>
+<figure class="pic pic-phone" id="pic-fix-reset" role="img" aria-label="保留请求头自定义的同时重置 adi.pb"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Reset adi.pb</b><p>Clear local Anisette provisioning data.</p><span class="al-check hit" data-n="5"><i><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></i>Keep header customizations</span></div><div class="al-btns side"><span class="al-btn">Cancel</span><span class="al-btn bad">Reset &amp; Sign Out</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-5"><span>完成</span></label>
+</li>
+<li class="step" id="fix-6">
+<div class="step-head"><span class="step-n" aria-hidden="true">6</span><p>重新登录。</p></div>
+<figure class="pic pic-phone" id="pic-fix-again" role="img" aria-label="重新登录"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ss-sign"><b>Sign in with your Apple ID</b><span class="ss-field">student@example.com</span><span class="ss-field">••••••••••••</span><span class="ss-btn hit" data-n="6">Sign In</span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>仍然失败？换一个服务器重试：SideStore (Windows ADI)、jkcoxson、jkcoxson (Windows ADI) 或 Lill q。</p></div></details>
+<label class="done"><input type="checkbox" data-done="fix-6"><span>完成</span></label>
+</li>
+</ol>
+<div class="extra"><div class="extra-text"><h3>iloader 自己也登录不了？</h3><p>在其设置中换一个 <b>Anisette 服务器</b> 再试。</p></div><figure class="pic pic-desk" id="pic-il-server" role="img" aria-label="iloader 设置里的 Anisette 服务器列表"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>设置</h5><small>Anisette 服务器：</small><span class="il-field select hit" data-n="7">SideStore (.io)<b>⌄</b></span></div></div></div></figure></div>
+<details class="reported"><summary><svg class="i " aria-hidden="true"><use href="#i-person"/></svg><span>用户反馈，官方指南中没有</span></summary>
+<div class="reported-body"><div><p>错误 <code>503</code>：在 <b>Client Info</b> 中，把 <code>macOS;</code> 改为 <code>Mac OS X;</code>。</p><p>之后出现 <code>401</code> 或 <code>-22410</code>：有人用服务器 <code>mac-ani.jkcoxson.com</code> 和下面这一行成功了，然后执行 Reset adi.pb：</p><pre><code>&lt;MacBookPro13,3&gt; &lt;Mac OS X;26.6;25F84&gt; &lt;com.apple.AuthKit/1 (com.apple.akd/1.0)&gt;</code></pre><p><a href="https://github.com/SideStore/SideStore/issues/1745" target="_blank" rel="noopener noreferrer">SideStore issue #1745</a> · <a href="https://github.com/SideStore/SideStore/issues/1790" target="_blank" rel="noopener noreferrer">SideStore issue #1790</a></p></div><figure class="pic pic-phone" id="pic-fix-clientinfo" role="img" aria-label="把 macOS 换成 Mac OS X 的 Client Info"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Back</span><span class="nav-right"></span></div><div class="ios-title">Client Configuration</div></div><div class="grp"><div class="row code"><span class="rl"><small>Client Info</small>&lt;MacBookPro13,3&gt; &lt;<mark class="hit" data-n="1">Mac OS X</mark>;26.6;25F84&gt; &lt;com.apple.AuthKit/1 (com.apple.akd/1.0)&gt;</span></div></div><span class="ss-btn">Save Overrides</span></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure></div></details>
+</section>
+
+<section class="chapter" id="install" aria-labelledby="h-install">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">7</span><div><h2 id="h-install">安装 StudyNotes</h2><p>全部在手机上完成。</p></div></header>
+<div class="note warn"><svg class="i " aria-hidden="true"><use href="#i-clock"/></svg><p><b>iPhone 版文件尚未发布。</b>下载链接会显示在这里。</p></div>
+<ol class="steps">
+<li class="step" id="app-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>在 iPhone 上下载 <b>StudyNotes.ipa</b>。它会存到“文件”App 中。</p></div>
+<figure class="pic pic-phone" id="pic-ipa-download" role="img" aria-label="在 iPhone 上下载 StudyNotes.ipa"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="safari"><div class="sf-page"><span class="appicon big sn-ico"><img src="../../../icon.png" alt=""></span><b>StudyNotes</b><span class="sf-dl hit" data-n="1">StudyNotes.ipa</span></div><div class="sf-bar"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>github.com</div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-1"><span>完成</span></label>
+</li>
+<li class="step" id="app-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>打开 Wi-Fi，WireGuard 中的 SideStore 隧道<b>打开</b>。</p></div>
+<figure class="pic pic-phone" id="pic-vpn-on" role="img" aria-label="WireGuard 中已打开的 SideStore 隧道"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div><div class="grp"><div class="row hit" data-n="2"><span class="rl">SideStore</span><span class="sw on"><i></i></span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-2"><span>完成</span></label>
+</li>
+<li class="step" id="app-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>在 SideStore 中打开 <b>My Apps</b>，轻点 <b>+</b>，选择 StudyNotes.ipa。</p></div>
+<figure class="pic pic-phone" id="pic-ss-plus" role="img" aria-label="带加号按钮的 My Apps"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="ss-plus hit" data-n="3"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span><span class="nav-right"></span></div><div class="ios-title">My Apps</div></div><div class="ss-sec"><b>Installed</b><span class="ss-all">Refresh All</span></div><div class="ss-app"><span class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore<small>SideStore Team</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days">7 DAYS</span></span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-3"><span>完成</span></label>
+</li>
+<li class="step" id="app-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>选择 <b>Keep App Extensions (Use Main Profile)</b>。</p></div>
+<figure class="pic pic-phone" id="pic-ss-extensions" role="img" aria-label="关于 App 扩展的提示框，Keep App Extensions (Use Main Profile) 按钮"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>App Contains Extensions</b><p>Would you like to remove this app’s extensions so they don’t count towards your limit?</p></div><div class="al-btns"><span class="al-btn bold hit" data-n="4">Keep App Extensions (Use Main Profile)</span><span class="al-btn ">Keep App Extensions (Register App ID for Each Extension)</span><span class="al-btn bad">Remove App Extensions</span><span class="al-btn ">Choose App Extensions</span><span class="al-btn ">Cancel</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>扩展是 StudyNotes 小组件。使用主描述文件不会额外占用 App ID。</p></div></details>
+<label class="done"><input type="checkbox" data-done="app-4"><span>完成</span></label>
+</li>
+<li class="step" id="app-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>从主屏幕打开 StudyNotes。</p></div>
+<figure class="pic pic-phone" id="pic-home" role="img" aria-label="主屏幕上的 StudyNotes"><div class="ph ph-board"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="homescreen"><span><i class="appicon t-blue"><svg class="i " aria-hidden="true"><use href="#i-folder"/></svg></i><small>Files</small></span><span><i class="appicon t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></i><small>Settings</small></span><span><i class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></i><small>SideStore</small></span><span><i class="appicon t-red"><svg class="i " aria-hidden="true"><use href="#i-vpn"/></svg></i><small>WireGuard</small></span><span class="sn hit" data-n="5"><i class="appicon sn-ico"><img src="../../../icon.png" alt=""></i><small>StudyNotes</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-5"><span>完成</span></label>
+</li>
+</ol>
+</section>
+
+<section class="chapter" id="later" aria-labelledby="h-later">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">8</span><div><h2 id="h-later">之后</h2><p>续期、更新、修复。</p></div></header>
+<ol class="steps">
+<li class="step" id="lat-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>每周一次：打开 Wi-Fi 和 WireGuard，打开 SideStore，轻点 <b>Refresh All</b>。</p></div>
+<figure class="pic pic-phone" id="pic-ss-refresh" role="img" aria-label="带 Refresh All 按钮的 My Apps"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="ss-plus"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span><span class="nav-right"></span></div><div class="ios-title">My Apps</div></div><div class="ss-sec"><b>Installed</b><span class="ss-all hit" data-n="1">Refresh All</span></div><div class="ss-app"><span class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore<small>SideStore Team</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days">3 DAYS</span></span></div><div class="ss-app"><span class="appicon t-blue"><img src="../../../icon.png" alt=""></span><span class="rl">StudyNotes<small>StudyNotes</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days">3 DAYS</span></span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="lat-1"><span>完成</span></label>
+</li>
+<li class="step" id="lat-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>有新版本时：下载新的 .ipa，用 <b>+</b> 添加并覆盖旧 App。</p></div>
+<figure class="pic pic-phone" id="pic-update" role="img" aria-label="覆盖旧 App 添加新的 ipa 文件"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>文件</span><span class="nav-right"></span></div><div class="ios-title">下载</div></div><div class="files"><span class="hit" data-n="2"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>StudyNotes.ipa</small></span><span class="old"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>SideStore.ipa</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>不时导出重要的笔记本。删除 App 会同时删除其中的笔记。</p></div></details>
+<label class="done"><input type="checkbox" data-done="lat-2"><span>完成</span></label>
+</li>
+<li class="step" id="lat-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>过期打不开？<b>什么都不要删除。</b></p></div>
+<figure class="pic pic-phone" id="pic-no-delete" role="img" aria-label="不要选择“移除App”"><div class="ph ph-board"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="homescreen dimmed"><span><i class="appicon t-blue"><svg class="i " aria-hidden="true"><use href="#i-folder"/></svg></i><small>Files</small></span><span><i class="appicon t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></i><small>Settings</small></span><span><i class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></i><small>SideStore</small></span><span><i class="appicon t-red"><svg class="i " aria-hidden="true"><use href="#i-vpn"/></svg></i><small>WireGuard</small></span><span class="sn"><i class="appicon sn-ico"><img src="../../../icon.png" alt=""></i><small>StudyNotes</small></span></div><div class="ctx"><span>编辑主屏幕</span><span class="bad no" data-n="3">移除App<svg class="i " aria-hidden="true"><use href="#i-trash"/></svg></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="lat-3"><span>完成</span></label>
+</li>
+<li class="step" id="lat-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>接上数据线，用同一个账户重新安装 SideStore。然后添加或刷新 StudyNotes。</p></div>
+<figure class="pic pic-desk" id="pic-il-reinstall" role="img" aria-label="用 iloader 重新安装 SideStore"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>侧载助手</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-logged"><small>当前登录账户</small><b>student@example.com</b></span></div><div class="il-card"><h5>快捷安装</h5><div class="il-grid"><span class="il-btn hit" data-n="4">SideStore（稳定版）</span><span class="il-btn">SideStore（Nightly版）</span><span class="il-btn">LiveContainer + SideStore</span><span class="il-btn">导入 IPA</span></div></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="lat-4"><span>完成</span></label>
+</li>
+<li class="step" id="lat-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>配对文件出错？在 iloader 中选择 <b>管理配对文件 › 导入</b>。</p></div>
+<figure class="pic pic-desk" id="pic-il-pairing" role="img" aria-label="“管理配对文件”中 SideStore 旁的“导入”按钮"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-body dimmed"><div class="il-modal"><h5>管理配对文件</h5><span class="il-row"><b>SideStore</b><span class="il-btn primary hit" data-n="5">导入</span></span><span class="il-ok">配对文件导入成功！</span></div></div></div></figure>
+<details class="more"><summary>更多</summary><div><p>iOS 更新或重置后它可能过期，有时原因不明。</p></div></details>
+<label class="done"><input type="checkbox" data-done="lat-5"><span>完成</span></label>
+</li>
+</ol>
+<h3 class="sub-h">错误信息</h3>
+<table class="errors"><thead><tr><th scope="col">你看到</th><th scope="col">怎么办</th></tr></thead><tbody><tr><th scope="row"><code>503</code> <code>401</code> <code>-45063</code> <code>-22410</code> <code>-22441</code></th><td><a href="#signin">第 6 节：如果无法登录</a></td></tr><tr><th scope="row"><code>-20101</code></th><td>地址或密码错误。区分大小写。</td></tr><tr><th scope="row">Your session has expired</th><td>检查设备上的日期和时间，再重新登录。</td></tr><tr><th scope="row"><code>1102</code></th><td>在 <a href="https://developer.apple.com" target="_blank" rel="noopener noreferrer">developer.apple.com</a> 接受 Apple 的条款，或另建一个新账户。</td></tr><tr><th scope="row">10 App IDs</th><td>达到每周上限。请等待；My Apps 会显示何时再次空出名额。</td></tr><tr><th scope="row">3 active apps</th><td>在 My Apps 中停用另一个侧载 App。</td></tr><tr><th scope="row">AFC Connection Failure</th><td>打开 Wi-Fi 和 WireGuard 隧道，关闭 DNS 拦截器，重启这两个 App。</td></tr><tr><th scope="row"><code>DeviceEndpointNotInitialized</code></th><td>在 App 切换器中向上轻扫关掉 SideStore，再重新打开。还不行？重启 iPhone 并打开 WireGuard 隧道。更多见<a href="https://github.com/SideStore/SideStore/issues/1839" target="_blank" rel="noopener noreferrer">用户反馈</a>。</td></tr></tbody></table>
+<p class="aside">其他情况：<a href="https://docs.sidestore.io/docs/troubleshooting/error-codes" target="_blank" rel="noopener noreferrer">SideStore 错误代码列表</a>。</p>
+</section>
+
+<footer class="guide-foot">
+<p class="fine">图片是简化示意图：你的屏幕可能略有不同。StudyNotes 与 Apple、SideStore 或 iloader 无关联。已于 2026 年 12 月对照其页面核对。</p>
+<h2>来源</h2>
+<ul><li><a href="https://docs.sidestore.io/docs/installation/prerequisites" target="_blank" rel="noopener noreferrer">SideStore: prerequisites</a></li><li><a href="https://docs.sidestore.io/docs/installation/install" target="_blank" rel="noopener noreferrer">SideStore: install</a></li><li><a href="https://docs.sidestore.io/docs/troubleshooting/common-issues" target="_blank" rel="noopener noreferrer">SideStore: common issues</a></li><li><a href="https://docs.sidestore.io/docs/troubleshooting/error-codes" target="_blank" rel="noopener noreferrer">SideStore: error codes</a></li><li><a href="https://docs.sidestore.io/docs/advanced/pairing-file" target="_blank" rel="noopener noreferrer">SideStore: pairing file</a></li><li><a href="https://docs.sidestore.io/docs/faq" target="_blank" rel="noopener noreferrer">SideStore: FAQ</a></li><li><a href="https://github.com/nab138/iloader" target="_blank" rel="noopener noreferrer">iloader</a></li><li><a href="https://support.apple.com/108647" target="_blank" rel="noopener noreferrer">Apple: create an Apple Account</a></li></ul>
+<p><a href="../../">返回 StudyNotes 页面</a> · <a href="../../zh-Hans/privacy.html">隐私</a></p>
+</footer>
+</main>
+</div>
+</body>
+</html>

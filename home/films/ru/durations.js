@@ -1,0 +1,1 @@
+window.SITE_FILM_MS = {"ai":9445,"cards":9942,"chat":10709,"drive":13797,"drive-phone":13892,"erase":3967,"formula":9156,"ink":9835,"paper":9871,"scans":8304,"shapes":8743,"study":23142,"voice":9173};

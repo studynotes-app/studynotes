@@ -1,0 +1,1 @@
+import{a as t,d as s}from"./chunk-chunk-AQUW2WE7.js";var i=s((d,n)=>{"use strict";async function c(a,o,e){try{return JSON.parse(await a.readText(o))}catch(r){if(e!==void 0&&(r.code==="ENOENT"||r instanceof SyntaxError))return e;throw r}}t(c,"readJson");n.exports={readJson:c}});export{i as a};

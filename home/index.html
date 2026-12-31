@@ -1,0 +1,311 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyNotes — Handwritten notes and PDF annotation</title>
+<meta name="description" content="Handwrite lecture notes, mark up PDFs and organize your courses. Download StudyNotes for Windows or try the web app.">
+<link rel="canonical" href="https://studynotes-app.github.io/studynotes/home/">
+<link rel="alternate" hreflang="en" href="https://studynotes-app.github.io/studynotes/home/">
+<link rel="alternate" hreflang="de" href="https://studynotes-app.github.io/studynotes/home/de/">
+<link rel="alternate" hreflang="ru" href="https://studynotes-app.github.io/studynotes/home/ru/">
+<link rel="alternate" hreflang="es" href="https://studynotes-app.github.io/studynotes/home/es/">
+<link rel="alternate" hreflang="fr" href="https://studynotes-app.github.io/studynotes/home/fr/">
+<link rel="alternate" hreflang="pt" href="https://studynotes-app.github.io/studynotes/home/pt/">
+<link rel="alternate" hreflang="it" href="https://studynotes-app.github.io/studynotes/home/it/">
+<link rel="alternate" hreflang="nl" href="https://studynotes-app.github.io/studynotes/home/nl/">
+<link rel="alternate" hreflang="pl" href="https://studynotes-app.github.io/studynotes/home/pl/">
+<link rel="alternate" hreflang="tr" href="https://studynotes-app.github.io/studynotes/home/tr/">
+<link rel="alternate" hreflang="ja" href="https://studynotes-app.github.io/studynotes/home/ja/">
+<link rel="alternate" hreflang="ko" href="https://studynotes-app.github.io/studynotes/home/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://studynotes-app.github.io/studynotes/home/zh-Hans/">
+<link rel="alternate" hreflang="x-default" href="https://studynotes-app.github.io/studynotes/home/">
+<script>
+(function () {
+  function pickLanguage(languages, saved, codes) {
+  if (codes.indexOf(saved) >= 0) return saved;
+  for (const tag of languages || []) {
+    const parts = String(tag).toLowerCase().split('-');
+    let code = parts[0];
+    // Simplified Chinese only: Traditional Chinese readers get their next language.
+    if (code === 'zh') {
+      if (parts.length > 1 && parts[1] !== 'hans' && parts[1] !== 'cn' && parts[1] !== 'sg') continue;
+      code = 'zh-Hans';
+    }
+    if (codes.indexOf(code) >= 0) return code;
+  }
+  return 'en';
+}
+  if (location.protocol === 'file:') return;
+  var query = new URLSearchParams(location.search);
+  if (query.has('record') || query.has('theme')) return;
+  var codes = ["en","de","ru","es","fr","pt","it","nl","pl","tr","ja","ko","zh-Hans"];
+  // Coming from one of our language pages is a choice too (storage may be blocked).
+  var base = new URL('.', location.href).href;
+  if (document.referrer.indexOf(base) === 0 && codes.indexOf(document.referrer.slice(base.length).split('/')[0]) > 0) return;
+  var saved = null;
+  try { saved = localStorage.getItem('studynotes-site-lang'); } catch (e) {}
+  var code = pickLanguage(navigator.languages || [navigator.language], saved, codes);
+  if (code !== 'en') location.replace(code + '/' + location.search + location.hash);
+})();
+</script>
+<script>document.documentElement.classList.add('js')</script>
+<!-- (Safari puts a white plate behind a dark icon in a dark tab bar) -->
+<link rel="icon" type="image/png" href="../icon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../icon-tab-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="download.css">
+<link rel="stylesheet" href="film.css">
+<script defer src="film-player.js"></script>
+<script defer src="scene-languages.js"></script>
+<script defer src="films/durations.js"></script>
+<script defer src="scenes.js"></script>
+<script defer src="home.js"></script>
+<script defer src="download.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4l9-1.3v8.4H1zm11-1.6L23 1v10.1H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.5z"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l3-10 9-7 5 5-7 9-10 3 6-6m3-8 5 5"/><circle cx="11" cy="13" r="1.5"/></symbol>
+<symbol id="books" viewBox="0 0 24 24"><path d="M3 4h5v16H3zM8 4h5v16H8zm6 1 4-1 4 15-4 1zM4 8h3m2 8h3"/></symbol>
+<symbol id="web" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.2M9 6.5h.2"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/></symbol>
+<symbol id="android" viewBox="0 0 24 24"><path d="M4 18v-2a8 8 0 0 1 16 0v2zM7 9 5 6m12 3 2-3M9 14h.1M15 14h.1"/></symbol>
+<symbol id="ios" viewBox="0 0 24 24"><rect x="3" y="3" width="13" height="18" rx="2.5"/><rect x="13" y="9" width="8" height="12" rx="2" fill="var(--bg)"/><path d="M8 18h2"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
+<symbol id="guide" viewBox="0 0 24 24"><path d="M5 5h.1M10 5h10M5 12h.1M10 12h10M5 19h.1M10 19h7"/></symbol>
+<symbol id="store" viewBox="0 0 24 24"><path d="M4 8h16l-1.2 12H5.2zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></symbol>
+</defs></svg>
+
+<header>
+  <nav>
+    <a class="brand" href="#top"><img src="../icon.png" alt="">StudyNotes</a>
+    <a href="#demo">Tour</a>
+    <a href="#tools">Features</a>
+    <a href="#pro">Pro</a>
+    <a class="github" href="https://github.com/studynotes-app/studynotes">GitHub ↗</a>
+    <a class="navapp" href="../">Open web app ↗</a>
+    <details class="lang">
+      <summary aria-label="Language: English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18"/></svg><span class="lang-name">English</span><span class="lang-code" aria-hidden="true">EN</span></summary>
+      <ul><li><a href="./" data-lang="en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="de/" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="es/" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="pt/" data-lang="pt" hreflang="pt" lang="pt">Português</a></li><li><a href="it/" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="nl/" data-lang="nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="pl/" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="tr/" data-lang="tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="zh-Hans/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul>
+    </details>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="sketch left" aria-hidden="true"><svg viewBox="0 0 150 120"><path d="M12 92Q81 85 119 23M21 109L28 12l-7 11 7-11 5 11M6 77l131 4-12-6 12 6-12 5"/><path class="ink" d="M12 53C62 156 78-14 135 49"/></svg><i>f(x)</i></div>
+  <div class="sketch right" aria-hidden="true"><svg viewBox="0 0 140 140"><g transform="rotate(-30 70 70)"><ellipse cx="70" cy="70" rx="58" ry="20"/><ellipse cx="70" cy="70" rx="58" ry="20" transform="rotate(60 70 70)"/><ellipse cx="70" cy="70" rx="58" ry="20" transform="rotate(120 70 70)"/><circle cx="70" cy="70" r="5" fill="currentColor"/><circle cx="114" cy="57" r="4" fill="currentColor"/></g></svg></div>
+  <h1>Lecture notes in<br>your <em>own hand.<svg viewBox="0 0 420 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18Q174 -4 412 10Q279 7 211 19"/></svg></em></h1>
+  <p class="intro">Write on your slides, sketch a graph and keep every PDF<br class="wide"> beside your notes in one notebook.</p>
+  <div class="dl-a">
+    <div class="dl-bar-wrap">
+      <div class="tour-tabs dl-tabs" role="tablist" aria-label="Choose your platform">
+        <span class="tour-pill" aria-hidden="true"></span>
+        <button type="button" role="tab" id="dl-tab-win" aria-controls="dl-panel-win" data-os="win" aria-selected="true"><svg aria-hidden="true"><use href="#win"/></svg><span class="dl-tab-long">Windows</span><span class="dl-tab-short">Windows</span></button>
+        <button type="button" role="tab" id="dl-tab-android" aria-controls="dl-panel-android" data-os="android" aria-selected="false"><svg aria-hidden="true"><use href="#android"/></svg><span class="dl-tab-long">Android</span><span class="dl-tab-short">Android</span></button>
+        <button type="button" role="tab" id="dl-tab-ios" aria-controls="dl-panel-ios" data-os="ios" aria-selected="false"><svg aria-hidden="true"><use href="#ios"/></svg><span class="dl-tab-long">iPhone &amp; iPad</span><span class="dl-tab-short">iPhone</span><b class="dl-beta">Beta</b></button>
+        <button type="button" role="tab" id="dl-tab-web" aria-controls="dl-panel-web" data-os="web" aria-selected="false"><svg aria-hidden="true"><use href="#web"/></svg><span class="dl-tab-long">Browser</span><span class="dl-tab-short">Browser</span></button>
+        <div class="dl-line" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+    <div class="dl-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="tour-bezel dl-bezel">
+        <div class="dl-screen">
+          <div class="dl-panel dl-panel-win is-active" role="tabpanel" id="dl-panel-win" aria-labelledby="dl-tab-win">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes for Windows</h2>
+              <p class="dl-lead">Your notebooks live in ordinary folders on your computer, with pen, PDF tools and Pro.</p>
+              <div class="dl-actions">
+                <a class="button primary" data-file="exe" hidden><svg aria-hidden="true"><use href="#win"/></svg>Download for Windows</a>
+                <a class="button primary" data-instead="exe" href="../"><svg aria-hidden="true"><use href="#web"/></svg>Open in the browser</a>
+                <span class="button dl-soon" data-instead="exe" role="link" aria-disabled="true"><svg aria-hidden="true"><use href="#win"/></svg>Windows app <small>Coming soon</small></span>
+                <a class="button" data-store hidden><svg aria-hidden="true"><use href="#store"/></svg>Microsoft Store</a>
+              </div>
+              <p class="dl-facts"><span>Windows 10 and 11</span><span data-with="exe" hidden>.exe installer</span><a data-file="zip" hidden>Portable ZIP</a><a data-notes hidden>Release notes ↗</a></p>
+              <p class="vt-line" data-vt="exe" hidden><a class="vt-link" data-vt-link target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#shield"/></svg>Scanned on VirusTotal ↗</a><code class="vt-hash" data-vt-hash></code></p>
+              <p class="dl-store" data-store-soon aria-disabled="true"><svg aria-hidden="true"><use href="#store"/></svg><span class="dl-store-name">Microsoft Store</span><b class="dl-beta">Beta</b><span class="dl-store-state">In development</span></p>
+            </div>
+            <div class="dl-art">
+            <div class="dl-frame" aria-hidden="true">
+              <div class="dl-frame-bar"><span class="drive-dots"><i></i><i></i><i></i></span><span class="dl-url">StudyNotes</span></div>
+              <img data-dl-themed="drive-page" src="shots/drive-page-dark.webp" width="1280" height="760" loading="lazy" alt="">
+            </div>
+            </div>
+          </div>
+          <div class="dl-panel dl-panel-android" role="tabpanel" id="dl-panel-android" aria-labelledby="dl-tab-android">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes for Android</h2>
+              <p class="dl-lead">Install the app straight from the .apk file on a phone or tablet.</p>
+              <div class="dl-actions">
+                <a class="button primary" data-file="apk" hidden><svg aria-hidden="true"><use href="#download"/></svg>Download .apk</a>
+                <a class="button primary" data-instead="apk" href="../"><svg aria-hidden="true"><use href="#web"/></svg>Open in the browser</a>
+                <span class="button dl-soon" data-instead="apk" role="link" aria-disabled="true"><svg aria-hidden="true"><use href="#android"/></svg>Android app (.apk) <small>Coming soon</small></span>
+              </div>
+              <p class="dl-facts"><span>Android 10 or newer</span><span data-with="apk" hidden>.apk</span></p>
+              <p class="vt-line" data-vt="apk" hidden><a class="vt-link" data-vt-link target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#shield"/></svg>Scanned on VirusTotal ↗</a><code class="vt-hash" data-vt-hash></code></p>
+            </div>
+            <div class="dl-art">
+            <ol class="dl-steps">
+              <li><i aria-hidden="true">1</i><span><b>Open the file</b><small>Tap the downloaded .apk.</small></span></li>
+              <li><i aria-hidden="true">2</i><span><b>Allow once</b><small>Android asks to allow installing from this source.</small></span></li>
+              <li><i aria-hidden="true">3</i><span><b>Update on top</b><small>Install new versions over the old one.</small></span></li>
+            </ol>
+            </div>
+          </div>
+          <div class="dl-panel dl-panel-ios" role="tabpanel" id="dl-panel-ios" aria-labelledby="dl-tab-ios">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes on iPhone and iPad&nbsp;<b class="dl-beta">Beta</b></h2>
+              <p class="dl-lead">Not in the App Store. You can still install it without a jailbreak, through SideStore.</p>
+              <div class="dl-actions">
+                <a class="button primary" data-guide href="iphone/"><svg aria-hidden="true"><use href="#guide"/></svg><span>Step-by-step guide</span></a>
+                <a class="button" data-file="ipa" hidden><svg aria-hidden="true"><use href="#download"/></svg>.ipa</a>
+                <span class="button dl-soon" data-instead="ipa" role="link" aria-disabled="true"><svg aria-hidden="true"><use href="#download"/></svg>.ipa <small>Coming soon</small></span>
+              </div>
+              <p class="vt-line" data-vt="ipa" hidden><a class="vt-link" data-vt-link target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#shield"/></svg>Scanned on VirusTotal ↗</a><code class="vt-hash" data-vt-hash></code></p>
+            </div>
+            <div class="dl-art">
+              <p class="dl-note">setting it up takes about an hour<svg aria-hidden="true" viewBox="0 0 90 46"><path d="M4 8C22 40 52 44 82 24M82 24l-15 0M82 24l-6 14"/></svg></p>
+            <div class="dl-phone" aria-hidden="true"><div class="dl-screen-phone"><img data-dl-themed="drive-phone-library" src="shots/drive-phone-library-dark.webp" width="780" height="1620" loading="lazy" alt=""></div></div>
+            </div>
+          </div>
+          <div class="dl-panel dl-panel-web" role="tabpanel" id="dl-panel-web" aria-labelledby="dl-tab-web">
+            <div class="dl-copy">
+              <h2 class="dl-title">StudyNotes in the browser</h2>
+              <p class="dl-lead">Nothing to install. Notes stay in this browser, so export your work before clearing site data.</p>
+              <div class="dl-actions">
+                <a class="button primary" href="../"><svg aria-hidden="true"><use href="#web"/></svg>Open in the browser</a>
+              </div>
+              <p class="dl-facts"><span>Works on Mac and Linux too</span></p>
+            </div>
+            <div class="dl-art">
+            <div class="dl-frame" aria-hidden="true">
+              <div class="dl-frame-bar"><span class="drive-dots"><i></i><i></i><i></i></span><span class="dl-url">studynotes-app.github.io/studynotes</span></div>
+              <img data-dl-themed="paper-library" src="shots/paper-library-dark.webp" width="1280" height="760" loading="lazy" alt="">
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="dl-terms">By downloading you accept the <a href="terms.html">terms</a> and the <a href="privacy.html">privacy policy</a>.</p>
+</section>
+
+<section id="demo" class="tour-section" aria-label="Interactive product tour">
+  <div class="tour" id="main-tour" data-tour="main">
+    <div class="tour-bar-wrap">
+      <div class="tour-tabs" role="tablist" aria-label="Product tour scenes">
+        <span class="tour-pill" aria-hidden="true"></span>
+        <button type="button" role="tab" data-scene="paper" aria-selected="true">Paper styles</button>
+        <button type="button" role="tab" data-scene="ink" aria-selected="false">Draw</button>
+        <button type="button" role="tab" data-scene="erase" aria-selected="false">Scribble to erase</button>
+        <button type="button" role="tab" data-scene="shapes" aria-selected="false">Shapes</button>
+        <button type="button" role="tab" data-scene="formula" aria-selected="false">Paste formulas</button>
+        <button type="button" role="tab" data-scene="cards" aria-selected="false">Study cards</button>
+        <button type="button" role="tab" data-scene="drive" aria-selected="false">Google Drive sync</button>
+        <div class="tour-progress" aria-hidden="true"><span class="tour-progress-fill"></span></div>
+      </div>
+    </div>
+    <p class="sr-only tour-status" aria-live="polite" data-paused="Tour paused." data-playing="Tour playing."></p>
+    <div class="tour-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="tour-desktop-wrap">
+        <div class="tour-bezel">
+          <div class="tour-viewport">
+
+            <!-- the scenes: scenes.js, films/<id>.js -->
+            <div class="tour-scene is-active" data-scene-panel="paper" role="img" aria-label="A new notebook: dotted and grid paper are tried, then the empty page opens"></div>
+            <div class="tour-scene" data-scene-panel="ink" role="img" aria-label="Drawing a pendulum by hand on grid paper and labelling it"></div>
+            <div class="tour-scene" data-scene-panel="erase" role="img" aria-label="Scribbling over a wrong word erases it, then the right one is written"></div>
+            <div class="tour-scene" data-scene-panel="shapes" role="img" aria-label="Rough shapes become clean when the pen is held still"></div>
+            <div class="tour-scene" data-scene-panel="formula" role="img" aria-label="Pasted Markdown with LaTeX becomes a heading, a list and a typeset formula"></div>
+            <div class="tour-scene" data-scene-panel="cards" role="img" aria-label="Studying a deck: the card turns over and the answer is rated"></div>
+            <div class="tour-scene" data-scene-panel="drive" role="img" aria-label="The library is connected to Google Drive on the computer"></div>
+          <div class="tour-cursor film" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone device for Drive / Run anywhere -->
+      <button type="button" class="tour-phone" aria-label="Focus phone preview" aria-pressed="false">
+        <span class="phone-bezel">
+          <span class="phone-screen" role="img" aria-label="The same notebooks appear on the phone"></span>
+        </span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<section id="tools" class="benefits">
+  <article><svg><use href="#pen"/></svg><h3>Write on the slide</h3><p>Highlight a definition, add a margin note, then export the annotated PDF.</p></article>
+  <article><svg><use href="#books"/></svg><h3>Keep your files</h3><p>Windows saves your notebooks in local folders. Connect your own Google Drive when you want to sync.</p></article>
+  <article><svg><use href="#web"/></svg><h3>Try it on the web</h3><p>The web preview keeps notes in this browser. Export your work before clearing site data.</p></article>
+</section>
+
+<section id="pro" class="theme-black">
+  <div class="pro-head">
+    <small><svg class="pro-mark" viewBox="0 0 24 24" aria-hidden="true"><g class="pro-nib" fill="#fff" stroke="none" transform="translate(12 12) scale(.02906 .02578) translate(-512 -512)"><path d="M361 174C362 152 376 145 394 156L473 208C480 213 483 220 483.500 230L496 457.910A68 68 0 0 0 497 590.320L497 860C497 875 478 877 471 863C428 766 366 650 286 548C272 530 272 514 282 492C326 392 353 284 361 174Z"/><g transform="matrix(-1 0 0 1 1024 0)"><path d="M361 174C362 152 376 145 394 156L473 208C480 213 483 220 483.500 230L496 457.910A68 68 0 0 0 497 590.320L497 860C497 875 478 877 471 863C428 766 366 650 286 548C272 530 272 514 282 492C326 392 353 284 361 174Z"/></g></g></svg> STUDYNOTES PRO</small>
+    <h2>From lecture to study notes.</h2>
+    <p>See the Windows app in the Black theme.</p>
+  </div>
+
+  <div class="tour" id="pro-tour" data-tour="pro">
+    <div class="tour-bar-wrap">
+      <div class="tour-tabs" role="tablist" aria-label="Pro feature scenes">
+        <span class="tour-pill" aria-hidden="true"></span>
+        <button type="button" role="tab" data-scene="voice" aria-selected="true">Voice to text</button>
+        <button type="button" role="tab" data-scene="scans" aria-selected="false">Text from scans</button>
+        <button type="button" role="tab" data-scene="ai" aria-selected="false">Your AI</button>
+        <button type="button" role="tab" data-scene="chat" aria-selected="false">AI chat</button>
+        <button type="button" role="tab" data-scene="study" aria-selected="false">Study session</button>
+        <div class="tour-progress" aria-hidden="true"><span class="tour-progress-fill"></span></div>
+      </div>
+    </div>
+    <p class="sr-only tour-status" aria-live="polite" data-paused="Tour paused." data-playing="Tour playing."></p>
+    <div class="tour-stage">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="tour-desktop-wrap">
+        <div class="tour-bezel">
+          <div class="tour-viewport">
+
+            <div class="tour-scene is-active" data-scene-panel="voice" role="img" aria-label="A spoken sentence becomes text on the page"></div>
+            <div class="tour-scene" data-scene-panel="scans" role="img" aria-label="A line on a photographed handout becomes text and a word is changed"><div class="scene-note scan-note" data-from=".76" data-to=".93" aria-hidden="true">Same font, size, colour and tilt as the photo</div></div>
+            <div class="tour-scene" data-scene-panel="ai" role="img" aria-label="Settings of the AI assistant: a model on this computer is chosen"><div class="ai-slogan" data-from=".06" aria-hidden="true"><b>Run your own local models.</b><span>No account on someone else's server.</span></div></div>
+            <div class="tour-scene" data-scene-panel="chat" role="img" aria-label="A question about the page is answered in the AI panel and the answer is added to the notebook"></div>
+            <div class="tour-scene" data-scene-panel="study" role="img" aria-label="A study session catches part of a web page and Claude writes the notes"></div>
+          <div class="tour-cursor film" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="ai-slogan-narrow"><b>Run your own local models.</b> No account on someone else's server.</p>
+  </div>
+
+  <div class="pro-details">
+    <h3>Included with Pro on Windows</h3>
+    <ul>
+      <li>AI assistant and chat</li>
+      <li>On-device dictation</li>
+      <li>Live handwriting to text</li>
+      <li>Editable scans</li>
+      <li>Background removal</li>
+      <li>Claude app connection</li>
+    </ul>
+    <p class="fine">Study sessions are free. Spoken notes require Pro. Some AI tools require a provider account.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand" href="#top"><img src="../icon.png" alt="">StudyNotes</a>
+  <a href="https://github.com/studynotes-app/studynotes/blob/main/docs/USER-GUIDE.md">User guide ↗</a>
+  <a href="https://github.com/studynotes-app/studynotes">GitHub ↗</a>
+  <a href="../">Web app ↗</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="terms.html">Terms</a>
+</footer>
+</body>
+</html>

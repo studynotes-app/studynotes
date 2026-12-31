@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyNotes on iPhone and iPad — install guide</title>
+<meta name="description" content="Step by step with pictures: install StudyNotes on an iPhone or iPad with SideStore, without a jailbreak.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://studynotes-app.github.io/studynotes/home/iphone/">
+<link rel="alternate" hreflang="en" href="https://studynotes-app.github.io/studynotes/home/iphone/">
+<link rel="alternate" hreflang="de" href="https://studynotes-app.github.io/studynotes/home/iphone/de/">
+<link rel="alternate" hreflang="ru" href="https://studynotes-app.github.io/studynotes/home/iphone/ru/">
+<link rel="alternate" hreflang="es" href="https://studynotes-app.github.io/studynotes/home/iphone/es/">
+<link rel="alternate" hreflang="fr" href="https://studynotes-app.github.io/studynotes/home/iphone/fr/">
+<link rel="alternate" hreflang="pt" href="https://studynotes-app.github.io/studynotes/home/iphone/pt/">
+<link rel="alternate" hreflang="it" href="https://studynotes-app.github.io/studynotes/home/iphone/it/">
+<link rel="alternate" hreflang="nl" href="https://studynotes-app.github.io/studynotes/home/iphone/nl/">
+<link rel="alternate" hreflang="pl" href="https://studynotes-app.github.io/studynotes/home/iphone/pl/">
+<link rel="alternate" hreflang="tr" href="https://studynotes-app.github.io/studynotes/home/iphone/tr/">
+<link rel="alternate" hreflang="ja" href="https://studynotes-app.github.io/studynotes/home/iphone/ja/">
+<link rel="alternate" hreflang="ko" href="https://studynotes-app.github.io/studynotes/home/iphone/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://studynotes-app.github.io/studynotes/home/iphone/zh-Hans/">
+<link rel="alternate" hreflang="x-default" href="https://studynotes-app.github.io/studynotes/home/iphone/">
+<script>
+(function () {
+  function pickLanguage(languages, saved, codes) {
+  if (codes.indexOf(saved) >= 0) return saved;
+  for (const tag of languages || []) {
+    const parts = String(tag).toLowerCase().split('-');
+    let code = parts[0];
+    // Simplified Chinese only: Traditional Chinese readers get their next language.
+    if (code === 'zh') {
+      if (parts.length > 1 && parts[1] !== 'hans' && parts[1] !== 'cn' && parts[1] !== 'sg') continue;
+      code = 'zh-Hans';
+    }
+    if (codes.indexOf(code) >= 0) return code;
+  }
+  return 'en';
+}
+  if (location.protocol === 'file:') return;
+  var query = new URLSearchParams(location.search);
+  if (query.has('record') || query.has('theme')) return;
+  var codes = ["en","de","ru","es","fr","pt","it","nl","pl","tr","ja","ko","zh-Hans"];
+  // Coming from one of our language pages is a choice too (storage may be blocked).
+  var base = new URL('.', location.href).href;
+  if (document.referrer.indexOf(base) === 0 && codes.indexOf(document.referrer.slice(base.length).split('/')[0]) > 0) return;
+  var saved = null;
+  try { saved = localStorage.getItem('studynotes-site-lang'); } catch (e) {}
+  var code = pickLanguage(navigator.languages || [navigator.language], saved, codes);
+  if (code !== 'en') location.replace(code + '/' + location.search + location.hash);
+})();
+</script>
+<link rel="icon" type="image/png" href="../../icon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../../icon-tab-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../home.css">
+<link rel="stylesheet" href="guide.css">
+<script defer src="guide.js"></script>
+</head>
+<body id="top" class="guide">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a14 14 0 0 1 18 0M6.5 13a9 9 0 0 1 11 0M10 17a4 4 0 0 1 4 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.500-3 8.400-7 10-4-1.600-7-5.500-7-10V6z"/></symbol><symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V6a1.500 1.500 0 0 1 3 0v5V4.500a1.500 1.500 0 0 1 3 0V11 6a1.500 1.500 0 0 1 3 0v8c0 4-2 7-6 7s-5-2-7-7c-.6-1.500 1.200-2.500 2.200-1z"/></symbol><symbol id="i-vpn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.500"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="4" width="6.500" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="6.500" height="6.500" rx="1.500"/><rect x="13.500" y="13.500" width="6.500" height="6.500" rx="1.500"/></symbol><symbol id="i-hammer" viewBox="0 0 24 24"><path d="M4 20l9-9M11 5l8 8 2-2-6-6c-2-1-4-1-6 1z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.500l5 5L20 6.500"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M3.500 7l8.500 6.500L20.500 7"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.500"/><path d="M2 19h20"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol><symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.500 20c1-4.500 4-6 7.500-6s6.500 1.500 7.500 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.500 11l4.500 4.500L16.500 11M5 20h14"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.300 6.300M20 5v6h-6"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></symbol><symbol id="i-cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-apps" viewBox="0 0 24 24"><path d="M12 3l8.500 4.500L12 12 3.500 7.500zM3.500 12L12 16.500 20.500 12M3.500 16.500L12 21l8.500-4.500"/></symbol></defs></svg>
+
+<header>
+  <nav>
+    <a class="brand" href="../"><img src="../../icon.png" alt="">StudyNotes</a>
+    <a class="github" href="https://github.com/studynotes-app/studynotes">GitHub ↗</a>
+    <a class="navapp" href="../../">Open web app ↗</a>
+    <details class="lang">
+      <summary aria-label="Language: English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 6-6 12 0 18M12 3c6 6 6 12 0 18"/></svg><span class="lang-name">English</span><span class="lang-code" aria-hidden="true">EN</span></summary>
+      <ul><li><a href="./" data-lang="en" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="de/" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="ru/" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li><li><a href="es/" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="fr/" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="pt/" data-lang="pt" hreflang="pt" lang="pt">Português</a></li><li><a href="it/" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="nl/" data-lang="nl" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="pl/" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="tr/" data-lang="tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="ja/" data-lang="ja" hreflang="ja" lang="ja">日本語</a></li><li><a href="ko/" data-lang="ko" hreflang="ko" lang="ko">한국어</a></li><li><a href="zh-Hans/" data-lang="zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li></ul>
+    </details>
+  </nav>
+</header>
+
+<div class="layout">
+<aside class="rail"><nav aria-label="Sections"><div class="rail-total"><span>Steps done</span> <b class="rail-count"></b><i class="rail-bar"><i></i></i></div><ol><li><a href="#overview"><span class="rail-n">0</span><span class="rail-t">Overview</span><small data-count="overview"></small></a></li><li><a href="#computer"><span class="rail-n">1</span><span class="rail-t">Computer</span><small data-count="computer"></small></a></li><li><a href="#account"><span class="rail-n">2</span><span class="rail-t">New account</span><small data-count="account"></small></a></li><li><a href="#prepare"><span class="rail-n">3</span><span class="rail-t">Prepare iPhone</span><small data-count="prepare"></small></a></li><li><a href="#connect"><span class="rail-n">4</span><span class="rail-t">Install SideStore</span><small data-count="connect"></small></a></li><li><a href="#settings"><span class="rail-n">5</span><span class="rail-t">iPhone settings</span><small data-count="settings"></small></a></li><li><a href="#signin"><span class="rail-n">6</span><span class="rail-t">Sign-in fails</span><small data-count="signin"></small></a></li><li><a href="#install"><span class="rail-n">7</span><span class="rail-t">StudyNotes</span><small data-count="install"></small></a></li><li><a href="#later"><span class="rail-n">8</span><span class="rail-t">Later</span><small data-count="later"></small></a></li></ol><button type="button" class="rail-reset">Clear ticks</button></nav></aside>
+<main>
+<section class="chapter overview" id="overview" aria-labelledby="h-overview">
+<div class="ov-top">
+<div>
+<h1 id="h-overview">StudyNotes on <em>iPhone and iPad</em></h1>
+<p class="intro">StudyNotes is not in the App Store.<br>SideStore installs it without a jailbreak, signed with your own free account.<br>A computer is needed once; later the phone renews the app itself.</p>
+<ul class="chips">
+<li><svg class="i " aria-hidden="true"><use href="#i-clock"/></svg>About 1 hour</li>
+<li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>No jailbreak</li>
+<li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Free</li>
+</ul>
+</div>
+<figure class="pic pic-hero" id="pic-overview" role="img" aria-label="A computer connected to an iPhone with a cable"><div class="cable"><div class="cb-laptop"><div class="cb-screen"><span class="cb-app"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b></div><i class="cb-base"></i></div><div class="cb-wire"><svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C50 40 55 14 100 14S150 40 200 40"/></svg><span>USB</span></div><div class="cb-phone"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></div></div></figure>
+</div>
+<div class="note key"><svg class="i " aria-hidden="true"><use href="#i-person"/></svg><p><b>You will create a new Apple Account just for this.</b> Do not use your personal one.</p></div>
+<h2 class="sub-h">What you need</h2>
+<ul class="needs"><li><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg><span>iPhone or iPad with <b>iOS 18</b> or newer</span></li><li><svg class="i " aria-hidden="true"><use href="#i-laptop"/></svg><span>Windows PC or Mac and a cable, <b>only for setup</b></span></li><li><svg class="i " aria-hidden="true"><use href="#i-mail"/></svg><span>A <b>new</b> email address and a phone number</span></li><li><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg><span><b>Wi-Fi</b>. Mobile data is not enough</span></li></ul>
+<h2 class="sub-h">Honest limits</h2>
+<ul class="cards"><li class="card"><div class="art slots" aria-hidden="true"><span class="slot"><i class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></i><small>SideStore</small></span><span class="slot"><i class="appicon sn-ico"><img src="../../icon.png" alt=""></i><small>StudyNotes</small></span><span class="slot free"><i class="appicon"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></i><small>1 free</small></span></div><h3>3 apps at once</h3><p>A free Apple Account runs 3 sideloaded apps, SideStore included.</p></li><li class="card"><div class="art week" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><span><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg></span></div><h3>Signed for 7 days</h3><p>SideStore renews it on the phone when Wi-Fi and WireGuard are on. Check once a week.</p></li><li class="card"><div class="art keep" aria-hidden="true"><span class="ver"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>v1</small></span><svg class="i arrow" aria-hidden="true"><use href="#i-chev"/></svg><span class="ver new"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>v2</small></span><b><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>notes stay</b></div><h3>Updates keep your notes</h3><p>A new version installs over the old one. Never delete the app first.</p></li></ul>
+<div class="note warn"><svg class="i " aria-hidden="true"><use href="#i-hammer"/></svg><p>SideStore is <b>pre-release software</b> (current version 0.7.0-alpha). Apple changes things and a step can break.</p></div>
+</section>
+
+<section class="chapter" id="computer" aria-labelledby="h-computer">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">1</span><div><h2 id="h-computer">On the computer</h2><p>Two programs. iloader puts SideStore on the phone.</p></div></header>
+<div class="os-tabs" role="tablist" aria-label="Your computer"><button type="button" role="tab" id="tab-win" data-os="win" aria-controls="os-win" aria-selected="true">Windows</button><button type="button" role="tab" id="tab-mac" data-os="mac" aria-controls="os-mac" aria-selected="false">Mac</button></div>
+<div class="os-panel" id="os-win" role="tabpanel" aria-labelledby="tab-win">
+<ol class="steps">
+<li class="step" id="win-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Install iTunes <a href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener noreferrer">from Apple</a>.</p></div>
+<figure class="pic pic-desk" id="pic-itunes" role="img" aria-label="iTunes installer with the Install button"><div class="win "><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iTunes</span></div><div class="win-body"><div class="setup"><span class="appicon t-pink"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iTunes</b><small>Apple</small><span class="btn hit" data-n="1">Install</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>iTunes brings the iPhone driver. If it does not see the phone, use the Apple Devices app from the Microsoft Store instead.</p></div></details>
+<label class="done"><input type="checkbox" data-done="win-1"><span>Done</span></label>
+</li>
+<li class="step" id="win-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>Download iloader for Windows from <a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a>.</p></div>
+<figure class="pic pic-desk" id="pic-win-download" role="img" aria-label="The iloader website with the Windows download"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>iloader.app</span></div><div class="win-body web"><div class="setup"><span class="il-logo big"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b><span class="btn hit" data-n="2"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg>Windows (.msi)</span><span class="btn ghost">Windows (.exe)</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Only two places are official: <a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a> and <a href="https://github.com/nab138/iloader" target="_blank" rel="noopener noreferrer">github.com/nab138/iloader</a>. Do not download it from anywhere else.</p></div></details>
+<label class="done"><input type="checkbox" data-done="win-2"><span>Done</span></label>
+</li>
+<li class="step" id="win-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Run the installer and open iloader.</p></div>
+<figure class="pic pic-desk" id="pic-win-iloader" role="img" aria-label="The iloader window right after starting it"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name hit" data-n="3"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-field dim">Apple ID Email...</span><span class="il-field dim">Apple ID Password...</span><span class="il-btn primary">Login</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Windows on a 32-bit processor, and Windows 10 on ARM, are not supported.</p></div></details>
+<label class="done"><input type="checkbox" data-done="win-3"><span>Done</span></label>
+</li>
+</ol>
+</div>
+<div class="os-panel" id="os-mac" role="tabpanel" aria-labelledby="tab-mac">
+<ol class="steps">
+<li class="step" id="mac-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Download iloader for Mac from <a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a>.</p></div>
+<figure class="pic pic-desk" id="pic-mac-download" role="img" aria-label="The iloader website with the Mac download"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>iloader.app</span></div><div class="win-body web"><div class="setup"><span class="il-logo big"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b><span class="btn hit" data-n="1"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg>macOS (.dmg)</span><span class="btn ghost">Linux</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Only two places are official: <a href="https://iloader.app" target="_blank" rel="noopener noreferrer">iloader.app</a> and <a href="https://github.com/nab138/iloader" target="_blank" rel="noopener noreferrer">github.com/nab138/iloader</a>. Do not download it from anywhere else.</p></div></details>
+<label class="done"><input type="checkbox" data-done="mac-1"><span>Done</span></label>
+</li>
+<li class="step" id="mac-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>Open the file and drag iloader into Applications.</p></div>
+<figure class="pic pic-desk" id="pic-mac-drag" role="img" aria-label="Drag the iloader icon into the Applications folder"><div class="win "><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="win-body"><div class="drag"><span class="dg hit" data-n="2"><i class="il-logo big"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></i><small>iloader</small></span><svg viewBox="0 0 80 20" class="dg-arrow" aria-hidden="true"><path d="M2 10h70M62 3l12 7-12 7"/></svg><span class="dg"><i class="il-logo big folder"><svg class="i " aria-hidden="true"><use href="#i-folder"/></svg></i><small>Applications</small></span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="mac-2"><span>Done</span></label>
+</li>
+<li class="step" id="mac-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Open iloader. A Mac needs no iTunes.</p></div>
+<figure class="pic pic-desk" id="pic-mac-iloader" role="img" aria-label="The iloader window right after starting it"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name hit" data-n="3"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-field dim">Apple ID Email...</span><span class="il-field dim">Apple ID Password...</span><span class="il-btn primary">Login</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="mac-3"><span>Done</span></label>
+</li>
+</ol>
+</div>
+<p class="aside">Linux works too: see <a href="https://docs.sidestore.io/docs/installation/prerequisites" target="_blank" rel="noopener noreferrer">SideStore’s prerequisites</a>.</p>
+</section>
+
+<section class="chapter" id="account" aria-labelledby="h-account">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">2</span><div><h2 id="h-account">A new Apple Account</h2><p>Separate from your own. Free. No card needed on the web.</p></div></header>
+<ol class="steps">
+<li class="step" id="acc-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Open <a href="https://account.apple.com" target="_blank" rel="noopener noreferrer">account.apple.com</a> and choose <b>Create Your Apple Account</b>.</p></div>
+<figure class="pic pic-desk" id="pic-account-open" role="img" aria-label="account.apple.com with the link to create an account"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>account.apple.com</span></div><div class="win-body web"><div class="setup"><b>Apple Account</b><span class="field"></span><span class="link hit" data-n="1">Create Your Apple Account</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="acc-1"><span>Done</span></label>
+</li>
+<li class="step" id="acc-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>Enter a <b>new</b> email address and a phone number you can reach.</p></div>
+<figure class="pic pic-desk" id="pic-account-form" role="img" aria-label="The sign-up form with a new email address"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>account.apple.com</span></div><div class="win-body web"><div class="form"><span class="field"><small>First name</small>Student</span><span class="field"><small>Last name</small>Example</span><span class="field"><small>Birthday</small>01.01.2000</span><span class="field hit" data-n="2"><small>Email: will be your new account</small>student@example.com</span><span class="field"><small>Password</small>••••••••••••</span><span class="field"><small>Phone number</small>+1 ••• ••• ••••</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Why a separate one: you type this password into two community tools. Your photos, purchases and iCloud stay out of it.</p><p>If Apple says the account cannot be created, see <a href="https://support.apple.com/108647" target="_blank" rel="noopener noreferrer">Apple’s help page</a>.</p></div></details>
+<label class="done"><input type="checkbox" data-done="acc-2"><span>Done</span></label>
+</li>
+<li class="step" id="acc-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Type the codes Apple sends to the email and the phone.</p></div>
+<figure class="pic pic-desk" id="pic-account-code" role="img" aria-label="Boxes for the verification code"><div class="win"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="url"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>account.apple.com</span></div><div class="win-body web"><div class="setup"><svg class="i " aria-hidden="true"><use href="#i-mail"/></svg><b>Verification code</b><span class="codes hit" data-n="3"><i>4</i><i>1</i><i></i><i></i><i></i><i></i></span><span class="btn">Continue</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="acc-3"><span>Done</span></label>
+</li>
+</ol>
+<div class="note key"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg><p><b>Do not sign the new account into the iPhone’s Settings.</b> Only iloader and SideStore use it.</p></div>
+</section>
+
+<section class="chapter" id="prepare" aria-labelledby="h-prepare">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">3</span><div><h2 id="h-prepare">Prepare the iPhone</h2><p>The same steps work on an iPad.</p></div></header>
+<ol class="steps">
+<li class="step" id="pre-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Check the version in <b>Settings › General › About</b>: 18 or newer.</p></div>
+<figure class="pic pic-phone" id="pic-about" role="img" aria-label="Settings, General, About with the iOS version"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>General</span><span class="nav-right"></span></div><div class="ios-title">About</div></div><div class="grp"><div class="row"><span class="rl">Name</span><span class="rv">Student’s iPhone</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row hit" data-n="1"><span class="rl">iOS Version</span><span class="rv">27.2</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Model Name</span><span class="rv">iPhone</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="pre-1"><span>Done</span></label>
+</li>
+<li class="step" id="pre-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>No passcode yet? Turn one on.</p></div>
+<figure class="pic pic-phone" id="pic-passcode" role="img" aria-label="Face ID and Passcode, Turn Passcode On"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">Face ID &amp; Passcode</div></div><div class="grp"><div class="row hit" data-n="2"><span class="rl"><span class="blue">Turn Passcode On</span></span></div><div class="row"><span class="rl"><span class="off">Change Passcode</span></span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="pre-2"><span>Done</span></label>
+</li>
+<li class="step" id="pre-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Connect to Wi-Fi.</p></div>
+<figure class="pic pic-phone" id="pic-wifi" role="img" aria-label="Wi-Fi settings with a connected network"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">Wi-Fi</div></div><div class="grp"><div class="row"><span class="rl">Wi-Fi</span><span class="sw on"><i></i></span></div><div class="row hit" data-n="3"><span class="rl">Home Wi-Fi</span><svg class="i blue" aria-hidden="true"><use href="#i-check"/></svg></div></div><div class="grp-h">Networks</div><div class="grp"><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="rl">Library</span></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="rl">Cafe</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="pre-3"><span>Done</span></label>
+</li>
+<li class="step" id="pre-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>Get <a href="https://apps.apple.com/app/wireguard/id1441195209" target="_blank" rel="noopener noreferrer">WireGuard</a> from the App Store. Do not open it yet.</p></div>
+<figure class="pic pic-phone" id="pic-store" role="img" aria-label="WireGuard in the App Store with the Get button"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-right"></span></div><div class="ios-title">App Store</div></div><div class="store"><span class="appicon big t-red"><svg class="i " aria-hidden="true"><use href="#i-vpn"/></svg></span><span class="rl"><b>WireGuard</b><small>Utilities</small><span class="get hit" data-n="4">Get</span></span></div><div class="store-shots"><i></i><i></i></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Here it is a VPN only inside your phone, so SideStore can talk to the phone. No traffic goes to a server.</p><p>Older guides name <b>LocalDevVPN</b>. Apple took it out of the App Store in December 2026. If it is among your purchases, you can still download and use it: tap <b>Connect</b> in it and skip steps 8 to 13 of section 5.</p></div></details>
+<label class="done"><input type="checkbox" data-done="pre-4"><span>Done</span></label>
+</li>
+</ol>
+</section>
+
+<section class="chapter" id="connect" aria-labelledby="h-connect">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">4</span><div><h2 id="h-connect">Connect and install SideStore</h2><p>Keep the cable in until iloader has finished.</p></div></header>
+<ol class="steps">
+<li class="step wide" id="con-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Connect the iPhone to the computer with a cable.</p></div>
+<figure class="pic pic-desk" id="pic-cable" role="img" aria-label="A cable between the computer and the iPhone"><div class="cable"><div class="cb-laptop"><div class="cb-screen"><span class="cb-app"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><b>iloader</b></div><i class="cb-base"></i></div><div class="cb-wire hit" data-n="1"><svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C50 40 55 14 100 14S150 40 200 40"/></svg><span>USB</span></div><div class="cb-phone"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-1"><span>Done</span></label>
+</li>
+<li class="step" id="con-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>Unlock the phone and tap <b>Trust</b>.</p></div>
+<figure class="pic pic-phone" id="pic-trust" role="img" aria-label="Trust This Computer, button Trust"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Trust This Computer?</b><p>Your settings and data will be accessible from this computer.</p></div><div class="al-btns"><span class="al-btn  hit" data-n="2">Trust</span><span class="al-btn ">Don’t Trust</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-2"><span>Done</span></label>
+</li>
+<li class="step" id="con-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Enter your passcode.</p></div>
+<figure class="pic pic-phone" id="pic-trust-code" role="img" aria-label="Enter the passcode on the iPhone"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="pass"><b>Enter Passcode</b><div class="dots hit" data-n="3"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></div><div class="keys"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i class="blank"></i><i>0</i><i class="blank"></i></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-3"><span>Done</span></label>
+</li>
+<li class="step" id="con-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>In iloader, sign in with the <b>new</b> account.</p></div>
+<figure class="pic pic-desk" id="pic-il-login" role="img" aria-label="iloader sign-in with the new account"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-field">student@example.com</span><span class="il-field">••••••••••••</span><span class="il-check"><i></i>Save Credentials</span><span class="il-btn primary hit" data-n="4">Login</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>The address is case-sensitive. Tick “Save Credentials” only on your own computer.</p></div></details>
+<label class="done"><input type="checkbox" data-done="con-4"><span>Done</span></label>
+</li>
+<li class="step" id="con-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>Enter the 6-digit code Apple sends to your phone number.</p></div>
+<figure class="pic pic-desk" id="pic-il-code" role="img" aria-label="iloader asks for the six digit code"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-body dimmed"><div class="il-modal"><h5>Two-Factor Authentication</h5><p>Please enter the verification code sent to your device.</p><span class="il-field big hit" data-n="5">4 1 0 7 2 5</span><span class="il-btn primary">Submit</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-5"><span>Done</span></label>
+</li>
+<li class="step" id="con-6">
+<div class="step-head"><span class="step-n" aria-hidden="true">6</span><p>Click your iPhone under <b>Devices</b>.</p></div>
+<figure class="pic pic-desk" id="pic-il-device" role="img" aria-label="The iPhone in the iloader device list"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-logged"><small>Logged in as</small><b>student@example.com</b></span></div><div class="il-card"><h5>iDevice</h5><span class="il-dev sel hit" data-n="6"><b>Student’s iPhone</b><small>USB</small><em>Selected</em></span><span class="il-btn">Refresh</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Not listed? Unlock the phone, use a USB cable rather than Wi-Fi, try another port, press Refresh.</p></div></details>
+<label class="done"><input type="checkbox" data-done="con-6"><span>Done</span></label>
+</li>
+<li class="step" id="con-7">
+<div class="step-head"><span class="step-n" aria-hidden="true">7</span><p>Click <b>SideStore (Stable)</b>.</p></div>
+<figure class="pic pic-desk" id="pic-il-install" role="img" aria-label="The button SideStore (Stable) in iloader"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>iDevice</h5><span class="il-dev sel"><b>Student’s iPhone</b><small>USB</small><em>Selected</em></span><span class="il-btn">Refresh</span></div><div class="il-card"><h5>Installers</h5><div class="il-grid"><span class="il-btn hit" data-n="7">SideStore (Stable)</span><span class="il-btn">SideStore (Nightly)</span><span class="il-btn">LiveContainer + SideStore</span><span class="il-btn">Import IPA</span></div></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-7"><span>Done</span></label>
+</li>
+<li class="step" id="con-8">
+<div class="step-head"><span class="step-n" aria-hidden="true">8</span><p>Wait for <b>SideStore Installed!</b></p></div>
+<figure class="pic pic-desk" id="pic-il-done" role="img" aria-label="iloader says SideStore Installed"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-body dimmed"><div class="il-modal"><h5>Installing SideStore</h5><ul class="il-steps"><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Download SideStore</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Sign &amp; Install SideStore</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Place Pairing File</li></ul><span class="il-ok hit" data-n="8">SideStore Installed!</span><span class="il-btn">Dismiss</span></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="con-8"><span>Done</span></label>
+</li>
+</ol>
+</section>
+
+<section class="chapter" id="settings" aria-labelledby="h-settings">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">5</span><div><h2 id="h-settings">Settings on the iPhone</h2><p>Order matters: trust, Developer Mode, VPN, then sign in.</p></div></header>
+<ol class="steps">
+<li class="step" id="set-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Open <b>Settings › General › VPN &amp; Device Management</b>.</p></div>
+<figure class="pic pic-phone" id="pic-vpn-mgmt" role="img" aria-label="Settings, General, VPN and Device Management"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">General</div></div><div class="grp"><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></span><span class="rl">About</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></span><span class="rl">Software Update</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><div class="grp"><div class="row hit" data-n="1"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></span><span class="rl">VPN &amp; Device Management</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-clock"/></svg></span><span class="rl">Date &amp; Time</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-1"><span>Done</span></label>
+</li>
+<li class="step" id="set-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>Tap your new account under <b>Developer App</b>.</p></div>
+<figure class="pic pic-phone" id="pic-dev-app" role="img" aria-label="The new account listed under Developer App"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>General</span><span class="nav-right"></span></div><div class="ios-title">VPN &amp; Device Management</div></div><div class="grp"><div class="row"><span class="rl">VPN</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><div class="grp-h">Developer App</div><div class="grp"><div class="row hit" data-n="2"><span class="tile t-blue"><svg class="i " aria-hidden="true"><use href="#i-person"/></svg></span><span class="rl">student@example.com</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-2"><span>Done</span></label>
+</li>
+<li class="step" id="set-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Tap <b>Trust</b>.</p></div>
+<figure class="pic pic-phone" id="pic-dev-trust" role="img" aria-label="The button to trust the developer"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Back</span><span class="nav-right"></span></div><div class="ios-title long">student@example.com</div></div><div class="grp"><div class="row hit" data-n="3"><span class="rl"><span class="blue">Trust “student@example.com”</span></span></div></div><div class="grp-h">Apps from this developer</div><div class="grp"><div class="row"><span class="tile t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore</span><span class="rv">Not Trusted</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-3"><span>Done</span></label>
+</li>
+<li class="step" id="set-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>Tap <b>Allow &amp; Restart</b> and enter your passcode.</p></div>
+<figure class="pic pic-phone" id="pic-allow-restart" role="img" aria-label="Allow and Restart"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Allow Apps from This Developer?</b><p>The device restarts to finish.</p></div><div class="al-btns"><span class="al-btn  hit" data-n="4">Allow &amp; Restart</span><span class="al-btn bold">Cancel</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-4"><span>Done</span></label>
+</li>
+<li class="step" id="set-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>Open <b>Settings › Privacy &amp; Security</b>, scroll down, tap <b>Developer Mode</b>.</p></div>
+<figure class="pic pic-phone" id="pic-privacy" role="img" aria-label="Privacy and Security with Developer Mode at the bottom"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title long">Privacy &amp; Security</div></div><div class="grp"><div class="row"><span class="tile t-blue"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg></span><span class="rl">Location Services</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-orange"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg></span><span class="rl">Tracking</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><div class="gap">⋮</div><div class="grp"><div class="row hit" data-n="5"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-hammer"/></svg></span><span class="rl">Developer Mode</span><span class="rv">Off</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>The line appears only after SideStore is on the phone.</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-5"><span>Done</span></label>
+</li>
+<li class="step" id="set-6">
+<div class="step-head"><span class="step-n" aria-hidden="true">6</span><p>Switch it on and tap <b>Restart</b>.</p></div>
+<figure class="pic pic-phone" id="pic-dev-mode" role="img" aria-label="The Developer Mode switch and the Restart question"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Back</span><span class="nav-right"></span></div><div class="ios-title">Developer Mode</div></div><div class="grp"><div class="row"><span class="rl">Developer Mode</span><span class="sw on"><i></i></span></div></div></div><div class="alert"><div class="al-body"><b>Turn On Developer Mode?</b><p>Developer Mode reduces the security of your iPhone. A restart is needed.</p></div><div class="al-btns side"><span class="al-btn ">Cancel</span><span class="al-btn bold hit" data-n="6">Restart</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-6"><span>Done</span></label>
+</li>
+<li class="step" id="set-7">
+<div class="step-head"><span class="step-n" aria-hidden="true">7</span><p>After the restart, tap <b>Turn On</b> and enter your passcode.</p></div>
+<figure class="pic pic-phone" id="pic-dev-confirm" role="img" aria-label="After the restart, Turn On"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Turn On Developer Mode?</b><p>Enter your passcode to confirm.</p></div><div class="al-btns side"><span class="al-btn ">Cancel</span><span class="al-btn bold hit" data-n="7">Turn On</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-7"><span>Done</span></label>
+</li>
+<li class="step" id="set-8">
+<div class="step-head"><span class="step-n" aria-hidden="true">8</span><p>Open SideStore, then <b>Settings › User Customizations</b>. If it warns about the VPN, close the message.</p></div>
+<figure class="pic pic-phone" id="pic-ss-settings" role="img" aria-label="SideStore settings with the row User Customizations"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-right"></span></div><div class="ios-title">Settings</div></div><div class="grp-h">ADVANCED SETTINGS</div><div class="grp"><div class="row hit" data-n="8"><span class="rl">User Customizations</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Anisette Servers</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Pairing File Management</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-8"><span>Done</span></label>
+</li>
+<li class="step" id="set-9">
+<div class="step-head"><span class="step-n" aria-hidden="true">9</span><p>Tap the share button next to <b>Export WireGuard Config</b> and choose <b>Save to Files</b>.</p></div>
+<figure class="pic pic-phone" id="pic-ss-export" role="img" aria-label="Export WireGuard Config with its share button"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">User Customizations</div></div><div class="grp-h">EMPROXY &amp; WIREGUARD</div><div class="grp"><div class="row hit" data-n="9"><span class="rl">Export WireGuard Config<small>Exports SideStore.conf</small></span><svg class="i " aria-hidden="true"><use href="#i-share"/></svg></div><div class="row"><span class="rl">EMProxy (WireGuard) Server<small>Restart required</small></span><span class="sw"><i></i></span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-9"><span>Done</span></label>
+</li>
+<li class="step" id="set-10">
+<div class="step-head"><span class="step-n" aria-hidden="true">10</span><p>Open WireGuard, tap <b>+</b>, then <b>Create from file or archive</b>. Choose <b>SideStore.conf</b>.</p></div>
+<figure class="pic pic-phone" id="pic-wg-add" role="img" aria-label="WireGuard with the menu entry Create from file or archive"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div></div><div class="ctx sheet"><span class="hit" data-n="10">Create from file or archive</span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-10"><span>Done</span></label>
+</li>
+<li class="step" id="set-11">
+<div class="step-head"><span class="step-n" aria-hidden="true">11</span><p>Tap <b>Allow</b> and enter your passcode.</p></div>
+<figure class="pic pic-phone" id="pic-vpn-allow" role="img" aria-label="The question about adding VPN configurations, button Allow"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ph-dim"><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div></div><div class="alert"><div class="al-body"><b>“WireGuard” Would Like to Add VPN Configurations</b></div><div class="al-btns"><span class="al-btn  hit" data-n="11">Allow</span><span class="al-btn bold">Don’t Allow</span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-11"><span>Done</span></label>
+</li>
+<li class="step" id="set-12">
+<div class="step-head"><span class="step-n" aria-hidden="true">12</span><p>Switch the tunnel <b>SideStore</b> on.</p></div>
+<figure class="pic pic-phone" id="pic-wg-on" role="img" aria-label="The SideStore tunnel in WireGuard switched on"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div><div class="grp"><div class="row hit" data-n="12"><span class="rl">SideStore</span><span class="sw on"><i></i></span></div></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>A VPN sign in the status bar or in Control Center shows that it is on. Another VPN has to be off: the iPhone runs one at a time.</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-12"><span>Done</span></label>
+</li>
+<li class="step" id="set-13">
+<div class="step-head"><span class="step-n" aria-hidden="true">13</span><p>Back in SideStore, switch <b>EMProxy (WireGuard) Server</b> on and tap <b>Restart Now</b>. SideStore closes: open it again.</p></div>
+<figure class="pic pic-phone" id="pic-ss-emproxy" role="img" aria-label="The switch EMProxy (WireGuard) Server"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">User Customizations</div></div><div class="grp-h">EMPROXY &amp; WIREGUARD</div><div class="grp"><div class="row"><span class="rl">Export WireGuard Config<small>Exports SideStore.conf</small></span><svg class="i " aria-hidden="true"><use href="#i-share"/></svg></div><div class="row hit" data-n="13"><span class="rl">EMProxy (WireGuard) Server<small>Restart required</small></span><span class="sw on"><i></i></span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-13"><span>Done</span></label>
+</li>
+<li class="step" id="set-14">
+<div class="step-head"><span class="step-n" aria-hidden="true">14</span><p>Open <b>Settings › Apps › SideStore</b> and switch on <b>Local Network</b>.</p></div>
+<figure class="pic pic-phone" id="pic-local-network" role="img" aria-label="Settings, Apps, SideStore, Local Network switched on"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Apps</span><span class="nav-right"></span></div><div class="ios-title">SideStore</div></div><div class="grp-h">Allow SideStore to access</div><div class="grp"><div class="row hit" data-n="14"><span class="tile t-blue"><svg class="i " aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="rl">Local Network</span><span class="sw on"><i></i></span></div><div class="row"><span class="tile t-red"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">Notifications</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg></span><span class="rl">Background App Refresh</span><span class="sw on"><i></i></span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-14"><span>Done</span></label>
+</li>
+<li class="step" id="set-15">
+<div class="step-head"><span class="step-n" aria-hidden="true">15</span><p>Open SideStore and sign in with the new account.</p></div>
+<figure class="pic pic-phone" id="pic-ss-signin" role="img" aria-label="SideStore sign-in with the new account"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ss-sign"><b>Sign in with your Apple ID</b><span class="ss-field">student@example.com</span><span class="ss-field">••••••••••••</span><span class="ss-btn hit" data-n="15">Sign In</span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>A code is asked for again. SideStore can send it by text message.</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-15"><span>Done</span></label>
+</li>
+<li class="step" id="set-16">
+<div class="step-head"><span class="step-n" aria-hidden="true">16</span><p>In <b>My Apps</b>, tap <b>7 DAYS</b> next to SideStore.</p></div>
+<figure class="pic pic-phone" id="pic-ss-days" role="img" aria-label="My Apps with the 7 DAYS button next to SideStore"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="ss-plus"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span><span class="nav-right"></span></div><div class="ios-title">My Apps</div></div><div class="ss-sec"><b>Installed</b><span class="ss-all">Refresh All</span></div><div class="ss-app"><span class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore<small>SideStore Team</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days hit" data-n="16">7 DAYS</span></span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>This first refresh finishes the setup. SideStore may close for a few seconds and send a notification. That is normal.</p></div></details>
+<label class="done"><input type="checkbox" data-done="set-16"><span>Done</span></label>
+</li>
+<li class="step" id="set-17">
+<div class="step-head"><span class="step-n" aria-hidden="true">17</span><p>Asked about a certificate? Tap <b>Refresh Now</b> or <b>Yes</b>.</p></div>
+<figure class="pic pic-phone" id="pic-ss-cert" role="img" aria-label="A certificate question, button Refresh Now"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Signing certificate</b><p>SideStore needs a new signing certificate.</p></div><div class="al-btns side"><span class="al-btn ">Cancel</span><span class="al-btn bold hit" data-n="17">Refresh Now</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="set-17"><span>Done</span></label>
+</li>
+</ol>
+<div class="note ok"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><p><b>SideStore is ready.</b> The computer can be put away.</p></div>
+</section>
+
+<section class="chapter" id="signin" aria-labelledby="h-signin">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">6</span><div><h2 id="h-signin">If sign-in fails</h2><p>Common since autumn 2026: Apple changed its servers. Skip this section if you got in.</p></div></header>
+<ul class="codes-row" aria-label="Error codes this helps with"><li><code>503</code></li><li><code>401</code></li><li><code>-45063</code></li><li><code>-22410</code></li><li><code>-22441</code></li></ul>
+<ol class="steps">
+<li class="step" id="fix-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>In SideStore open <b>Settings › User Customizations</b>. Switch <b>On-Device Anisette</b> off.</p></div>
+<figure class="pic pic-phone" id="pic-fix-ondevice" role="img" aria-label="On-Device Anisette switched off"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">User Customizations</div></div><div class="grp-h">ANISETTE</div><div class="grp"><div class="row hit" data-n="1"><span class="rl">On-Device Anisette<small>Run ADI directly on device</small></span><span class="sw"><i></i></span></div><div class="row"><span class="rl">Anisette Client Configuration</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div><div class="row"><span class="rl">Reset adi.pb</span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>“Anisette” is data about a computer that Apple expects at sign-in. SideStore gets it from a helper server or makes it on the phone. Your password does not go to that server.</p></div></details>
+<label class="done"><input type="checkbox" data-done="fix-1"><span>Done</span></label>
+</li>
+<li class="step" id="fix-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>In <b>Settings › Anisette Servers</b> choose <b>SideStore (new)</b>.</p></div>
+<figure class="pic pic-phone" id="pic-fix-server" role="img" aria-label="The server SideStore (new) selected"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">Anisette Servers</div></div><div class="grp"><div class="row"><span class="rl">SideStore</span></div><div class="row hit" data-n="2"><span class="rl">SideStore (new)</span><svg class="i blue" aria-hidden="true"><use href="#i-check"/></svg></div><div class="row"><span class="rl">SideStore (Windows ADI)</span></div><div class="row"><span class="rl">jkcoxson</span></div><div class="row"><span class="rl">Lill q</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-2"><span>Done</span></label>
+</li>
+<li class="step" id="fix-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>On the same screen switch <b>Enable Auto Rotation</b> off.</p></div>
+<figure class="pic pic-phone" id="pic-fix-rotation" role="img" aria-label="Enable Auto Rotation switched off"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Settings</span><span class="nav-right"></span></div><div class="ios-title">Anisette Servers</div></div><div class="grp"><div class="row"><span class="rl">SideStore (new)</span><svg class="i blue" aria-hidden="true"><use href="#i-check"/></svg></div></div><div class="gap">⋮</div><div class="grp"><div class="row hit" data-n="3"><span class="tile t-grey"><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg></span><span class="rl">Enable Auto Rotation</span><span class="sw"><i></i></span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-3"><span>Done</span></label>
+</li>
+<li class="step" id="fix-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p><b>User Customizations › Anisette Client Configuration</b>: <b>Fetch</b>, then <b>Save as Overrides</b>.</p></div>
+<figure class="pic pic-phone" id="pic-fix-sync" role="img" aria-label="Fetch and Save as Overrides in Remote Server Sync"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Back</span><span class="nav-right"></span></div><div class="ios-title">Client Configuration</div></div><div class="grp"><div class="row"><span class="rl">Remote Server Sync</span><span class="ss-mini hit" data-n="4">Fetch</span></div></div><span class="ss-btn ghost hit" data-n="4">Save as Overrides</span></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-4"><span>Done</span></label>
+</li>
+<li class="step" id="fix-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p><b>User Customizations › Reset adi.pb</b>, keep the header customizations.</p></div>
+<figure class="pic pic-phone" id="pic-fix-reset" role="img" aria-label="Reset adi.pb with header customizations kept"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>Reset adi.pb</b><p>Clear local Anisette provisioning data.</p><span class="al-check hit" data-n="5"><i><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></i>Keep header customizations</span></div><div class="al-btns side"><span class="al-btn">Cancel</span><span class="al-btn bad">Reset &amp; Sign Out</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="fix-5"><span>Done</span></label>
+</li>
+<li class="step" id="fix-6">
+<div class="step-head"><span class="step-n" aria-hidden="true">6</span><p>Sign in again.</p></div>
+<figure class="pic pic-phone" id="pic-fix-again" role="img" aria-label="Sign in again"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ss-sign"><b>Sign in with your Apple ID</b><span class="ss-field">student@example.com</span><span class="ss-field">••••••••••••</span><span class="ss-btn hit" data-n="6">Sign In</span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Still failing? Repeat with another server: SideStore (Windows ADI), jkcoxson, jkcoxson (Windows ADI) or Lill q.</p></div></details>
+<label class="done"><input type="checkbox" data-done="fix-6"><span>Done</span></label>
+</li>
+</ol>
+<div class="extra"><div class="extra-text"><h3>iloader itself cannot sign in?</h3><p>Choose another <b>Anisette Server</b> in its settings and try again.</p></div><figure class="pic pic-desk" id="pic-il-server" role="img" aria-label="The Anisette Server list in iloader settings"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Settings</h5><small>Anisette Server:</small><span class="il-field select hit" data-n="7">SideStore (.io)<b>⌄</b></span></div></div></div></figure></div>
+<details class="reported"><summary><svg class="i " aria-hidden="true"><use href="#i-person"/></svg><span>Reported by users, not in the official guide</span></summary>
+<div class="reported-body"><div><p>Error <code>503</code>: in <b>Client Info</b>, write <code>Mac OS X;</code> where it says <code>macOS;</code>.</p><p>Then <code>401</code> or <code>-22410</code>: some succeeded with the server <code>mac-ani.jkcoxson.com</code> and this line, then Reset adi.pb:</p><pre><code>&lt;MacBookPro13,3&gt; &lt;Mac OS X;26.6;25F84&gt; &lt;com.apple.AuthKit/1 (com.apple.akd/1.0)&gt;</code></pre><p><a href="https://github.com/SideStore/SideStore/issues/1745" target="_blank" rel="noopener noreferrer">SideStore issue #1745</a> · <a href="https://github.com/SideStore/SideStore/issues/1790" target="_blank" rel="noopener noreferrer">SideStore issue #1790</a></p></div><figure class="pic pic-phone" id="pic-fix-clientinfo" role="img" aria-label="Client Info with macOS replaced by Mac OS X"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Back</span><span class="nav-right"></span></div><div class="ios-title">Client Configuration</div></div><div class="grp"><div class="row code"><span class="rl"><small>Client Info</small>&lt;MacBookPro13,3&gt; &lt;<mark class="hit" data-n="1">Mac OS X</mark>;26.6;25F84&gt; &lt;com.apple.AuthKit/1 (com.apple.akd/1.0)&gt;</span></div></div><span class="ss-btn">Save Overrides</span></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure></div></details>
+</section>
+
+<section class="chapter" id="install" aria-labelledby="h-install">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">7</span><div><h2 id="h-install">Install StudyNotes</h2><p>Everything happens on the phone.</p></div></header>
+<div class="note warn"><svg class="i " aria-hidden="true"><use href="#i-clock"/></svg><p><b>The iPhone file is not published yet.</b> The download link will appear here.</p></div>
+<ol class="steps">
+<li class="step" id="app-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>On the iPhone, download <b>StudyNotes.ipa</b>. It lands in the Files app.</p></div>
+<figure class="pic pic-phone" id="pic-ipa-download" role="img" aria-label="Downloading StudyNotes.ipa on the iPhone"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="safari"><div class="sf-page"><span class="appicon big sn-ico"><img src="../../icon.png" alt=""></span><b>StudyNotes</b><span class="sf-dl hit" data-n="1">StudyNotes.ipa</span></div><div class="sf-bar"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>github.com</div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-1"><span>Done</span></label>
+</li>
+<li class="step" id="app-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>Wi-Fi on, the SideStore tunnel in WireGuard <b>on</b>.</p></div>
+<figure class="pic pic-phone" id="pic-vpn-on" role="img" aria-label="The SideStore tunnel in WireGuard switched on"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span></span><span class="nav-right"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span></div><div class="ios-title">WireGuard</div></div><div class="grp"><div class="row hit" data-n="2"><span class="rl">SideStore</span><span class="sw on"><i></i></span></div></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-2"><span>Done</span></label>
+</li>
+<li class="step" id="app-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>In SideStore open <b>My Apps</b>, tap <b>+</b>, pick StudyNotes.ipa.</p></div>
+<figure class="pic pic-phone" id="pic-ss-plus" role="img" aria-label="My Apps with the plus button"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="ss-plus hit" data-n="3"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span><span class="nav-right"></span></div><div class="ios-title">My Apps</div></div><div class="ss-sec"><b>Installed</b><span class="ss-all">Refresh All</span></div><div class="ss-app"><span class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore<small>SideStore Team</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days">7 DAYS</span></span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-3"><span>Done</span></label>
+</li>
+<li class="step" id="app-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>Choose <b>Keep App Extensions (Use Main Profile)</b>.</p></div>
+<figure class="pic pic-phone" id="pic-ss-extensions" role="img" aria-label="The question about app extensions, button Keep App Extensions (Use Main Profile)"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ph-dim"></div><div class="alert"><div class="al-body"><b>App Contains Extensions</b><p>Would you like to remove this app’s extensions so they don’t count towards your limit?</p></div><div class="al-btns"><span class="al-btn bold hit" data-n="4">Keep App Extensions (Use Main Profile)</span><span class="al-btn ">Keep App Extensions (Register App ID for Each Extension)</span><span class="al-btn bad">Remove App Extensions</span><span class="al-btn ">Choose App Extensions</span><span class="al-btn ">Cancel</span></div></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>The extension is the StudyNotes widget. With the main profile it uses no extra App ID.</p></div></details>
+<label class="done"><input type="checkbox" data-done="app-4"><span>Done</span></label>
+</li>
+<li class="step" id="app-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>Open StudyNotes from the Home Screen.</p></div>
+<figure class="pic pic-phone" id="pic-home" role="img" aria-label="StudyNotes on the Home Screen"><div class="ph ph-board"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="homescreen"><span><i class="appicon t-blue"><svg class="i " aria-hidden="true"><use href="#i-folder"/></svg></i><small>Files</small></span><span><i class="appicon t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></i><small>Settings</small></span><span><i class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></i><small>SideStore</small></span><span><i class="appicon t-red"><svg class="i " aria-hidden="true"><use href="#i-vpn"/></svg></i><small>WireGuard</small></span><span class="sn hit" data-n="5"><i class="appicon sn-ico"><img src="../../icon.png" alt=""></i><small>StudyNotes</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="app-5"><span>Done</span></label>
+</li>
+</ol>
+</section>
+
+<section class="chapter" id="later" aria-labelledby="h-later">
+<header class="chapter-head"><span class="chapter-n" aria-hidden="true">8</span><div><h2 id="h-later">Later</h2><p>Renew, update, repair.</p></div></header>
+<ol class="steps">
+<li class="step" id="lat-1">
+<div class="step-head"><span class="step-n" aria-hidden="true">1</span><p>Once a week: Wi-Fi and WireGuard on, open SideStore, tap <b>Refresh All</b>.</p></div>
+<figure class="pic pic-phone" id="pic-ss-refresh" role="img" aria-label="My Apps with the Refresh All button"><div class="ph ph-ss"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ss-body"><div class="ios-nav"><div class="nav-row"><span class="ss-plus"><svg class="i " aria-hidden="true"><use href="#i-plus"/></svg></span><span class="nav-right"></span></div><div class="ios-title">My Apps</div></div><div class="ss-sec"><b>Installed</b><span class="ss-all hit" data-n="1">Refresh All</span></div><div class="ss-app"><span class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></span><span class="rl">SideStore<small>SideStore Team</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days">3 DAYS</span></span></div><div class="ss-app"><span class="appicon t-blue"><img src="../../icon.png" alt=""></span><span class="rl">StudyNotes<small>StudyNotes</small></span><span class="ss-exp"><small>Expires in</small><span class="ss-days">3 DAYS</span></span></div></div><div class="ss-tabs"><span class=""><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg><small>Browse</small></span><span class="on"><svg class="i " aria-hidden="true"><use href="#i-grid"/></svg><small>My Apps</small></span><span class=""><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg><small>Settings</small></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="lat-1"><span>Done</span></label>
+</li>
+<li class="step" id="lat-2">
+<div class="step-head"><span class="step-n" aria-hidden="true">2</span><p>New version: download the new .ipa and add it with <b>+</b>, over the old app.</p></div>
+<figure class="pic pic-phone" id="pic-update" role="img" aria-label="A new ipa file added over the old app"><div class="ph ph-ios"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="ios-nav"><div class="nav-row"><span class="nav-back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg>Files</span><span class="nav-right"></span></div><div class="ios-title">Downloads</div></div><div class="files"><span class="hit" data-n="2"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>StudyNotes.ipa</small></span><span class="old"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg><small>SideStore.ipa</small></span></div><i class="ph-home"></i></div></div></figure>
+<details class="more"><summary>More</summary><div><p>Export your important notebooks now and then. Deleting the app deletes its notes.</p></div></details>
+<label class="done"><input type="checkbox" data-done="lat-2"><span>Done</span></label>
+</li>
+<li class="step" id="lat-3">
+<div class="step-head"><span class="step-n" aria-hidden="true">3</span><p>Expired and will not open? <b>Do not delete anything.</b></p></div>
+<figure class="pic pic-phone" id="pic-no-delete" role="img" aria-label="Do not choose Remove App"><div class="ph ph-board"><div class="ph-screen"><div class="ph-status"><b>9:41</b><i class="ph-island"></i><span class="ph-sig"><i></i><i></i><i></i><i></i></span><span class="ph-batt"><i></i></span></div><div class="homescreen dimmed"><span><i class="appicon t-blue"><svg class="i " aria-hidden="true"><use href="#i-folder"/></svg></i><small>Files</small></span><span><i class="appicon t-grey"><svg class="i " aria-hidden="true"><use href="#i-gear"/></svg></i><small>Settings</small></span><span><i class="appicon t-purple"><svg class="i " aria-hidden="true"><use href="#i-apps"/></svg></i><small>SideStore</small></span><span><i class="appicon t-red"><svg class="i " aria-hidden="true"><use href="#i-vpn"/></svg></i><small>WireGuard</small></span><span class="sn"><i class="appicon sn-ico"><img src="../../icon.png" alt=""></i><small>StudyNotes</small></span></div><div class="ctx"><span>Edit Home Screen</span><span class="bad no" data-n="3">Remove App<svg class="i " aria-hidden="true"><use href="#i-trash"/></svg></span></div><i class="ph-home"></i></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="lat-3"><span>Done</span></label>
+</li>
+<li class="step" id="lat-4">
+<div class="step-head"><span class="step-n" aria-hidden="true">4</span><p>Connect the cable and install SideStore again with the same account. Then add or refresh StudyNotes.</p></div>
+<figure class="pic pic-desk" id="pic-il-reinstall" role="img" aria-label="Install SideStore again with iloader"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-head"><span class="il-logo"><svg class="i " aria-hidden="true"><use href="#i-download"/></svg></span><span class="il-name"><b>iloader</b><small>Sideloading Companion</small></span><span class="il-pill">GitHub</span></div><div class="il-body"><div class="il-card"><h5>Apple ID</h5><span class="il-logged"><small>Logged in as</small><b>student@example.com</b></span></div><div class="il-card"><h5>Installers</h5><div class="il-grid"><span class="il-btn hit" data-n="4">SideStore (Stable)</span><span class="il-btn">SideStore (Nightly)</span><span class="il-btn">LiveContainer + SideStore</span><span class="il-btn">Import IPA</span></div></div></div></div></figure>
+
+<label class="done"><input type="checkbox" data-done="lat-4"><span>Done</span></label>
+</li>
+<li class="step" id="lat-5">
+<div class="step-head"><span class="step-n" aria-hidden="true">5</span><p>Pairing file error? In iloader: <b>Manage Pairing File › Place</b>.</p></div>
+<figure class="pic pic-desk" id="pic-il-pairing" role="img" aria-label="Manage Pairing File, button Place next to SideStore"><div class="win il"><div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">iloader</span></div><div class="il-body dimmed"><div class="il-modal"><h5>Manage Pairing File</h5><span class="il-row"><b>SideStore</b><span class="il-btn primary hit" data-n="5">Place</span></span><span class="il-ok">Pairing file placed successfully!</span></div></div></div></figure>
+<details class="more"><summary>More</summary><div><p>It can expire after an iOS update or a reset, and sometimes for no visible reason.</p></div></details>
+<label class="done"><input type="checkbox" data-done="lat-5"><span>Done</span></label>
+</li>
+</ol>
+<h3 class="sub-h">Error messages</h3>
+<table class="errors"><thead><tr><th scope="col">You see</th><th scope="col">Do this</th></tr></thead><tbody><tr><th scope="row"><code>503</code> <code>401</code> <code>-45063</code> <code>-22410</code> <code>-22441</code></th><td><a href="#signin">Section 6: if sign-in fails</a></td></tr><tr><th scope="row"><code>-20101</code></th><td>Wrong address or password. Capital letters count.</td></tr><tr><th scope="row">Your session has expired</th><td>Check the date and time on the device, sign in again.</td></tr><tr><th scope="row"><code>1102</code></th><td>Accept Apple’s terms at <a href="https://developer.apple.com" target="_blank" rel="noopener noreferrer">developer.apple.com</a>, or make another new account.</td></tr><tr><th scope="row">10 App IDs</th><td>The weekly limit. Wait; My Apps shows when one is free again.</td></tr><tr><th scope="row">3 active apps</th><td>Deactivate another sideloaded app in My Apps.</td></tr><tr><th scope="row">AFC Connection Failure</th><td>Wi-Fi on, WireGuard tunnel on, DNS blockers off, restart both apps.</td></tr><tr><th scope="row"><code>DeviceEndpointNotInitialized</code></th><td>Swipe SideStore away in the app switcher and open it again. Still there? Restart the iPhone and switch the WireGuard tunnel on. More, <a href="https://github.com/SideStore/SideStore/issues/1839" target="_blank" rel="noopener noreferrer">reported by users</a>.</td></tr></tbody></table>
+<p class="aside">Anything else: <a href="https://docs.sidestore.io/docs/troubleshooting/error-codes" target="_blank" rel="noopener noreferrer">SideStore’s list of error codes</a>.</p>
+</section>
+
+<footer class="guide-foot">
+<p class="fine">The pictures are simplified drawings: your screens can look a little different. StudyNotes is not affiliated with Apple, SideStore or iloader. Checked against their pages in December 2026.</p>
+<h2>Sources</h2>
+<ul><li><a href="https://docs.sidestore.io/docs/installation/prerequisites" target="_blank" rel="noopener noreferrer">SideStore: prerequisites</a></li><li><a href="https://docs.sidestore.io/docs/installation/install" target="_blank" rel="noopener noreferrer">SideStore: install</a></li><li><a href="https://docs.sidestore.io/docs/troubleshooting/common-issues" target="_blank" rel="noopener noreferrer">SideStore: common issues</a></li><li><a href="https://docs.sidestore.io/docs/troubleshooting/error-codes" target="_blank" rel="noopener noreferrer">SideStore: error codes</a></li><li><a href="https://docs.sidestore.io/docs/advanced/pairing-file" target="_blank" rel="noopener noreferrer">SideStore: pairing file</a></li><li><a href="https://docs.sidestore.io/docs/faq" target="_blank" rel="noopener noreferrer">SideStore: FAQ</a></li><li><a href="https://github.com/nab138/iloader" target="_blank" rel="noopener noreferrer">iloader</a></li><li><a href="https://support.apple.com/108647" target="_blank" rel="noopener noreferrer">Apple: create an Apple Account</a></li></ul>
+<p><a href="../">Back to the StudyNotes page</a> · <a href="../privacy.html">Privacy</a></p>
+</footer>
+</main>
+</div>
+</body>
+</html>

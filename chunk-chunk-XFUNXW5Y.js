@@ -1,0 +1,1 @@
+import{a as l}from"./chunk-chunk-XWKFI3X5.js";import{a as n,f as r}from"./chunk-chunk-AQUW2WE7.js";var e=r(l());var t=null;function i(o){if(o!=null&&typeof o!="function")throw new TypeError("open notebooks handler must be a function");t=o||null}n(i,"setOpenLibNotebooksHandler");function b(o){t&&t(Array.isArray(o)?o:[])}n(b,"setOpenLibNotebooks");export{i as a,b,e as c};
