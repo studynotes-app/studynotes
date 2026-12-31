@@ -179,8 +179,8 @@
 |---|---|
 | **Browser** (desktop, tablet, phone) | Available now — [open web app](https://studynotes-app.github.io/studynotes/) |
 | **Windows 10 and 11** | Installer and portable ZIP via [Releases](https://github.com/studynotes-app/studynotes/releases) |
-| **Android 10 and newer** | `.apk` coming in a later release |
-| **iPhone and iPad** | Beta in preparation |
+| **Android 10 and newer** | `.apk` via [Releases](https://github.com/studynotes-app/studynotes/releases) |
+| **iPhone and iPad** | Beta, installed by hand: [instruction](https://studynotes-app.github.io/studynotes/home/iphone/) |
 
 > [!IMPORTANT]
 > The web app keeps notebooks inside this browser. Export your work before clearing site data, or connect Google Drive when syncing across devices.
