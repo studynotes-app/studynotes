@@ -100,6 +100,7 @@ counts as a device.
   - Zoom up to 600% with Ctrl + mouse wheel or a touchpad pinch
 - **Writing:**
   - Scribble back and forth over handwriting to erase it
+  - **Handwriting becomes text** (Pro, on Windows; Ctrl + Space): write, pause, and the words turn into typed text. On lined paper they go on the lines, in a PDF they stay where you wrote them
   - **Formula…** in the insert menu builds a formula from signs, or from LaTeX
   - Paste formatted text, Markdown or LaTeX
 - **Paper notebooks:**
