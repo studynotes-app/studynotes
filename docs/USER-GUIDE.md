@@ -50,10 +50,10 @@ Folder layout, one folder per notebook:
 
 ## Settings, stickers and AI keys on all your devices
 
-Signed in to Google Drive, StudyNotes brings along the language, theme and design, Pro icon, pens and favourites, colours,
+Signed in to Google Drive, StudyNotes brings along the Pro icon, pens and favourites, colours,
 paper and notes style, PDF size, reading and writing options, the AI provider and model with your own instructions, and your
 Telegram sticker packs. Changes apply without a restart, also while a notebook is open. What belongs to one device stays
-there: window, folders, paired devices, microphone, tablet buttons, shortcuts, finger or mouse drawing, licence and sign-in.
+there: interface language, light or dark theme and design, window, folders, paired devices, microphone, tablet buttons, shortcuts, finger or mouse drawing, licence and sign-in.
 
 - A device that had its own settings takes over those of the account.
 - **Settings → Cloud sync → Sync settings and stickers** switches it off for this device.
@@ -109,10 +109,11 @@ counts as a device.
 - **Tools:**
   - Pen (ballpoint or fountain, with pressure) and highlighter (straight-line mode)
   - Pencil: hold it flat to shade with a wide line (Apple Pencil, S Pen and other pens that report their tilt)
-  - Eraser: partial or whole stroke, optionally highlighter only
+  - Eraser: partial or whole stroke, optionally highlighter only. With an opacity below 100 % it makes ink paler instead of removing it
   - Lasso: select, then move, resize, recolor, cut, copy, paste, duplicate or delete
   - Shapes: line, arrow, rectangle, ellipse, triangle
-  - **Draw & hold:** keep the pen still at the end of a stroke to snap it into a clean line, rectangle, triangle or circle
+  - **Draw & hold:** keep the pen still at the end of a stroke to snap it into a clean line, rectangle, triangle or circle (switch: three dots of the shapes tool)
+  - Width and opacity: the three dots of a tool, or Alt + mouse wheel over the page for the width
   - Text boxes (Unicode, so Cyrillic and umlauts work)
 - **Pages:**
   - Thumbnail sidebar
